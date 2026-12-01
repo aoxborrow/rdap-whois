@@ -9,7 +9,8 @@
 // domain of the server's own hostname, which is usually registered with the registrar that runs
 // it.
 //
-// Also measures how well the library parses registrar WHOIS: of the servers that answered with a
+// Also lists the registrar RDAP bases whose answer the library had to bring to RFC 9083's
+// shapes (src/rdap/conform.ts), and measures how well the library parses registrar WHOIS: of the servers that answered with a
 // record, how many came out with the record's core fields (registry-health/registrar-report.json,
 // summarized in report.md). --dump DIR writes each answer there for a closer look.
 //
@@ -43,7 +44,12 @@ const PACE_MS = 150;
 // all; an ICANN-format registrar answer gives 11 or more, a redacted one still 9)
 export const PARSED_MIN_SCORE = 7;
 
-type Outcome = { classification: ProbeClassification; detail?: string; score?: number };
+type Outcome = {
+  classification: ProbeClassification;
+  detail?: string;
+  score?: number;
+  conformed?: string[];
+};
 type Endpoint = { key: string; query: string; ids: string[] };
 
 function getFlag(name: string): string | undefined {
@@ -215,6 +221,11 @@ async function main(): Promise<void> {
     .filter(e => score(e) < PARSED_MIN_SCORE)
     .map(e => ({ host: e.key, registrars: e.ids.length, score: score(e) }))
     .sort((a, b) => b.registrars - a.registrars || a.host.localeCompare(b.host));
+  // the RDAP bases whose answer the library had to bring to RFC 9083's shapes
+  const conformed = rdapList
+    .filter(e => rdap.get(e.key)!.conformed)
+    .map(e => ({ host: e.key, registrars: e.ids.length, fixes: rdap.get(e.key)!.conformed! }))
+    .sort((a, b) => b.registrars - a.registrars || a.host.localeCompare(b.host));
   const entries = Object.values(health);
   const isHealthy = (record?: ProbeRecord): boolean => record?.classification === 'healthy';
   const report: RegistrarReport = {
@@ -240,6 +251,7 @@ async function main(): Promise<void> {
       unparsed,
       noRecord,
     },
+    conformed,
     elapsedSeconds: Math.round((Date.now() - started) / 1000),
   };
 

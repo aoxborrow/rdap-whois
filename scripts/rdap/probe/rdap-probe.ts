@@ -5,6 +5,7 @@
 // conformant "no such object" proves the server works. Through the library's own fetch
 // (scripts/lib/client.ts); behind the rotating proxy each request opens its own tunnel, so
 // each leaves from a fresh address.
+import { conformRdap, type RdapConformFixes } from '../../../src/rdap/conform';
 import { isRdapResponse } from '../../../src/rdap/utils';
 import { TOOLING_USER_AGENT, toolingFetch } from '../../lib/client';
 import type { ProbeClassification } from '../../registry-health/state';
@@ -12,7 +13,13 @@ import type { ProbeClassification } from '../../registry-health/state';
 export const RDAP_TIMEOUT_MS = 8000;
 export const RDAP_MAX_REDIRECTS = 3;
 
-export type RdapProbeOutcome = { classification: ProbeClassification; detail?: string };
+// `conformed` lists what the library had to change to bring the body to RFC 9083's shapes,
+// when it changed anything
+export type RdapProbeOutcome = {
+  classification: ProbeClassification;
+  detail?: string;
+  conformed?: string[];
+};
 
 const probeFetch = toolingFetch(RDAP_TIMEOUT_MS);
 
@@ -59,9 +66,12 @@ export function classifyRdap(status: number, body: string): RdapProbeOutcome {
   // liveness = a conformant RDAP body. A 404 whose body is a real RDAP "no such object"
   // (errorCode 404) proves the server works; a 200 with a proper response likewise.
   if (conformant) {
+    const fixes: RdapConformFixes = new Set();
+    conformRdap(json, fixes);
     return {
       classification: 'healthy',
       detail: status === 404 ? '404 (conformant no-such-object)' : undefined,
+      ...(fixes.size ? { conformed: [...fixes].sort() } : {}),
     };
   }
   // responded, but NOT with RDAP. A bare HTML/landing/proxy page (common on stale base

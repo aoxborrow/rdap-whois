@@ -128,7 +128,7 @@ export interface RdapDsData {
   keyTag?: number;
   algorithm?: number;
   digest?: string;
-  digestType?: string;
+  digestType?: number;
   events?: RdapEvent[];
   links?: RdapLink[];
 }

@@ -207,7 +207,7 @@ rests on the registrar's answer.
 - **Stable:** the `lookup()` result and `DomainRecord`, the options, the error classes and
   their `name`s, the cache interface, and the command's flags.
 - **Not stable:** a WHOIS hop's parsed `data` (parser output; its fields can change in any
-  release), an RDAP hop's `data` (the server's own JSON), and the exports marked not
+  release), an RDAP hop's `data` (the server's JSON, in RFC 9083's shapes), and the exports marked not
   stable in [docs/api.md](https://github.com/aoxborrow/rdap-whois/blob/main/docs/api.md).
 - **Routing data** (which server answers for which TLD) changes in patch releases.
 
@@ -355,7 +355,11 @@ const parsed = parseWhois(responseText, 'whois.verisign-grs.com'); // { status: 
 fetched: `server` picks that server's format. A rate-limit page comes back as
 `status: 'throttled'` with no data, and `whoisThrottleLine(raw, server)` says which line made
 it one. The WHOIS hop's parsed `data` is parser output: its shape may change in any 0.x
-release, unlike the record's.
+release, unlike the record's. An RDAP hop's `data` is the server's JSON brought to the shapes
+RFC 9083 gives its members: a member a server sends in another shape (a `description` as one
+string, `"false"` for `delegationSigned`, a lone link as an object, a key tag as a string, a
+name in another case such as `nameServers`, or `null`) is turned into the right one, or left
+out when it cannot be. `ldhName` and `unicodeName` are left as sent.
 
 `whois()` and `rdap()` take domains, IP addresses, AS numbers and entity handles, and send
 the query as given (no reduction to the registrable domain). Both accept a `server` to ask
@@ -561,7 +565,8 @@ a cache stores), one hop, or one record, and returns a copy. It finds the dates 
 name, never by what a string looks like: the record's `creationDate`, `expirationDate`,
 `registryExpirationDate` and `updatedDate`, the two values of a
 `creationDate` or `expirationDate` discrepancy, and the date fields of each WHOIS hop's
-parsed `data`. An RDAP hop's `data` is the server's own JSON and stays as it is. A value that
+parsed `data`. An RDAP hop's `data` holds none of the library's dates, so it comes back as
+it is. A value that
 is not a date string is left alone, so an object that still has its `Date`s comes back
 unchanged.
 
