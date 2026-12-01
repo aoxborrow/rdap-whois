@@ -11481,16 +11481,6 @@
       "score": null,
       "detail": "Connection error: Proxy connection timed out"
     },
-    "whois.nic.xn--cg4bki": {
-      "classification": "notfound-fp",
-      "consecutiveFailures": 0,
-      "firstProbeAt": "2026-12-01T04:04:29.908Z",
-      "lastProbeAt": "2026-12-01T04:04:29.908Z",
-      "lastHealthyAt": "2026-12-01T04:04:29.908Z",
-      "probeQuery": "nic.doosan",
-      "score": null,
-      "detail": "notfound: nic.doosan"
-    },
     "whois.nic.xn--czr694b": {
       "classification": "healthy",
       "consecutiveFailures": 0,

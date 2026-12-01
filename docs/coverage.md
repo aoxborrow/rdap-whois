@@ -26,12 +26,12 @@ the parse expected of them.
 
 |  | TLDs | All zones |
 | --- | ---: | ---: |
-| Zones | 1446 | 1511 |
+| Zones | 1445 | 1510 |
 | RDAP | 1203 | 1242 |
-| WHOIS | 1251 | 1316 |
-| RDAP or WHOIS | 1387 | 1452 |
+| WHOIS | 1250 | 1315 |
+| RDAP or WHOIS | 1386 | 1451 |
 | Neither: no lookup possible | 59 | 59 |
-| WHOIS only | 184 | 210 |
+| WHOIS only | 183 | 209 |
 | WHOIS server with a tuned parser | 126 | 132 |
 | WHOIS server with recorded tests | 1099 | 1140 |
 | RDAP ok | 1195 | 1234 |
@@ -406,7 +406,6 @@ mostly registrars ([below](#registrars-and-other-servers)).
 | doctor | https://rdap.identitydigital.services/rdap/ | ok | whois.nic.doctor | refuses | generic-kv | 1 |
 | dog | https://rdap.identitydigital.services/rdap/ | ok | whois.nic.dog | refuses | generic-kv | 1 |
 | domains | https://rdap.identitydigital.services/rdap/ | ok | whois.nic.domains | refuses | generic-kv | 1 |
-| doosan |  |  | whois.nic.xn--cg4bki | misreads | generic-kv |  |
 | dot | https://rdap.mobile-registry.com/rdap/ | ok | whois.nic.dot | ok | generic-kv | 1 |
 | download | https://rdap.nic.download/ | ok | whois.nic.download | ok | generic-kv | 1 |
 | drive | https://pubapi.registry.google/rdap/ | ok |  |  |  |  |

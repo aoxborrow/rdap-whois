@@ -206,9 +206,8 @@ New divergence groups since last review (5):
 - debian/whois: 1421 TLDs — 133 missing-tld, 68 server-disagrees, 28 we-only
 - weppos/whois: 1320 TLDs — 205 missing-tld, 218 server-disagrees, 201 we-only
 
-Probe-verified additions to the discovered layer (2):
+Probe-verified additions to the discovered layer (1):
 - **za** → whois.nic.za
-- **doosan** → whois.nic.xn--cg4bki
 
 New divergences since last review (4):
 - debian/whois|missing-tld|ggee

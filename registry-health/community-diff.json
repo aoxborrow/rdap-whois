@@ -3956,7 +3956,7 @@
       ],
       "bucket": "missing-tld",
       "classification": "notfound-fp",
-      "adopted": true,
+      "adopted": false,
       "detail": "notfound: nic.doosan"
     },
     {
@@ -3982,7 +3982,6 @@
     }
   ],
   "adopted": {
-    "za": "whois.nic.za",
-    "doosan": "whois.nic.xn--cg4bki"
+    "za": "whois.nic.za"
   }
 }

@@ -359,7 +359,6 @@
   "doctor": {"whois":"whois.nic.doctor","whoisSource":"ascii","rdap":"https://rdap.identitydigital.services/rdap/","rdapSource":"iana"},
   "dog": {"whois":"whois.nic.dog","whoisSource":"ascii","rdap":"https://rdap.identitydigital.services/rdap/","rdapSource":"iana"},
   "domains": {"whois":"whois.nic.domains","whoisSource":"ascii","rdap":"https://rdap.identitydigital.services/rdap/","rdapSource":"iana"},
-  "doosan": {"whois":"whois.nic.xn--cg4bki","whoisSource":"discovered","rdap":null,"rdapSource":null},
   "dot": {"whois":"whois.nic.dot","whoisSource":"auto","rdap":"https://rdap.mobile-registry.com/rdap/","rdapSource":"iana"},
   "download": {"whois":"whois.nic.download","whoisSource":"auto","rdap":"https://rdap.nic.download/","rdapSource":"iana"},
   "drive": {"whois":null,"whoisSource":"phaseout","rdap":"https://pubapi.registry.google/rdap/","rdapSource":"iana"},

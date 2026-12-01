@@ -13,7 +13,7 @@
 - **Registry and Registrar Merged** - Follows the registry's referral to the registrar and takes each field from the side that holds it
 - **Availability Checks** - `record.available` and `record.reserved` tell you whether a name is free to register
 <!-- coverage:start: written by `npm run coverage` from the routing data and the fixtures -->
-- **1,387 of 1,446 TLDs** - 1,203 over RDAP and 1,251 over WHOIS (the other 59 publish no server),
+- **1,386 of 1,445 TLDs** - 1,203 over RDAP and 1,250 over WHOIS (the other 59 publish no server),
   with WHOIS formats tuned for the servers of 126 TLDs and recorded responses testing 1,099 TLDs and 185 registrars.
   Every zone is listed in [docs/coverage.md](https://github.com/aoxborrow/rdap-whois/blob/main/docs/coverage.md)
 <!-- coverage:end -->
