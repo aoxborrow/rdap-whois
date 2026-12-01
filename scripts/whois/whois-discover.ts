@@ -6,11 +6,11 @@
 //
 // Input is the PROBLEM SET, not all TLDs: TLDs whose routed whois server last probed
 // dead-candidate. Each candidate is probe-VERIFIED with the same M2 harness the sweep uses
-// (probeWhoisServer — healthy/notfound-fp/throttled all mean the port-43 server answered).
-// Verified replacements are written to the whois DISCOVERED layer
-// (data/whois/tlds-discovered.json) — symmetric with the RDAP discovered
-// layer: `whois:generate` merges it (ascii ← extra ← auto ← discovered ← phaseout ←
-// overrides), so merging the PR adopts the routes with no manual fold-in. The committed
+// (probeWhoisServer), and adopted only when it passes registry-health/adoption.ts (a
+// healthy answer, for a TLD IANA still delegates). Verified replacements are written to
+// the whois DISCOVERED layer (data/whois/tlds-discovered.json) — symmetric with the RDAP
+// discovered layer: `whois:generate` merges it (ascii ← extra ← auto ← discovered ←
+// phaseout ← overrides), so merging the PR adopts the routes with no manual fold-in. The committed
 // diff is the review gate. A discovery-whois.json report captures every attempt.
 //
 // Run: npm run whois:discover [--limit N] [--tld a,b,c]
@@ -22,6 +22,7 @@ import { wepposSource } from './discover/weppos';
 import { summarizeBySource, type DiscoverySource } from '../registry-health/discovery';
 import { probeWhoisServer } from './probe/whois-probe';
 import { runPool } from '../registry-health/state';
+import { adoptable, loadDelegated } from '../registry-health/adoption';
 import { HEALTH_DIR, WHOIS_DATA_DIR } from '../lib/paths';
 import { writeTlds } from './generate-tlds';
 
@@ -67,6 +68,7 @@ async function main(): Promise<void> {
       `\nsources: ${SOURCES.map(s => s.name).join(', ')}`
   );
 
+  const delegated = loadDelegated();
   const attempts: Attempt[] = [];
   const discovered: Record<string, string> = {};
   const discoveredSource: Record<string, string> = {};
@@ -98,7 +100,7 @@ async function main(): Promise<void> {
           classification: outcome.classification,
           detail: outcome.detail,
         });
-        if (ALIVE.has(outcome.classification) && !discovered[tld]) {
+        if (adoptable(tld, outcome.classification, delegated) && !discovered[tld]) {
           discovered[tld] = host;
           discoveredSource[tld] = source.name;
           console.log(`  ✓ ${tld} → ${host} (${source.name}, ${outcome.classification})`);
@@ -110,7 +112,7 @@ async function main(): Promise<void> {
 
   // discovered layer — verified replacement servers, merged into data/tlds.json
   // (ascii ← extra ← auto ← discovered ← phaseout ← overrides). The job only appends
-  // verified-alive servers here; merging the PR adopts them. Merge with prior, sorted.
+  // adoptable servers here; merging the PR adopts them. Merge with prior, sorted.
   const existing: Record<string, string> = existsSync(DISCOVERED_FILE)
     ? (JSON.parse(readFileSync(DISCOVERED_FILE, 'utf8')) as Record<string, string>)
     : {};
@@ -120,7 +122,8 @@ async function main(): Promise<void> {
   writeTlds();
 
   // per-source productivity — a source stuck at 0 across runs only echoes IANA/another
-  // source and can be dropped (§10.4). alive = the discovery adoption criterion.
+  // source and can be dropped (§10.4). alive = the server answered; adoption also needs
+  // adoption.ts
   const bySource = summarizeBySource(
     SOURCES.map(s => s.name),
     attempts.map(a => ({

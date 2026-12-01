@@ -13,9 +13,10 @@
 // Report-only by default: writes registry-health/community-diff.json and prints a
 // summary. With --probe (the weekly write-mode run):
 //   - probe-verifies missing-tld candidates (capped, both-sources-agreed first) with the
-//     same M2 harness the sweep uses; a candidate that probes alive lands in the
-//     DISCOVERED layer as a reviewable diff (never TLDs in the phase-out layer — that
-//     null is a gated decision). server-disagrees probes annotate only, never adopt.
+//     same M2 harness the sweep uses; a candidate that passes adoption.ts (a healthy
+//     answer, for a TLD IANA still delegates) lands in the DISCOVERED layer as a
+//     reviewable diff (never TLDs in the phase-out layer — that null is a gated
+//     decision). server-disagrees probes annotate only, never adopt.
 //   - carries forward known differences in community-known.json: every divergence seen
 //     this run is recorded, and only divergences NOT already in the committed file are
 //     surfaced as new — merging the weekly PR is what acknowledges them.
@@ -27,6 +28,7 @@ import { normalizeServer } from '../../src/common/utils';
 import { debianWhoisSource } from '../whois/discover/debian-whois';
 import { wepposSource } from '../whois/discover/weppos';
 import { mergeTldLayers } from '../whois/generate-tlds';
+import { adoptable, loadDelegated } from './adoption';
 import { probeWhoisServer } from '../whois/probe/whois-probe';
 import type { DiscoverySource } from './discovery';
 import { runPool } from './state';
@@ -171,11 +173,12 @@ async function main(): Promise<void> {
 
   // ── probe lane (S3, --probe only) ──────────────────────────────────────────
   // missing-tld first (agreed candidates ahead of single-source ones), then
-  // server-disagrees for annotation only. Alive missing-tld candidates are appended to
-  // the discovered layer — the merge adopts them only via the reviewed weekly PR.
+  // server-disagrees for annotation only. Adoptable missing-tld candidates are appended
+  // to the discovered layer — the merge adopts them only via the reviewed weekly PR.
   const probes: ProbeResult[] = [];
   const adopted: Record<string, string> = {};
   if (probe) {
+    const delegated = loadDelegated();
     const sourcesFor = (tld: string, bucket: 'missing' | 'disagrees'): string[] =>
       SOURCES.filter(s =>
         bucket === 'missing'
@@ -184,7 +187,7 @@ async function main(): Promise<void> {
       ).map(s => s.name);
 
     // dedupe by tld+host, not tld alone: when the sources propose DIFFERENT hosts for
-    // the same missing TLD, each distinct candidate deserves a probe — first alive wins
+    // the same missing TLD, each distinct candidate deserves a probe — first adoptable wins
     // adoption below
     const seen = new Set<string>();
     const queue: Array<Omit<ProbeResult, 'classification' | 'adopted'>> = [];
@@ -219,11 +222,11 @@ async function main(): Promise<void> {
 
     await runPool(capped, PROBE_CONCURRENCY, PROBE_PACE_MS, async candidate => {
       const outcome = await probeWhoisServer(candidate.host, `nic.${candidate.tld}`);
-      const alive = ALIVE.has(outcome.classification);
-      // first alive candidate wins the TLD — a later-probing alternate host never
+      const adopt = adoptable(candidate.tld, outcome.classification, delegated);
+      // first adoptable candidate wins the TLD — a later-probing alternate host never
       // overwrites an already-verified adoption, and its probe record must not claim
       // adoption it didn't get
-      const won = alive && candidate.bucket === 'missing-tld' && !(candidate.tld in adopted);
+      const won = adopt && candidate.bucket === 'missing-tld' && !(candidate.tld in adopted);
       if (won) adopted[candidate.tld] = candidate.host;
       probes.push({
         ...candidate,
