@@ -13,9 +13,9 @@
 // Report-only by default: writes registry-health/community-diff.json and prints a
 // summary. With --probe (the weekly write-mode run):
 //   - probe-verifies missing-tld candidates (capped, both-sources-agreed first) with the
-//     same M2 harness the sweep uses; a candidate that probes alive lands in the
-//     DISCOVERED layer as a reviewable diff (never TLDs in the phase-out layer — that
-//     null is a gated decision). server-disagrees probes annotate only, never adopt.
+//     same M2 harness the sweep uses; a candidate that probes healthy, for a TLD IANA
+//     still delegates, lands in the DISCOVERED layer as a reviewable diff (never TLDs
+//     in the phase-out layer — that null is a gated decision). server-disagrees probes annotate only, never adopt.
 //   - carries forward known differences in community-known.json: every divergence seen
 //     this run is recorded, and only divergences NOT already in the committed file are
 //     surfaced as new — merging the weekly PR is what acknowledges them.
@@ -37,6 +37,7 @@ const REPORT_DIR = HEALTH_DIR;
 const REPORT_FILE = `${REPORT_DIR}community-diff.json`;
 const KNOWN_FILE = `${REPORT_DIR}community-known.json`;
 const DISCOVERED_FILE = `${WHOIS_DIR}tlds-discovered.json`;
+const IANA_SWEEP_FILE = `${REPORT_DIR}iana-sweep.json`;
 
 const SOURCES: DiscoverySource[] = [debianWhoisSource, wepposSource];
 const DEFAULT_PROBE_CAP = 25;
@@ -45,6 +46,29 @@ const PROBE_PACE_MS = 200;
 
 // a whois server that answers at all is a live candidate (docs/registry-health.md §5)
 const ALIVE = new Set(['healthy', 'notfound-fp', 'throttled']);
+
+// adoption needs more than a live server. A notfound for nic.<tld> or a throttle is a
+// server answering for some other zone as readily as for this one (a retired TLD's
+// community entry pointing at a sibling registry), and that would route lookups to a
+// server that calls every name available. So adopt only on a healthy answer, and only
+// for a zone whose top-level label IANA still delegates (the sweep this run just wrote)
+export function shouldAdopt(
+  candidate: { tld: string; bucket: 'missing-tld' | 'server-disagrees' },
+  classification: string,
+  delegated: ReadonlySet<string>
+): boolean {
+  return (
+    candidate.bucket === 'missing-tld' &&
+    classification === 'healthy' &&
+    delegated.has(candidate.tld.split('.').pop()!)
+  );
+}
+
+// every TLD in the IANA root zone list as of the last sweep, failed lookups included
+function loadDelegated(): Set<string> {
+  const sweep = loadJson<{ entries?: object; failed?: object }>(IANA_SWEEP_FILE, {});
+  return new Set([...Object.keys(sweep.entries ?? {}), ...Object.keys(sweep.failed ?? {})]);
+}
 
 type MissingTld = { tld: string; server: string; ourEntry: 'absent' | 'null' };
 type ServerDisagrees = { tld: string; ours: string; theirs: string };
@@ -171,11 +195,12 @@ async function main(): Promise<void> {
 
   // ── probe lane (S3, --probe only) ──────────────────────────────────────────
   // missing-tld first (agreed candidates ahead of single-source ones), then
-  // server-disagrees for annotation only. Alive missing-tld candidates are appended to
+  // server-disagrees for annotation only. Adoptable missing-tld candidates are appended to
   // the discovered layer — the merge adopts them only via the reviewed weekly PR.
   const probes: ProbeResult[] = [];
   const adopted: Record<string, string> = {};
   if (probe) {
+    const delegated = loadDelegated();
     const sourcesFor = (tld: string, bucket: 'missing' | 'disagrees'): string[] =>
       SOURCES.filter(s =>
         bucket === 'missing'
@@ -219,11 +244,11 @@ async function main(): Promise<void> {
 
     await runPool(capped, PROBE_CONCURRENCY, PROBE_PACE_MS, async candidate => {
       const outcome = await probeWhoisServer(candidate.host, `nic.${candidate.tld}`);
-      const alive = ALIVE.has(outcome.classification);
-      // first alive candidate wins the TLD — a later-probing alternate host never
+      // first adoptable candidate wins the TLD — a later-probing alternate host never
       // overwrites an already-verified adoption, and its probe record must not claim
       // adoption it didn't get
-      const won = alive && candidate.bucket === 'missing-tld' && !(candidate.tld in adopted);
+      const won =
+        shouldAdopt(candidate, outcome.classification, delegated) && !(candidate.tld in adopted);
       if (won) adopted[candidate.tld] = candidate.host;
       probes.push({
         ...candidate,
@@ -296,7 +321,10 @@ async function main(): Promise<void> {
   process.exit(0);
 }
 
-main().catch(error => {
-  console.error(error instanceof Error ? error.message : error);
-  process.exit(1);
-});
+// only run when called directly, so the tests can import shouldAdopt
+if (import.meta.url.endsWith(process.argv[1])) {
+  main().catch(error => {
+    console.error(error instanceof Error ? error.message : error);
+    process.exit(1);
+  });
+}
