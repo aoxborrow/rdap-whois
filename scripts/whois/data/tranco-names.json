@@ -1,7 +1,18 @@
 {
-  "aaa": ["nic.aaa"],
-  "aarp": ["nic.aarp"],
-  "abb": ["global.abb", "waf.abb", "careers.abb", "nic.abb", "ability.abb", "brand.abb"],
+  "aaa": [
+    "nic.aaa"
+  ],
+  "aarp": [
+    "nic.aarp"
+  ],
+  "abb": [
+    "global.abb",
+    "waf.abb",
+    "careers.abb",
+    "nic.abb",
+    "ability.abb",
+    "brand.abb"
+  ],
   "abbott": [
     "freestyle.abbott",
     "services.abbott",
@@ -16,10 +27,20 @@
     "corelaboratory.abbott",
     "pointofcare.abbott"
   ],
-  "abbvie": ["nic.abbvie"],
-  "abc": ["nic.abc"],
-  "abogado": ["nic.abogado"],
-  "abudhabi": ["tamm.abudhabi", "mediaoffice.abudhabi", "nic.abudhabi"],
+  "abbvie": [
+    "nic.abbvie"
+  ],
+  "abc": [
+    "nic.abc"
+  ],
+  "abogado": [
+    "nic.abogado"
+  ],
+  "abudhabi": [
+    "tamm.abudhabi",
+    "mediaoffice.abudhabi",
+    "nic.abudhabi"
+  ],
   "ac": [
     "mangaraw.ac",
     "hitmaal.ac",
@@ -108,9 +129,18 @@
     "cala.academy",
     "internationalfootball.academy"
   ],
-  "accountant": ["nic.accountant", "donburi.accountant", "ashoo.accountant"],
-  "accountants": ["nic.accountants"],
-  "aco": ["nic.aco", "buildingdrainage.aco"],
+  "accountant": [
+    "nic.accountant",
+    "donburi.accountant",
+    "ashoo.accountant"
+  ],
+  "accountants": [
+    "nic.accountants"
+  ],
+  "aco": [
+    "nic.aco",
+    "buildingdrainage.aco"
+  ],
   "actor": [
     "ru.actor",
     "nic.actor",
@@ -198,7 +228,9 @@
     "dmfv.aero",
     "persona.aero"
   ],
-  "aetna": ["nic.aetna"],
+  "aetna": [
+    "nic.aetna"
+  ],
   "af": [
     "google.com.af",
     "blog.af",
@@ -221,7 +253,11 @@
     "redbull.af",
     "rahanet.af"
   ],
-  "afl": ["play.afl", "id.afl", "nic.afl"],
+  "afl": [
+    "play.afl",
+    "id.afl",
+    "nic.afl"
+  ],
   "africa": [
     "nation.africa",
     "techpoint.africa",
@@ -310,9 +346,15 @@
     "7777.ai",
     "khoros.ai"
   ],
-  "aig": ["nic.aig"],
-  "airforce": ["nic.airforce"],
-  "akdn": ["the.akdn"],
+  "aig": [
+    "nic.aig"
+  ],
+  "airforce": [
+    "nic.airforce"
+  ],
+  "akdn": [
+    "the.akdn"
+  ],
   "al": [
     "google.al",
     "lajmifundit.al",
@@ -335,9 +377,18 @@
     "mod.gov.al",
     "muziker.al"
   ],
-  "allfinanz": ["nic.allfinanz"],
-  "ally": ["nic.ally"],
-  "alsace": ["visit.alsace", "routedesvins.alsace", "mondomaine.alsace", "ecomusee.alsace"],
+  "allfinanz": [
+    "nic.allfinanz"
+  ],
+  "ally": [
+    "nic.ally"
+  ],
+  "alsace": [
+    "visit.alsace",
+    "routedesvins.alsace",
+    "mondomaine.alsace",
+    "ecomusee.alsace"
+  ],
   "am": [
     "google.am",
     "yandex.com.am",
@@ -382,8 +433,14 @@
     "shop-external.amazon",
     "flex.amazon"
   ],
-  "americanexpress": ["nic.americanexpress"],
-  "amex": ["m.amex", "go.amex", "nic.amex"],
+  "americanexpress": [
+    "nic.americanexpress"
+  ],
+  "amex": [
+    "m.amex",
+    "go.amex",
+    "nic.amex"
+  ],
   "amsterdam": [
     "iisg.amsterdam",
     "dds.amsterdam",
@@ -397,8 +454,13 @@
     "casecompany.amsterdam",
     "outlaws.amsterdam"
   ],
-  "analytics": ["nic.analytics"],
-  "anz": ["nic.anz", "telemetry.anz"],
+  "analytics": [
+    "nic.analytics"
+  ],
+  "anz": [
+    "nic.anz",
+    "telemetry.anz"
+  ],
   "ao": [
     "google.co.ao",
     "bantubet.co.ao",
@@ -421,8 +483,12 @@
     "opais.ao",
     "visa.co.ao"
   ],
-  "aol": ["nic.aol"],
-  "apartments": ["nic.apartments"],
+  "aol": [
+    "nic.aol"
+  ],
+  "apartments": [
+    "nic.apartments"
+  ],
   "app": [
     "bsky.app",
     "infusionsoft.app",
@@ -456,8 +522,13 @@
     "services.apple",
     "applemusic.apple"
   ],
-  "aq": ["ats.aq", "dns.aq"],
-  "aquarelle": ["nic.aquarelle"],
+  "aq": [
+    "ats.aq",
+    "dns.aq"
+  ],
+  "aquarelle": [
+    "nic.aquarelle"
+  ],
   "ar": [
     "mercadolibre.com.ar",
     "mendoza.edu.ar",
@@ -480,7 +551,11 @@
     "tucanwin.bet.ar",
     "cvfrre.com.ar"
   ],
-  "archi": ["nic.archi", "ssrmovies.archi", "gg88.archi"],
+  "archi": [
+    "nic.archi",
+    "ssrmovies.archi",
+    "gg88.archi"
+  ],
   "army": [
     "watchmovierulz.army",
     "stripchat.army",
@@ -616,7 +691,9 @@
     "abusefelix-spin.at",
     "reifen-wenzler.at"
   ],
-  "attorney": ["nic.attorney"],
+  "attorney": [
+    "nic.attorney"
+  ],
   "au": [
     "amazon.com.au",
     "carexpert.com.au",
@@ -659,7 +736,14 @@
     "ecommerce.auction",
     "binarium.auction"
   ],
-  "audi": ["one.audi", "swarm.audi", "nic.audi", "cloud.audi", "ecom.audi", "weare.audi"],
+  "audi": [
+    "one.audi",
+    "swarm.audi",
+    "nic.audi",
+    "cloud.audi",
+    "ecom.audi",
+    "weare.audi"
+  ],
   "audio": [
     "fish.audio",
     "everlit.audio",
@@ -682,7 +766,9 @@
     "koolfm.audio",
     "starburns.audio"
   ],
-  "auspost": ["nic.auspost"],
+  "auspost": [
+    "nic.auspost"
+  ],
   "auto": [
     "byd.auto",
     "acea.auto",
@@ -727,7 +813,14 @@
     "ompong188skb.autos",
     "togelhariini.autos"
   ],
-  "aw": ["setarnet.aw", "dns.aw", "setardsl.aw", "elmar.aw", "edcardaruba.aw", "coleccion.aw"],
+  "aw": [
+    "setarnet.aw",
+    "dns.aw",
+    "setardsl.aw",
+    "elmar.aw",
+    "edcardaruba.aw",
+    "coleccion.aw"
+  ],
   "aws": [
     "on.aws",
     "api.aws",
@@ -802,7 +895,11 @@
     "melbet.org.az",
     "masin-oyunlari.com.az"
   ],
-  "azure": ["preprodtrafficmanager.azure", "tm.azure", "nic.azure"],
+  "azure": [
+    "preprodtrafficmanager.azure",
+    "tm.azure",
+    "nic.azure"
+  ],
   "ba": [
     "klix.ba",
     "vecernji.ba",
@@ -954,7 +1051,12 @@
     "partizan.basketball",
     "tpbl.basketball"
   ],
-  "bauhaus": ["cdn.bauhaus", "nl.bauhaus", "css.bauhaus", "api.bauhaus"],
+  "bauhaus": [
+    "cdn.bauhaus",
+    "nl.bauhaus",
+    "css.bauhaus",
+    "api.bauhaus"
+  ],
   "bayern": [
     "9xmovies.bayern",
     "lrz.bayern",
@@ -987,7 +1089,11 @@
     "cimh.edu.bb",
     "myhandb.bb"
   ],
-  "bbva": ["openweb.bbva", "nic.bbva", "apigateway.bbva"],
+  "bbva": [
+    "openweb.bbva",
+    "nic.bbva",
+    "apigateway.bbva"
+  ],
   "bd": [
     "google.com.bd",
     "buet.ac.bd",
@@ -1292,7 +1398,9 @@
     "bb.bike",
     "7hitmovies.bike"
   ],
-  "bing": ["nic.bing"],
+  "bing": [
+    "nic.bing"
+  ],
   "bingo": [
     "gay.bingo",
     "voyage.bingo",
@@ -1392,7 +1500,9 @@
     "ga888-vn.black",
     "ashoo.black"
   ],
-  "blackfriday": ["nic.blackfriday"],
+  "blackfriday": [
+    "nic.blackfriday"
+  ],
   "blog": [
     "home.blog",
     "tech.blog",
@@ -1589,7 +1699,9 @@
     "kaizen88.boo",
     "orenji.boo"
   ],
-  "book": ["nic.book"],
+  "book": [
+    "nic.book"
+  ],
   "boston": [
     "dpbossss.boston",
     "dpboss.boston",
@@ -1685,8 +1797,12 @@
     "seguranca.bradesco",
     "pages.bradesco"
   ],
-  "bridgestone": ["golf.bridgestone"],
-  "broadway": ["nic.broadway"],
+  "bridgestone": [
+    "golf.bridgestone"
+  ],
+  "broadway": [
+    "nic.broadway"
+  ],
   "broker": [
     "porno365.broker",
     "nic.broker",
@@ -1697,7 +1813,10 @@
     "danayan.broker",
     "otet.broker"
   ],
-  "brother": ["global.brother", "creativecenter.brother"],
+  "brother": [
+    "global.brother",
+    "creativecenter.brother"
+  ],
   "brussels": [
     "visit.brussels",
     "be.brussels",
@@ -1812,7 +1931,9 @@
     "tayahot.business",
     "olsen.business"
   ],
-  "buy": ["nic.buy"],
+  "buy": [
+    "nic.buy"
+  ],
   "buzz": [
     "nic.buzz",
     "sextop1.buzz",
@@ -1835,7 +1956,9 @@
     "321w.buzz",
     "pasangtaruhan.buzz"
   ],
-  "bv": ["nic.bv"],
+  "bv": [
+    "nic.bv"
+  ],
   "bw": [
     "betway.co.bw",
     "btc.bw",
@@ -1988,7 +2111,9 @@
     "asdf.cafe",
     "wawacity.cafe"
   ],
-  "call": ["nic.call"],
+  "call": [
+    "nic.call"
+  ],
   "cam": [
     "arabx.cam",
     "bokepking.cam",
@@ -2068,7 +2193,11 @@
     "cigs.canon",
     "tw.canon"
   ],
-  "capetown": ["citylife.capetown", "zomato.capetown", "afrihost.capetown"],
+  "capetown": [
+    "citylife.capetown",
+    "zomato.capetown",
+    "afrihost.capetown"
+  ],
   "capital": [
     "scalable.capital",
     "nic.capital",
@@ -2146,7 +2275,11 @@
     "kitayn.care",
     "spm.care"
   ],
-  "career": ["web3.career", "nic.career", "axa.career"],
+  "career": [
+    "web3.career",
+    "nic.career",
+    "axa.career"
+  ],
   "careers": [
     "hellowork.careers",
     "nic.careers",
@@ -2266,9 +2399,16 @@
     "ripollet.cat",
     "grup62.cat"
   ],
-  "catering": ["hdhub4u.catering", "nic.catering"],
-  "catholic": ["nic.catholic"],
-  "cba": ["nic.cba"],
+  "catering": [
+    "hdhub4u.catering",
+    "nic.catering"
+  ],
+  "catholic": [
+    "nic.catholic"
+  ],
+  "cba": [
+    "nic.cba"
+  ],
   "cc": [
     "ptt.cc",
     "xn--42cf7cgd7gxbd4m7c.cc",
@@ -2386,7 +2526,9 @@
     "movie1.cf",
     "kmzs123.cf"
   ],
-  "cfa": ["nic.cfa"],
+  "cfa": [
+    "nic.cfa"
+  ],
   "cfd": [
     "nic.cfd",
     "stowstabbed.cfd",
@@ -2465,7 +2607,9 @@
     "coloksumberrezeki02.charity",
     "binance.charity"
   ],
-  "chase": ["nic.chase"],
+  "chase": [
+    "nic.chase"
+  ],
   "chat": [
     "lc.chat",
     "ometv.chat",
@@ -2496,7 +2640,10 @@
     "mm2.cheap",
     "buck.cheap"
   ],
-  "chintai": ["woman.chintai", "nic.chintai"],
+  "chintai": [
+    "woman.chintai",
+    "nic.chintai"
+  ],
   "christmas": [
     "downloadhub.christmas",
     "jalshamoviez.christmas",
@@ -2506,7 +2653,9 @@
     "istanaimpian4.christmas",
     "100kitaslot777.christmas"
   ],
-  "chrome": ["apps.chrome"],
+  "chrome": [
+    "apps.chrome"
+  ],
   "church": [
     "5movierulz.church",
     "online.church",
@@ -2550,9 +2699,16 @@
     "daip.ci",
     "1wins.ci"
   ],
-  "cisco": ["secureaccessfed.cisco", "nic.cisco"],
-  "citi": ["nic.citi"],
-  "citic": ["cfhc.citic"],
+  "cisco": [
+    "secureaccessfed.cisco",
+    "nic.cisco"
+  ],
+  "citi": [
+    "nic.citi"
+  ],
+  "citic": [
+    "cfhc.citic"
+  ],
   "city": [
     "filmyfly.city",
     "hianime.city",
@@ -2575,7 +2731,11 @@
     "gdz.city",
     "treasure.city"
   ],
-  "ck": ["google.co.ck", "oyster.net.ck", "bci.co.ck"],
+  "ck": [
+    "google.co.ck",
+    "oyster.net.ck",
+    "bci.co.ck"
+  ],
   "cl": [
     "mercadolibre.cl",
     "laborum.cl",
@@ -2598,8 +2758,17 @@
     "emc-saval.cl",
     "miuraautos.cl"
   ],
-  "claims": ["nic.claims", "accidentinjurylawyers.claims", "sca.claims", "complexlaw.claims"],
-  "cleaning": ["query.cleaning", "nic.cleaning", "fraud.cleaning"],
+  "claims": [
+    "nic.claims",
+    "accidentinjurylawyers.claims",
+    "sca.claims",
+    "complexlaw.claims"
+  ],
+  "cleaning": [
+    "query.cleaning",
+    "nic.cleaning",
+    "fraud.cleaning"
+  ],
   "click": [
     "mvasuper.click",
     "cina788gacor.click",
@@ -2696,7 +2865,11 @@
     "wandee.club",
     "bestplus.club"
   ],
-  "clubmed": ["dcx.clubmed", "nic.clubmed", "dream.clubmed"],
+  "clubmed": [
+    "dcx.clubmed",
+    "nic.clubmed",
+    "dream.clubmed"
+  ],
   "cm": [
     "sarkariresult.com.cm",
     "nic.cm",
@@ -2854,7 +3027,9 @@
     "moviesnation.college",
     "cambridge.college"
   ],
-  "cologne": ["social.cologne"],
+  "cologne": [
+    "social.cologne"
+  ],
   "com": [
     "google.com",
     "webex.com",
@@ -2887,7 +3062,9 @@
     "gotomeeting.com",
     "flowgpt.com"
   ],
-  "commbank": ["nic.commbank"],
+  "commbank": [
+    "nic.commbank"
+  ],
   "community": [
     "caddy.community",
     "vibe.community",
@@ -2932,7 +3109,9 @@
     "physicalintelligence.company",
     "c168.company"
   ],
-  "compare": ["nic.compare"],
+  "compare": [
+    "nic.compare"
+  ],
   "computer": [
     "nic.computer",
     "manus.computer",
@@ -2948,8 +3127,17 @@
     "gingershaped.computer",
     "iroh.computer"
   ],
-  "condos": ["nic.condos", "reseau.condos", "vegamovies.condos", "thai.condos"],
-  "construction": ["nic.construction", "erie.construction", "neo.construction"],
+  "condos": [
+    "nic.condos",
+    "reseau.condos",
+    "vegamovies.condos",
+    "thai.condos"
+  ],
+  "construction": [
+    "nic.construction",
+    "erie.construction",
+    "neo.construction"
+  ],
   "consulting": [
     "nic.consulting",
     "ifx.consulting",
@@ -2958,9 +3146,22 @@
     "dao.consulting",
     "ehr.consulting"
   ],
-  "contact": ["nic.contact", "x-ray.contact", "centre.contact"],
-  "contractors": ["nic.contractors", "licensed.contractors", "consultants.contractors"],
-  "cooking": ["okking.cooking", "zomato.cooking", "nic.cooking", "kayabola.cooking"],
+  "contact": [
+    "nic.contact",
+    "x-ray.contact",
+    "centre.contact"
+  ],
+  "contractors": [
+    "nic.contractors",
+    "licensed.contractors",
+    "consultants.contractors"
+  ],
+  "cooking": [
+    "okking.cooking",
+    "zomato.cooking",
+    "nic.cooking",
+    "kayabola.cooking"
+  ],
   "cool": [
     "tubidy.cool",
     "osakadou.cool",
@@ -3014,7 +3215,12 @@
     "portovecchio-tourisme.corsica",
     "cci.corsica"
   ],
-  "country": ["holler.country", "jav.country", "volunteer.country", "random.country"],
+  "country": [
+    "holler.country",
+    "jav.country",
+    "volunteer.country",
+    "random.country"
+  ],
   "coupons": [
     "jalshamoviez.coupons",
     "nic.coupons",
@@ -3046,7 +3252,9 @@
     "tokyo77.courses",
     "altadefinizionegratis.courses"
   ],
-  "cpa": ["nic.cpa"],
+  "cpa": [
+    "nic.cpa"
+  ],
   "cr": [
     "simpcity.cr",
     "cdn.cr",
@@ -3080,7 +3288,10 @@
     "lehko.credit",
     "wajik777.credit"
   ],
-  "creditcard": ["nic.creditcard", "billing.creditcard"],
+  "creditcard": [
+    "nic.creditcard",
+    "billing.creditcard"
+  ],
   "cricket": [
     "nic.cricket",
     "lotusbook.cricket",
@@ -3089,8 +3300,18 @@
     "aagame.cricket",
     "ksca.cricket"
   ],
-  "crs": ["fcl.crs", "nic.crs", "food.crs", "co-op.crs"],
-  "cruises": ["center.cruises", "nic.cruises", "scenic.cruises", "emerald.cruises"],
+  "crs": [
+    "fcl.crs",
+    "nic.crs",
+    "food.crs",
+    "co-op.crs"
+  ],
+  "cruises": [
+    "center.cruises",
+    "nic.cruises",
+    "scenic.cruises",
+    "emerald.cruises"
+  ],
   "cu": [
     "google.com.cu",
     "ecured.cu",
@@ -3113,7 +3334,10 @@
     "nauta.cu",
     "ahora.cu"
   ],
-  "cuisinella": ["ma.cuisinella", "nic.cuisinella"],
+  "cuisinella": [
+    "ma.cuisinella",
+    "nic.cuisinella"
+  ],
   "cv": [
     "google.cv",
     "mahkota69.cv",
@@ -3378,8 +3602,16 @@
     "kampf.de",
     "domainoffensive.de"
   ],
-  "deal": ["shaka.deal", "allone.deal", "nic.deal", "fly88.deal"],
-  "dealer": ["e.dealer", "nic.dealer"],
+  "deal": [
+    "shaka.deal",
+    "allone.deal",
+    "nic.deal",
+    "fly88.deal"
+  ],
+  "dealer": [
+    "e.dealer",
+    "nic.dealer"
+  ],
   "deals": [
     "gg.deals",
     "gun.deals",
@@ -3402,7 +3634,9 @@
     "schnelle.deals",
     "tech24.deals"
   ],
-  "degree": ["nic.degree"],
+  "degree": [
+    "nic.degree"
+  ],
   "delivery": [
     "ay.delivery",
     "ze.delivery",
@@ -3425,10 +3659,20 @@
     "wheels.delivery",
     "rr88.delivery"
   ],
-  "dell": ["nic.dell"],
-  "deloitte": ["nic.deloitte", "people.deloitte"],
-  "delta": ["nic.delta"],
-  "democrat": ["nic.democrat", "9kmovies.democrat"],
+  "dell": [
+    "nic.dell"
+  ],
+  "deloitte": [
+    "nic.deloitte",
+    "people.deloitte"
+  ],
+  "delta": [
+    "nic.delta"
+  ],
+  "democrat": [
+    "nic.democrat",
+    "9kmovies.democrat"
+  ],
   "dental": [
     "ddx.dental",
     "gc.dental",
@@ -3444,7 +3688,9 @@
     "daydream.dental",
     "novodent.dental"
   ],
-  "dentist": ["nic.dentist"],
+  "dentist": [
+    "nic.dentist"
+  ],
   "desi": [
     "xhamster.desi",
     "xhamster1.desi",
@@ -3502,7 +3748,12 @@
     "opal.dev",
     "bakasa.dev"
   ],
-  "dhl": ["express.dhl", "logistics.dhl", "nic.dhl", "inmotion.dhl"],
+  "dhl": [
+    "express.dhl",
+    "logistics.dhl",
+    "nic.dhl",
+    "inmotion.dhl"
+  ],
   "diamonds": [
     "vegamovies.diamonds",
     "nic.diamonds",
@@ -3597,7 +3848,9 @@
     "nielsen.discount",
     "real.discount"
   ],
-  "discover": ["nic.discover"],
+  "discover": [
+    "nic.discover"
+  ],
   "diy": [
     "canlitv.diy",
     "hdhub4u2.diy",
@@ -3761,9 +4014,17 @@
     "videqs.download",
     "softarchive.download"
   ],
-  "dubai": ["nic.dubai"],
-  "dupont": ["nic.dupont"],
-  "durban": ["zomato.durban", "1tamilmv.durban", "mschannel.durban"],
+  "dubai": [
+    "nic.dubai"
+  ],
+  "dupont": [
+    "nic.dupont"
+  ],
+  "durban": [
+    "zomato.durban",
+    "1tamilmv.durban",
+    "mschannel.durban"
+  ],
   "dvag": [
     "produktion.dvag",
     "finanzanalyse.dvag",
@@ -4063,7 +4324,9 @@
     "hongkongpools.enterprises",
     "axaxl.enterprises"
   ],
-  "epson": ["corporate.epson"],
+  "epson": [
+    "corporate.epson"
+  ],
   "equipment": [
     "esd.equipment",
     "rab.equipment",
@@ -4072,7 +4335,9 @@
     "cumulus.equipment",
     "hdmovie2.equipment"
   ],
-  "er": ["noc.net.er"],
+  "er": [
+    "noc.net.er"
+  ],
   "es": [
     "amazon.es",
     "usc.es",
@@ -4095,7 +4360,9 @@
     "myfishroom.es",
     "soydezaragoza.es"
   ],
-  "esq": ["hajhossein.esq"],
+  "esq": [
+    "hajhossein.esq"
+  ],
   "estate": [
     "emirates.estate",
     "nic.estate",
@@ -4246,7 +4513,11 @@
     "chicken-road.expert",
     "wawacity.expert"
   ],
-  "exposed": ["nic.exposed", "huddersfield.exposed", "nakedgirls.exposed"],
+  "exposed": [
+    "nic.exposed",
+    "huddersfield.exposed",
+    "nakedgirls.exposed"
+  ],
   "express": [
     "public.express",
     "stripchat.express",
@@ -4269,8 +4540,18 @@
     "detali.express",
     "mma.express"
   ],
-  "extraspace": ["breeze.extraspace", "nic.extraspace"],
-  "fage": ["usa.fage", "nic.fage", "de.fage", "uk.fage", "it.fage", "gr.fage"],
+  "extraspace": [
+    "breeze.extraspace",
+    "nic.extraspace"
+  ],
+  "fage": [
+    "usa.fage",
+    "nic.fage",
+    "de.fage",
+    "uk.fage",
+    "it.fage",
+    "gr.fage"
+  ],
   "fail": [
     "nic.fail",
     "srv.fail",
@@ -4419,8 +4700,12 @@
     "shahied4u.fast",
     "123movies.fast"
   ],
-  "fedex": ["nic.fedex"],
-  "feedback": ["nic.feedback"],
+  "fedex": [
+    "nic.fedex"
+  ],
+  "feedback": [
+    "nic.feedback"
+  ],
   "fi": [
     "iltalehti.fi",
     "prisma.fi",
@@ -4495,8 +4780,12 @@
     "po.financial",
     "tagesschau.financial"
   ],
-  "fire": ["nic.fire"],
-  "firmdale": ["nic.firmdale"],
+  "fire": [
+    "nic.fire"
+  ],
+  "firmdale": [
+    "nic.firmdale"
+  ],
   "fish": [
     "nic.fish",
     "trans.fish",
@@ -4509,7 +4798,13 @@
     "bounty.fish",
     "poll.fish"
   ],
-  "fishing": ["nic.fishing", "true.fishing", "eagle.fishing", "spoon.fishing", "cabura.fishing"],
+  "fishing": [
+    "nic.fishing",
+    "true.fishing",
+    "eagle.fishing",
+    "spoon.fishing",
+    "cabura.fishing"
+  ],
   "fit": [
     "komikcast.fit",
     "yaoiflix.fit",
@@ -4573,8 +4868,13 @@
     "tappoo.com.fj",
     "mh.com.fj"
   ],
-  "fk": ["horizon.net.fk", "falklands.gov.fk"],
-  "flickr": ["nic.flickr"],
+  "fk": [
+    "horizon.net.fk",
+    "falklands.gov.fk"
+  ],
+  "flickr": [
+    "nic.flickr"
+  ],
   "flights": [
     "mypylot.flights",
     "nic.flights",
@@ -4583,8 +4883,15 @@
     "any.flights",
     "aviation.flights"
   ],
-  "flir": ["cloud.flir", "nic.flir"],
-  "florist": ["nic.florist", "ugo.florist", "hdmovin2.florist"],
+  "flir": [
+    "cloud.flir",
+    "nic.flir"
+  ],
+  "florist": [
+    "nic.florist",
+    "ugo.florist",
+    "hdmovin2.florist"
+  ],
   "flowers": [
     "nic.flowers",
     "details.flowers",
@@ -4692,8 +4999,13 @@
     "official.football",
     "prediction.football"
   ],
-  "ford": ["nic.ford"],
-  "forex": ["nic.forex", "xnxx.forex"],
+  "ford": [
+    "nic.ford"
+  ],
+  "forex": [
+    "nic.forex",
+    "xnxx.forex"
+  ],
   "forsale": [
     "5movierulz.forsale",
     "nic.forsale",
@@ -4806,8 +5118,13 @@
     "vellinga.frl",
     "kootstra.frl"
   ],
-  "ftr": ["nic.ftr"],
-  "fujitsu": ["global.fujitsu", "webt-t.fujitsu"],
+  "ftr": [
+    "nic.ftr"
+  ],
+  "fujitsu": [
+    "global.fujitsu",
+    "webt-t.fujitsu"
+  ],
   "fun": [
     "neal.fun",
     "heosex.fun",
@@ -4852,7 +5169,12 @@
     "raisingpoor.fund",
     "xchange.fund"
   ],
-  "furniture": ["nic.furniture", "princeseating.furniture", "dot.furniture", "saloni.furniture"],
+  "furniture": [
+    "nic.furniture",
+    "princeseating.furniture",
+    "dot.furniture",
+    "saloni.furniture"
+  ],
   "futbol": [
     "1tamilmv.futbol",
     "goal-strategies.futbol",
@@ -5064,7 +5386,13 @@
     "redbull.gd",
     "snaptik.gd"
   ],
-  "gdn": ["nic.gdn", "apexhosting.gdn", "sultanbet77.gdn", "pfs.gdn", "9xflix.gdn"],
+  "gdn": [
+    "nic.gdn",
+    "apexhosting.gdn",
+    "sultanbet77.gdn",
+    "pfs.gdn",
+    "9xflix.gdn"
+  ],
   "ge": [
     "google.ge",
     "tria.ge",
@@ -5087,10 +5415,26 @@
     "tekto.ge",
     "gfsis.org.ge"
   ],
-  "gea": ["nic.gea"],
-  "gent": ["stad.gent", "zomato.gent", "nic.gent", "zeus.gent", "viernulvier.gent"],
-  "george": ["nic.george"],
-  "gf": ["info.gf", "google.gf", "anime.gf", "ubuy.gf", "mister-auto.gf"],
+  "gea": [
+    "nic.gea"
+  ],
+  "gent": [
+    "stad.gent",
+    "zomato.gent",
+    "nic.gent",
+    "zeus.gent",
+    "viernulvier.gent"
+  ],
+  "george": [
+    "nic.george"
+  ],
+  "gf": [
+    "info.gf",
+    "google.gf",
+    "anime.gf",
+    "ubuy.gf",
+    "mister-auto.gf"
+  ],
   "gg": [
     "discord.gg",
     "essential.gg",
@@ -5229,7 +5573,12 @@
     "nw.glass",
     "gcommerce.glass"
   ],
-  "gle": ["forms.gle", "c.gle", "goo.gle", "posts.gle"],
+  "gle": [
+    "forms.gle",
+    "c.gle",
+    "goo.gle",
+    "posts.gle"
+  ],
   "global": [
     "vegamovies.global",
     "worldenvironmentday.global",
@@ -5252,7 +5601,12 @@
     "all-in.global",
     "bitcoinvault.global"
   ],
-  "globo": ["g.globo", "cloud.globo", "gama.globo", "avalie.globo"],
+  "globo": [
+    "g.globo",
+    "cloud.globo",
+    "gama.globo",
+    "avalie.globo"
+  ],
   "gm": [
     "google.gm",
     "bwinners.gm",
@@ -5289,7 +5643,10 @@
     "netzwerft.gmbh",
     "insec.gmbh"
   ],
-  "gmo": ["group.gmo", "brandsecurity.gmo"],
+  "gmo": [
+    "group.gmo",
+    "brandsecurity.gmo"
+  ],
   "gn": [
     "yellowbet.com.gn",
     "geniusbet.com.gn",
@@ -5397,8 +5754,13 @@
     "migrate.google",
     "searchplayground.google"
   ],
-  "gop": ["nic.gop", "nc.gop"],
-  "got": ["nic.got"],
+  "gop": [
+    "nic.gop",
+    "nc.gop"
+  ],
+  "got": [
+    "nic.got"
+  ],
   "gov": [
     "nih.gov",
     "illinois.gov",
@@ -5511,7 +5873,9 @@
     "greekferries.gr",
     "paidikaipsihikiigeia.gov.gr"
   ],
-  "grainger": ["nic.grainger"],
+  "grainger": [
+    "nic.grainger"
+  ],
   "graphics": [
     "time.graphics",
     "nic.graphics",
@@ -5561,7 +5925,12 @@
     "linkbong88moinhat.green",
     "tilde.green"
   ],
-  "gripe": ["allmovieshub.gripe", "nic.gripe", "1tamilblasters.gripe", "axa.gripe"],
+  "gripe": [
+    "allmovieshub.gripe",
+    "nic.gripe",
+    "1tamilblasters.gripe",
+    "axa.gripe"
+  ],
   "group": [
     "archive-it.group",
     "signal.group",
@@ -5628,7 +5997,10 @@
     "colecciona.gt",
     "tecnocolor.com.gt"
   ],
-  "gucci": ["service.gucci", "nic.gucci"],
+  "gucci": [
+    "service.gucci",
+    "nic.gucci"
+  ],
   "guide": [
     "game.guide",
     "nic.guide",
@@ -5651,7 +6023,10 @@
     "5starhotels.guide",
     "alpina.guide"
   ],
-  "guitars": ["max.guitars", "nic.guitars"],
+  "guitars": [
+    "max.guitars",
+    "nic.guitars"
+  ],
   "guru": [
     "isaidub.guru",
     "sex-studentki.guru",
@@ -5674,7 +6049,11 @@
     "asstomouth.guru",
     "pgslotthai.guru"
   ],
-  "gw": ["bwinners.gw", "flespi.gw", "1xbet.gw"],
+  "gw": [
+    "bwinners.gw",
+    "flespi.gw",
+    "1xbet.gw"
+  ],
   "gy": [
     "google.gy",
     "short.gy",
@@ -5740,7 +6119,10 @@
     "saniertes.haus",
     "mein-zu.haus"
   ],
-  "hbo": ["e.hbo", "nic.hbo"],
+  "hbo": [
+    "e.hbo",
+    "nic.hbo"
+  ],
   "health": [
     "xnxx.health",
     "cdneurops.health",
@@ -5796,8 +6178,16 @@
     "admx.help",
     "mostbet54831.help"
   ],
-  "hermes": ["digital.hermes", "nic.hermes"],
-  "hiphop": ["all.hiphop", "registry.hiphop", "88bet.hiphop", "porno365.hiphop"],
+  "hermes": [
+    "digital.hermes",
+    "nic.hermes"
+  ],
+  "hiphop": [
+    "all.hiphop",
+    "registry.hiphop",
+    "88bet.hiphop",
+    "porno365.hiphop"
+  ],
   "hk": [
     "google.com.hk",
     "configurationcenter.hk",
@@ -5820,7 +6210,13 @@
     "365print.hk",
     "hkgbc.org.hk"
   ],
-  "hm": ["registry.hm", "capital.hm", "orz.hm", "bluet.hm", "hisham.hm"],
+  "hm": [
+    "registry.hm",
+    "capital.hm",
+    "orz.hm",
+    "bluet.hm",
+    "hisham.hm"
+  ],
   "hn": [
     "verify.hn",
     "unah.edu.hn",
@@ -5843,8 +6239,16 @@
     "ucrish.edu.hn",
     "nic.hn"
   ],
-  "hockey": ["fih.hockey", "nic.hockey", "corsica.hockey", "chl.hockey"],
-  "holdings": ["nic.holdings", "meme.holdings"],
+  "hockey": [
+    "fih.hockey",
+    "nic.hockey",
+    "corsica.hockey",
+    "chl.hockey"
+  ],
+  "holdings": [
+    "nic.holdings",
+    "meme.holdings"
+  ],
   "holiday": [
     "ssrmovies.holiday",
     "haveagood.holiday",
@@ -5874,7 +6278,9 @@
     "nagasaon4d.homes",
     "datasydney6d.homes"
   ],
-  "honda": ["global.honda"],
+  "honda": [
+    "global.honda"
+  ],
   "horse": [
     "platform9.horse",
     "isaimini.horse",
@@ -5897,7 +6303,9 @@
     "loginmitra77.horse",
     "lordfilms.horse"
   ],
-  "hospital": ["nic.hospital"],
+  "hospital": [
+    "nic.hospital"
+  ],
   "host": [
     "kontur.host",
     "webway.host",
@@ -5964,7 +6372,9 @@
     "xoilac.hot",
     "xnhau.hot"
   ],
-  "hotmail": ["nic.hotmail"],
+  "hotmail": [
+    "nic.hotmail"
+  ],
   "house": [
     "cdn.house",
     "nic.house",
@@ -6027,7 +6437,9 @@
     "comping.hr",
     "planet-art.hr"
   ],
-  "hsbc": ["nic.hsbc"],
+  "hsbc": [
+    "nic.hsbc"
+  ],
   "ht": [
     "google.ht",
     "sr.ht",
@@ -6072,8 +6484,12 @@
     "groby.hu",
     "dry.hu"
   ],
-  "hyatt": ["nic.hyatt"],
-  "ice": ["nic.ice"],
+  "hyatt": [
+    "nic.hyatt"
+  ],
+  "ice": [
+    "nic.ice"
+  ],
   "icu": [
     "prreqcroab.icu",
     "studypoint24.icu",
@@ -6140,7 +6556,10 @@
     "dormeo.ie",
     "domainregistry.ie"
   ],
-  "ikano": ["nic.ikano", "bank.ikano"],
+  "ikano": [
+    "nic.ikano",
+    "bank.ikano"
+  ],
   "il": [
     "ynet.co.il",
     "kipa.co.il",
@@ -6185,7 +6604,9 @@
     "adamant.im",
     "gie.im"
   ],
-  "imdb": ["nic.imdb"],
+  "imdb": [
+    "nic.imdb"
+  ],
   "immo": [
     "nic.immo",
     "netty.immo",
@@ -6344,7 +6765,9 @@
     "cari.institute",
     "spritely.institute"
   ],
-  "insurance": ["nic.insurance"],
+  "insurance": [
+    "nic.insurance"
+  ],
   "insure": [
     "hdhub4u.insure",
     "pulse.insure",
@@ -6434,7 +6857,9 @@
     "archeon.io",
     "vt3.io"
   ],
-  "ipiranga": ["nic.ipiranga"],
+  "ipiranga": [
+    "nic.ipiranga"
+  ],
   "iq": [
     "google.iq",
     "rev.iq",
@@ -6512,7 +6937,9 @@
     "chab.is",
     "advania.is"
   ],
-  "ismaili": ["the.ismaili"],
+  "ismaili": [
+    "the.ismaili"
+  ],
   "ist": [
     "crim.ist",
     "movies4u.ist",
@@ -6572,9 +6999,19 @@
     "letsdraw.it",
     "sicuritalia.it"
   ],
-  "itau": ["nic.itau", "api.itau"],
-  "java": ["dev.java", "nic.java", "inside.java"],
-  "jcb": ["global.jcb", "specialoffers.jcb"],
+  "itau": [
+    "nic.itau",
+    "api.itau"
+  ],
+  "java": [
+    "dev.java",
+    "nic.java",
+    "inside.java"
+  ],
+  "jcb": [
+    "global.jcb",
+    "specialoffers.jcb"
+  ],
   "je": [
     "google.je",
     "qd.je",
@@ -6681,7 +7118,11 @@
     "direct-protection.jobs",
     "alleyesonme.jobs"
   ],
-  "joburg": ["zomato.joburg", "afrihost.joburg", "vanilla.joburg"],
+  "joburg": [
+    "zomato.joburg",
+    "afrihost.joburg",
+    "vanilla.joburg"
+  ],
   "jp": [
     "yahoo.co.jp",
     "gnavi.co.jp",
@@ -6704,10 +7145,22 @@
     "note.jp",
     "i2ts.ne.jp"
   ],
-  "jpmorgan": ["nic.jpmorgan"],
-  "jprs": ["nic.jprs"],
-  "juegos": ["nic.juegos"],
-  "kaufen": ["nic.kaufen", "schilder.kaufen", "schuhe.kaufen", "salz.kaufen", "vegamovies.kaufen"],
+  "jpmorgan": [
+    "nic.jpmorgan"
+  ],
+  "jprs": [
+    "nic.jprs"
+  ],
+  "juegos": [
+    "nic.juegos"
+  ],
+  "kaufen": [
+    "nic.kaufen",
+    "schilder.kaufen",
+    "schuhe.kaufen",
+    "salz.kaufen",
+    "vegamovies.kaufen"
+  ],
   "ke": [
     "google.co.ke",
     "1xbet.co.ke",
@@ -6774,7 +7227,17 @@
     "legend.com.kh",
     "sathapana.com.kh"
   ],
-  "ki": ["google.ki", "a.ki", "kiwi.ki", "nic.ki", "rp.ki", "de.ki", "io.ki", "h.ki", "po.ki"],
+  "ki": [
+    "google.ki",
+    "a.ki",
+    "kiwi.ki",
+    "nic.ki",
+    "rp.ki",
+    "de.ki",
+    "io.ki",
+    "h.ki",
+    "po.ki"
+  ],
   "kids": [
     "tincan.kids",
     "yandex.kids",
@@ -6807,7 +7270,9 @@
     "debet.kim",
     "twimg.kim"
   ],
-  "kindle": ["nic.kindle"],
+  "kindle": [
+    "nic.kindle"
+  ],
   "kitchen": [
     "dns.kitchen",
     "nic.kitchen",
@@ -6839,8 +7304,15 @@
     "fabet.kiwi",
     "offroadexpress.kiwi"
   ],
-  "km": ["nic.km", "midocean.edu.km"],
-  "kn": ["int.kn", "nic.kn", "stkittstourism.kn"],
+  "km": [
+    "nic.km",
+    "midocean.edu.km"
+  ],
+  "kn": [
+    "int.kn",
+    "nic.kn",
+    "stkittstourism.kn"
+  ],
   "koeln": [
     "geissblog.koeln",
     "kvb.koeln",
@@ -6854,10 +7326,23 @@
     "9xmovies.koeln",
     "weihnachtszauber.koeln"
   ],
-  "komatsu": ["komtrax.komatsu"],
-  "kp": ["kcna.kp", "kptc.kp", "rodong.rep.kp", "naenara.com.kp"],
-  "kpmg": ["home.kpmg", "assets.kpmg", "nic.kpmg"],
-  "kpn": ["overons.kpn"],
+  "komatsu": [
+    "komtrax.komatsu"
+  ],
+  "kp": [
+    "kcna.kp",
+    "kptc.kp",
+    "rodong.rep.kp",
+    "naenara.com.kp"
+  ],
+  "kpmg": [
+    "home.kpmg",
+    "assets.kpmg",
+    "nic.kpmg"
+  ],
+  "kpn": [
+    "overons.kpn"
+  ],
   "kr": [
     "inven.co.kr",
     "kra.co.kr",
@@ -6892,7 +7377,10 @@
     "ewane.krd",
     "kurdistanfoundation.krd"
   ],
-  "kred": ["nic.kred", "nft.kred"],
+  "kred": [
+    "nic.kred",
+    "nft.kred"
+  ],
   "kw": [
     "nic.kw",
     "moi.gov.kw",
@@ -6927,7 +7415,9 @@
     "celcoolingsupply.ky",
     "caymanislands.ky"
   ],
-  "kyoto": ["kyoto-daisakusen.kyoto"],
+  "kyoto": [
+    "kyoto-daisakusen.kyoto"
+  ],
   "kz": [
     "yandex.kz",
     "kgd.gov.kz",
@@ -6994,8 +7484,13 @@
     "themovement.land",
     "missouri.land"
   ],
-  "landrover": ["build.landrover", "nic.landrover"],
-  "lanxess": ["nic.lanxess"],
+  "landrover": [
+    "build.landrover",
+    "nic.landrover"
+  ],
+  "lanxess": [
+    "nic.lanxess"
+  ],
   "lat": [
     "tdxflix.lat",
     "ikigaicomics.lat",
@@ -7018,8 +7513,13 @@
     "xvideosbr.lat",
     "lordserialsploc1.lat"
   ],
-  "latino": ["mp4moviez.latino", "pobreflix.latino"],
-  "latrobe": ["nic.latrobe"],
+  "latino": [
+    "mp4moviez.latino",
+    "pobreflix.latino"
+  ],
+  "latrobe": [
+    "nic.latrobe"
+  ],
   "law": [
     "trellis.law",
     "cms.law",
@@ -7042,7 +7542,10 @@
     "elevate.law",
     "sg.law"
   ],
-  "lawyer": ["nic.lawyer", "ai-con.lawyer"],
+  "lawyer": [
+    "nic.lawyer",
+    "ai-con.lawyer"
+  ],
   "lb": [
     "google.com.lb",
     "olx.com.lb",
@@ -7087,7 +7590,12 @@
     "hianime.lc",
     "j4.lc"
   ],
-  "lease": ["vpn.lease", "nic.lease", "i.lease", "9xmovies.lease"],
+  "lease": [
+    "vpn.lease",
+    "nic.lease",
+    "i.lease",
+    "9xmovies.lease"
+  ],
   "leclerc": [
     "e.leclerc",
     "voyages.leclerc",
@@ -7164,7 +7672,11 @@
     "upi.li",
     "merc.li"
   ],
-  "lidl": ["recipes.lidl", "scrm.lidl", "nic.lidl"],
+  "lidl": [
+    "recipes.lidl",
+    "scrm.lidl",
+    "nic.lidl"
+  ],
   "life": [
     "myangular.life",
     "2ch.life",
@@ -7212,8 +7724,15 @@
     "alstra.lighting",
     "luminus.lighting"
   ],
-  "like": ["nic.like"],
-  "lilly": ["true.lilly", "tap.lilly", "e.lilly", "nic.lilly"],
+  "like": [
+    "nic.like"
+  ],
+  "lilly": [
+    "true.lilly",
+    "tap.lilly",
+    "e.lilly",
+    "nic.lilly"
+  ],
   "limited": [
     "nic.limited",
     "rewardguru.limited",
@@ -7236,7 +7755,9 @@
     "software.limo",
     "bolly4u.limo"
   ],
-  "lincoln": ["nic.lincoln"],
+  "lincoln": [
+    "nic.lincoln"
+  ],
   "link": [
     "xxxvideo.link",
     "pod.link",
@@ -7347,7 +7868,9 @@
     "olxtoto.llc",
     "fmovies.llc"
   ],
-  "llp": ["nic.llp"],
+  "llp": [
+    "nic.llp"
+  ],
   "loan": [
     "nic.loan",
     "vpnn.loan",
@@ -7362,7 +7885,10 @@
     "fundmypayday.loan",
     "huc99.loan"
   ],
-  "loans": ["nic.loans", "palmcredit.loans"],
+  "loans": [
+    "nic.loans",
+    "palmcredit.loans"
+  ],
   "locker": [
     "consulte.locker",
     "aaaopen.locker",
@@ -7512,7 +8038,9 @@
     "sga99b.ltd",
     "luxpay.ltd"
   ],
-  "ltda": ["nic.ltda"],
+  "ltda": [
+    "nic.ltda"
+  ],
   "lu": [
     "mjt.lu",
     "vinted.lu",
@@ -7535,7 +8063,13 @@
     "educdesign.lu",
     "meteolux.lu"
   ],
-  "luxe": ["filmyfly.luxe", "1tamilblasters.luxe", "nic.luxe", "syosetu.luxe", "binarium.luxe"],
+  "luxe": [
+    "filmyfly.luxe",
+    "1tamilblasters.luxe",
+    "nic.luxe",
+    "syosetu.luxe",
+    "binarium.luxe"
+  ],
   "luxury": [
     "kinogo.luxury",
     "nic.luxury",
@@ -7610,8 +8144,13 @@
     "jump-way.ma",
     "sage.ma"
   ],
-  "madrid": ["comunidad.madrid"],
-  "maison": ["nic.maison", "mockup.maison"],
+  "madrid": [
+    "comunidad.madrid"
+  ],
+  "maison": [
+    "nic.maison",
+    "mockup.maison"
+  ],
   "makeup": [
     "nic.makeup",
     "chutogel-daftar.makeup",
@@ -7634,7 +8173,9 @@
     "lordyx.makeup",
     "lordux.makeup"
   ],
-  "man": ["cloudapp.man"],
+  "man": [
+    "cloudapp.man"
+  ],
   "management": [
     "cloudbackup.management",
     "remote.management",
@@ -7706,7 +8247,10 @@
     "papadustream.markets",
     "hedgehog.markets"
   ],
-  "mattel": ["platform.mattel", "nic.mattel"],
+  "mattel": [
+    "platform.mattel",
+    "nic.mattel"
+  ],
   "mba": [
     "aagmaal.mba",
     "filmyhit.mba",
@@ -7788,7 +8332,14 @@
     "mesterfit.me",
     "particulate.me"
   ],
-  "med": ["nic.med", "hdhub4u.med", "bollyflix.med", "vtb.med", "med.med", "local.med"],
+  "med": [
+    "nic.med",
+    "hdhub4u.med",
+    "bollyflix.med",
+    "vtb.med",
+    "med.med",
+    "local.med"
+  ],
   "media": [
     "discord.media",
     "stat.media",
@@ -7811,8 +8362,18 @@
     "kavkaz-uzel.media",
     "glasnaya.media"
   ],
-  "meet": ["tel.meet", "t.meet", "dial.meet", "d.meet"],
-  "melbourne": ["nic.melbourne", "zomato.melbourne", "designweek.melbourne", "rising.melbourne"],
+  "meet": [
+    "tel.meet",
+    "t.meet",
+    "dial.meet",
+    "d.meet"
+  ],
+  "melbourne": [
+    "nic.melbourne",
+    "zomato.melbourne",
+    "designweek.melbourne",
+    "rising.melbourne"
+  ],
   "meme": [
     "adzilla.meme",
     "four.meme",
@@ -7824,7 +8385,9 @@
     "sex-studentki.meme",
     "martins.meme"
   ],
-  "memorial": ["nic.memorial"],
+  "memorial": [
+    "nic.memorial"
+  ],
   "men": [
     "24xxx.men",
     "case-battle.men",
@@ -7891,8 +8454,14 @@
     "ru.mg",
     "2424.mg"
   ],
-  "mh": ["nta.mh"],
-  "miami": ["nic.miami", "extramovies.miami", "siap.miami"],
+  "mh": [
+    "nta.mh"
+  ],
+  "miami": [
+    "nic.miami",
+    "extramovies.miami",
+    "siap.miami"
+  ],
   "microsoft": [
     "cloud.microsoft",
     "static.microsoft",
@@ -7931,7 +8500,9 @@
     "dodsurveys.mil",
     "nima.mil"
   ],
-  "mini": ["nic.mini"],
+  "mini": [
+    "nic.mini"
+  ],
   "mk": [
     "google.mk",
     "uhost.mk",
@@ -7976,7 +8547,9 @@
     "themoviesflix.ml",
     "lingva.ml"
   ],
-  "mlb": ["nic.mlb"],
+  "mlb": [
+    "nic.mlb"
+  ],
   "mm": [
     "google.com.mm",
     "atom.com.mm",
@@ -8144,7 +8717,11 @@
     "lord.mom",
     "lord229ux.mom"
   ],
-  "monash": ["nic.monash", "student.monash", "mobile.monash"],
+  "monash": [
+    "nic.monash",
+    "student.monash",
+    "mobile.monash"
+  ],
   "money": [
     "cs.money",
     "w1.money",
@@ -8344,7 +8921,9 @@
     "downloadhub.ms",
     "azureml-test.ms"
   ],
-  "msd": ["nic.msd"],
+  "msd": [
+    "nic.msd"
+  ],
   "mt": [
     "google.com.mt",
     "ns.mt",
@@ -8367,7 +8946,9 @@
     "franksalt.com.mt",
     "medirect.com.mt"
   ],
-  "mtn": ["nic.mtn"],
+  "mtn": [
+    "nic.mtn"
+  ],
   "mu": [
     "natalie.mu",
     "intnet.mu",
@@ -8412,7 +8993,11 @@
     "jewish.museum",
     "medal.museum"
   ],
-  "music": ["zona.music", "atxp.music", "registryservices.music"],
+  "music": [
+    "zona.music",
+    "atxp.music",
+    "registryservices.music"
+  ],
   "mv": [
     "google.mv",
     "ubuy.mv",
@@ -8545,7 +9130,9 @@
     "na-nic.com.na",
     "bon.com.na"
   ],
-  "nab": ["developer.nab"],
+  "nab": [
+    "developer.nab"
+  ],
   "nagoya": [
     "lightning.nagoya",
     "ex-unit.nagoya",
@@ -8577,7 +9164,14 @@
     "ineed.name",
     "cm88.name"
   ],
-  "navy": ["v6.navy", "nic.navy", "dns.navy", "vegamovies.navy", "porno365.navy", "api.navy"],
+  "navy": [
+    "v6.navy",
+    "nic.navy",
+    "dns.navy",
+    "vegamovies.navy",
+    "porno365.navy",
+    "api.navy"
+  ],
   "nc": [
     "lagoon.nc",
     "gouv.nc",
@@ -8616,7 +9210,9 @@
     "awsdns-42.ne",
     "airtel.ne"
   ],
-  "nec": ["group.nec"],
+  "nec": [
+    "group.nec"
+  ],
   "net": [
     "gtld-servers.net",
     "adform.net",
@@ -8669,7 +9265,9 @@
     "hostify.net.za",
     "digisource.net.za"
   ],
-  "netflix": ["nic.netflix"],
+  "netflix": [
+    "nic.netflix"
+  ],
   "network": [
     "nic.network",
     "endorphina.network",
@@ -8692,7 +9290,10 @@
     "brevis.network",
     "foxden.network"
   ],
-  "neustar": ["home.neustar", "nic.neustar"],
+  "neustar": [
+    "home.neustar",
+    "nic.neustar"
+  ],
   "new": [
     "bolt.new",
     "blink.new",
@@ -8732,7 +9333,13 @@
     "tubarco.news",
     "myzone.news"
   ],
-  "next": ["platform.next", "nic.next", "systems.next", "go.next", "cloud.next"],
+  "next": [
+    "platform.next",
+    "nic.next",
+    "systems.next",
+    "go.next",
+    "cloud.next"
+  ],
   "nexus": [
     "stripchat.nexus",
     "anime.nexus",
@@ -8807,7 +9414,13 @@
     "isd.ngo",
     "7starhd.ngo"
   ],
-  "nhk": ["web.nhk", "ac2.nhk", "st.nhk", "ac1.nhk", "tools.nhk"],
+  "nhk": [
+    "web.nhk",
+    "ac2.nhk",
+    "st.nhk",
+    "ac1.nhk",
+    "tools.nhk"
+  ],
   "ni": [
     "google.com.ni",
     "uam.edu.ni",
@@ -8830,7 +9443,10 @@
     "online.com.ni",
     "cancilleria.gob.ni"
   ],
-  "nico": ["originalnews.nico", "ed.nico"],
+  "nico": [
+    "originalnews.nico",
+    "ed.nico"
+  ],
   "ninja": [
     "flashscore.ninja",
     "tempmail.ninja",
@@ -8941,8 +9557,18 @@
     "nwsc.gov.np",
     "tucl.edu.np"
   ],
-  "nr": ["google.nr", "cenpac.net.nr", "bn.nr", "splashtop.nr", "domai.nr", "wn.nr", "co.nr"],
-  "nra": ["nic.nra"],
+  "nr": [
+    "google.nr",
+    "cenpac.net.nr",
+    "bn.nr",
+    "splashtop.nr",
+    "domai.nr",
+    "wn.nr",
+    "co.nr"
+  ],
+  "nra": [
+    "nic.nra"
+  ],
   "nrw": [
     "polizei.nrw",
     "verbraucherzentrale.nrw",
@@ -8965,7 +9591,13 @@
     "energy4climate.nrw",
     "sit.nrw"
   ],
-  "ntt": ["global.ntt", "group.ntt", "nic.ntt", "rd.ntt", "security.ntt"],
+  "ntt": [
+    "global.ntt",
+    "group.ntt",
+    "nic.ntt",
+    "rd.ntt",
+    "security.ntt"
+  ],
   "nu": [
     "y2mate.nu",
     "pji.nu",
@@ -9054,8 +9686,12 @@
     "trademarks.observer",
     "streamingcommunityz.observer"
   ],
-  "office": ["nic.office"],
-  "okinawa": ["churaumi.okinawa"],
+  "office": [
+    "nic.office"
+  ],
+  "okinawa": [
+    "churaumi.okinawa"
+  ],
   "om": [
     "google.com.om",
     "nwns.om",
@@ -9078,7 +9714,9 @@
     "wowcinemas.om",
     "omantourism.gov.om"
   ],
-  "omega": ["nic.omega"],
+  "omega": [
+    "nic.omega"
+  ],
   "one": [
     "one.one",
     "smile.one",
@@ -9101,7 +9739,9 @@
     "jpool.one",
     "onespot.one"
   ],
-  "ong": ["nic.ong"],
+  "ong": [
+    "nic.ong"
+  ],
   "onl": [
     "aagmaal.onl",
     "omegle.onl",
@@ -9168,8 +9808,14 @@
     "ati.ooo",
     "tiro.ooo"
   ],
-  "open": ["nic.open"],
-  "orange": ["tech.orange", "nic.orange", "ai.orange"],
+  "open": [
+    "nic.open"
+  ],
+  "orange": [
+    "tech.orange",
+    "nic.orange",
+    "ai.orange"
+  ],
   "org": [
     "wikipedia.org",
     "apachefriends.org",
@@ -9209,7 +9855,10 @@
     "streamingcommunityz.organic",
     "horizondairy.organic"
   ],
-  "osaka": ["nic.osaka", "suijo-bus.osaka"],
+  "osaka": [
+    "nic.osaka",
+    "suijo-bus.osaka"
+  ],
   "ovh": [
     "neoprotect.ovh",
     "stgy.ovh",
@@ -9276,7 +9925,9 @@
     "front.page",
     "big-bang-theory.page"
   ],
-  "panasonic": ["holdings.panasonic"],
+  "panasonic": [
+    "holdings.panasonic"
+  ],
   "paris": [
     "toureiffel.paris",
     "zomato.paris",
@@ -9365,7 +10016,10 @@
     "gizmo.party",
     "foxden.party"
   ],
-  "pay": ["nic.pay", "domain.pay"],
+  "pay": [
+    "nic.pay",
+    "domain.pay"
+  ],
   "pe": [
     "google.com.pe",
     "continental.edu.pe",
@@ -9432,7 +10086,9 @@
     "cloud.pf",
     "viti.pf"
   ],
-  "pfizer": ["nic.pfizer"],
+  "pfizer": [
+    "nic.pfizer"
+  ],
   "pg": [
     "google.com.pg",
     "datec.net.pg",
@@ -9477,9 +10133,19 @@
     "nbiappointmentonline.ph",
     "1win.com.ph"
   ],
-  "pharmacy": ["nabp.pharmacy", "nic.pharmacy", "myvetstoreonline.pharmacy", "safe.pharmacy"],
-  "phd": ["watermark.phd"],
-  "philips": ["home-appliances.philips", "nic.philips"],
+  "pharmacy": [
+    "nabp.pharmacy",
+    "nic.pharmacy",
+    "myvetstoreonline.pharmacy",
+    "safe.pharmacy"
+  ],
+  "phd": [
+    "watermark.phd"
+  ],
+  "philips": [
+    "home-appliances.philips",
+    "nic.philips"
+  ],
   "photo": [
     "faceapp.photo",
     "nic.photo",
@@ -9531,7 +10197,11 @@
     "freexxx.photos",
     "retake.photos"
   ],
-  "physio": ["nic.physio", "world.physio", "australian.physio"],
+  "physio": [
+    "nic.physio",
+    "world.physio",
+    "australian.physio"
+  ],
   "pics": [
     "asd.pics",
     "pixers.pics",
@@ -9554,7 +10224,12 @@
     "oleaster.pics",
     "blackbooty.pics"
   ],
-  "pictet": ["net.pictet", "nic.pictet", "am.pictet", "group.pictet"],
+  "pictet": [
+    "net.pictet",
+    "nic.pictet",
+    "am.pictet",
+    "group.pictet"
+  ],
   "pictures": [
     "art-canvas.pictures",
     "squirrel.pictures",
@@ -9577,8 +10252,12 @@
     "siltyersel.pictures",
     "sleekbrezo.pictures"
   ],
-  "pin": ["nic.pin"],
-  "ping": ["nic.ping"],
+  "pin": [
+    "nic.pin"
+  ],
+  "ping": [
+    "nic.ping"
+  ],
   "pink": [
     "11xplay.pink",
     "fairplay.pink",
@@ -9601,7 +10280,12 @@
     "fmovies.pink",
     "porn365.pink"
   ],
-  "pioneer": ["jpn.pioneer", "usa.pioneer", "nic.pioneer", "carrozzeria.pioneer"],
+  "pioneer": [
+    "jpn.pioneer",
+    "usa.pioneer",
+    "nic.pioneer",
+    "carrozzeria.pioneer"
+  ],
   "pizza": [
     "zomato.pizza",
     "cnouyi.pizza",
@@ -9690,8 +10374,15 @@
     "psycho.place",
     "another.place"
   ],
-  "play": ["my.play", "google.play"],
-  "plumbing": ["nic.plumbing", "planningcenter.plumbing", "mommys.plumbing"],
+  "play": [
+    "my.play",
+    "google.play"
+  ],
+  "plumbing": [
+    "nic.plumbing",
+    "planningcenter.plumbing",
+    "mommys.plumbing"
+  ],
   "plus": [
     "toolmatrix.plus",
     "1x1.plus",
@@ -9755,7 +10446,10 @@
     "reddyanna.poker",
     "betkings.poker"
   ],
-  "politie": ["ext.politie", "dns.politie"],
+  "politie": [
+    "ext.politie",
+    "dns.politie"
+  ],
   "porn": [
     "hdtube.porn",
     "ok.porn",
@@ -9778,7 +10472,14 @@
     "tiktok18.porn",
     "pornhd.porn"
   ],
-  "post": ["nic.post", "ems.post", "postnl.post", "ptc.post", "cypruspost.post", "uz.post"],
+  "post": [
+    "nic.post",
+    "ems.post",
+    "postnl.post",
+    "ptc.post",
+    "cypruspost.post",
+    "uz.post"
+  ],
   "pr": [
     "google.com.pr",
     "metro.pr",
@@ -9801,7 +10502,9 @@
     "mcdonalds.com.pr",
     "redbull.pr"
   ],
-  "praxi": ["nic.praxi"],
+  "praxi": [
+    "nic.praxi"
+  ],
   "press": [
     "ouo.press",
     "gazeta.press",
@@ -9824,7 +10527,9 @@
     "rgm.press",
     "vuejs.press"
   ],
-  "prime": ["nic.prime"],
+  "prime": [
+    "nic.prime"
+  ],
   "pro": [
     "spaceweb.pro",
     "promeai.pro",
@@ -9878,9 +10583,18 @@
     "coastandcountry.properties",
     "topnova.properties"
   ],
-  "property": ["just.property", "our.property", "ok9.property", "togel.property"],
-  "protection": ["nic.protection"],
-  "pru": ["nic.pru"],
+  "property": [
+    "just.property",
+    "our.property",
+    "ok9.property",
+    "togel.property"
+  ],
+  "protection": [
+    "nic.protection"
+  ],
+  "pru": [
+    "nic.pru"
+  ],
   "ps": [
     "google.ps",
     "lol.ps",
@@ -10123,7 +10837,9 @@
     "donotsta.re",
     "ville-port.re"
   ],
-  "read": ["nic.read"],
+  "read": [
+    "nic.read"
+  ],
   "realestate": [
     "nic.realestate",
     "european.realestate",
@@ -10142,7 +10858,9 @@
     "store.realtor",
     "m1.realtor"
   ],
-  "realty": ["aa72.realty"],
+  "realty": [
+    "aa72.realty"
+  ],
   "recipes": [
     "v.recipes",
     "nic.recipes",
@@ -10176,10 +10894,22 @@
     "blitz19.red",
     "f168.red"
   ],
-  "rehab": ["nic.rehab", "alco.rehab", "hdmoviei2.rehab"],
-  "reise": ["futemax.reise", "nic.reise"],
-  "reisen": ["nic.reisen", "flux.reisen"],
-  "reit": ["inzhur.reit"],
+  "rehab": [
+    "nic.rehab",
+    "alco.rehab",
+    "hdmoviei2.rehab"
+  ],
+  "reise": [
+    "futemax.reise",
+    "nic.reise"
+  ],
+  "reisen": [
+    "nic.reisen",
+    "flux.reisen"
+  ],
+  "reit": [
+    "inzhur.reit"
+  ],
   "ren": [
     "jun888e.ren",
     "sunwin.ren",
@@ -10264,7 +10994,10 @@
     "myhomeiq.report",
     "trusty.report"
   ],
-  "republican": ["veronap.republican", "nic.republican"],
+  "republican": [
+    "veronap.republican",
+    "nic.republican"
+  ],
   "rest": [
     "uni.rest",
     "duxu.rest",
@@ -10336,8 +11069,15 @@
     "thenakedtruth.reviews",
     "fetlife.reviews"
   ],
-  "rich": ["lordfilm.rich", "nic.rich", "gidonline.rich", "55.rich"],
-  "ricoh": ["sodachie.ricoh"],
+  "rich": [
+    "lordfilm.rich",
+    "nic.rich",
+    "gidonline.rich",
+    "55.rich"
+  ],
+  "ricoh": [
+    "sodachie.ricoh"
+  ],
   "rio": [
     "carioca.rio",
     "sei.rio",
@@ -10444,7 +11184,9 @@
     "sleekbou.rodeo",
     "liveporn.rodeo"
   ],
-  "room": ["nic.room"],
+  "room": [
+    "nic.room"
+  ],
   "rs": [
     "blic.rs",
     "rtv.rs",
@@ -10467,7 +11209,9 @@
     "machineryzone.rs",
     "etno-institut.co.rs"
   ],
-  "rsvp": ["fast4speed.rsvp"],
+  "rsvp": [
+    "fast4speed.rsvp"
+  ],
   "ru": [
     "mail.ru",
     "finam.ru",
@@ -10501,7 +11245,13 @@
     "usa.rugby",
     "conecta.rugby"
   ],
-  "ruhr": ["nic.ruhr", "globvill.ruhr", "rvr.ruhr", "klein.ruhr", "opendata.ruhr"],
+  "ruhr": [
+    "nic.ruhr",
+    "globvill.ruhr",
+    "rvr.ruhr",
+    "klein.ruhr",
+    "opendata.ruhr"
+  ],
   "run": [
     "peer.run",
     "nmsrv.run",
@@ -10546,8 +11296,13 @@
     "ticqet.rw",
     "airtel.co.rw"
   ],
-  "rwe": ["nic.rwe", "group.rwe"],
-  "ryukyu": ["porn.ryukyu"],
+  "rwe": [
+    "nic.rwe",
+    "group.rwe"
+  ],
+  "ryukyu": [
+    "porn.ryukyu"
+  ],
   "sa": [
     "absher.sa",
     "moh.gov.sa",
@@ -10581,7 +11336,9 @@
     "erbach.saarland",
     "staatstheater.saarland"
   ],
-  "safe": ["nic.safe"],
+  "safe": [
+    "nic.safe"
+  ],
   "sale": [
     "sex-studentki.sale",
     "wusa.sale",
@@ -10612,10 +11369,23 @@
     "rebihada.salon",
     "hbl.salon"
   ],
-  "samsung": ["dns.samsung"],
-  "sandvik": ["home.sandvik", "mining.sandvik", "nic.sandvik", "rocktechnology.sandvik"],
-  "sandvikcoromant": ["nic.sandvikcoromant"],
-  "sanofi": ["campus.sanofi", "accelerator.sanofi", "nic.sanofi"],
+  "samsung": [
+    "dns.samsung"
+  ],
+  "sandvik": [
+    "home.sandvik",
+    "mining.sandvik",
+    "nic.sandvik",
+    "rocktechnology.sandvik"
+  ],
+  "sandvikcoromant": [
+    "nic.sandvikcoromant"
+  ],
+  "sanofi": [
+    "campus.sanofi",
+    "accelerator.sanofi",
+    "nic.sanofi"
+  ],
   "sap": [
     "cloud.sap",
     "int.sap",
@@ -10635,9 +11405,17 @@
     "twimg.sarl",
     "axafrance.sarl"
   ],
-  "sas": ["nic.sas"],
-  "save": ["nic.save"],
-  "saxo": ["home.saxo", "nic.saxo", "help.saxo"],
+  "sas": [
+    "nic.sas"
+  ],
+  "save": [
+    "nic.save"
+  ],
+  "saxo": [
+    "home.saxo",
+    "nic.saxo",
+    "help.saxo"
+  ],
   "sb": [
     "ip.sb",
     "jav.sb",
@@ -10653,7 +11431,13 @@
     "y.com.sb",
     "u.sb"
   ],
-  "sbi": ["onlinesbi.sbi", "sbiepay.sbi", "bank.sbi", "nic.sbi", "yonobusiness.sbi"],
+  "sbi": [
+    "onlinesbi.sbi",
+    "sbiepay.sbi",
+    "bank.sbi",
+    "nic.sbi",
+    "yonobusiness.sbi"
+  ],
   "sbs": [
     "antibact.sbs",
     "vidleey.sbs",
@@ -10698,9 +11482,18 @@
     "yt1z.sc",
     "dr.sc"
   ],
-  "scb": ["nic.scb", "partners.scb"],
-  "schaeffler": ["nic.schaeffler"],
-  "schmidt": ["home-design.schmidt", "nic.schmidt", "groupe.schmidt"],
+  "scb": [
+    "nic.scb",
+    "partners.scb"
+  ],
+  "schaeffler": [
+    "nic.schaeffler"
+  ],
+  "schmidt": [
+    "home-design.schmidt",
+    "nic.schmidt",
+    "groupe.schmidt"
+  ],
   "school": [
     "blend.school",
     "nic.school",
@@ -10842,8 +11635,12 @@
     "mitthem.se",
     "symptoma.se"
   ],
-  "seat": ["concesionarios.seat"],
-  "secure": ["nic.secure"],
+  "seat": [
+    "concesionarios.seat"
+  ],
+  "secure": [
+    "nic.secure"
+  ],
   "security": [
     "f6.security",
     "grip.security",
@@ -10866,9 +11663,17 @@
     "rackspace.security",
     "aim.security"
   ],
-  "seek": ["nic.seek"],
-  "select": ["wizard.select", "nic.select", "fly88.select"],
-  "sener": ["group.sener"],
+  "seek": [
+    "nic.seek"
+  ],
+  "select": [
+    "wizard.select",
+    "nic.select",
+    "fly88.select"
+  ],
+  "sener": [
+    "group.sener"
+  ],
   "services": [
     "tesla.services",
     "trello.services",
@@ -10891,7 +11696,9 @@
     "meine-gesundheit.services",
     "teamblue.services"
   ],
-  "seven": ["nic.seven"],
+  "seven": [
+    "nic.seven"
+  ],
   "sex": [
     "freepornvideo.sex",
     "arabxn.sex",
@@ -10930,7 +11737,9 @@
     "gaysexvideos.sexy",
     "dating.sexy"
   ],
-  "sfr": ["si-oss.sfr"],
+  "sfr": [
+    "si-oss.sfr"
+  ],
   "sg": [
     "growone.sg",
     "citibank.com.sg",
@@ -10975,9 +11784,21 @@
     "naeba.sh",
     "ezc2.sh"
   ],
-  "sharp": ["jp.sharp", "global.sharp", "id.sharp", "tw.sharp"],
-  "shell": ["ssw.shell", "nic.shell"],
-  "shiksha": ["results.shiksha", "nic.shiksha", "togel.shiksha"],
+  "sharp": [
+    "jp.sharp",
+    "global.sharp",
+    "id.sharp",
+    "tw.sharp"
+  ],
+  "shell": [
+    "ssw.shell",
+    "nic.shell"
+  ],
+  "shiksha": [
+    "results.shiksha",
+    "nic.shiksha",
+    "togel.shiksha"
+  ],
   "shoes": [
     "wildling.shoes",
     "nic.shoes",
@@ -11081,7 +11902,12 @@
     "rallyvipavskadolina.si",
     "amibit.si"
   ],
-  "singles": ["bokepcrot.singles", "nic.singles", "twimg.singles", "muraijitu.singles"],
+  "singles": [
+    "bokepcrot.singles",
+    "nic.singles",
+    "twimg.singles",
+    "muraijitu.singles"
+  ],
   "site": [
     "bhojpurisex.site",
     "vitaminkoo.site",
@@ -11177,7 +12003,9 @@
     "contact.sky",
     "monitoringsolutions.sky"
   ],
-  "skype": ["nic.skype"],
+  "skype": [
+    "nic.skype"
+  ],
   "sl": [
     "google.com.sl",
     "vegamovie.sl",
@@ -11208,8 +12036,12 @@
     "coolthings.sm",
     "spaggiari.sm"
   ],
-  "smart": ["nic.smart"],
-  "smile": ["nic.smile"],
+  "smart": [
+    "nic.smart"
+  ],
+  "smile": [
+    "nic.smile"
+  ],
   "sn": [
     "google.sn",
     "mojabet.sn",
@@ -11298,7 +12130,9 @@
     "qrew.social",
     "bachgau.social"
   ],
-  "softbank": ["group.softbank"],
+  "softbank": [
+    "group.softbank"
+  ],
   "software": [
     "opera.software",
     "chowmain.software",
@@ -11353,9 +12187,21 @@
     "community.solutions",
     "cbp.solutions"
   ],
-  "sony": ["pro.sony", "ai.sony"],
-  "soy": ["pelispedia.soy", "youtube.soy", "lu88.soy", "dabet.soy"],
-  "spa": ["nic.spa", "plaza.spa", "jav.spa"],
+  "sony": [
+    "pro.sony",
+    "ai.sony"
+  ],
+  "soy": [
+    "pelispedia.soy",
+    "youtube.soy",
+    "lu88.soy",
+    "dabet.soy"
+  ],
+  "spa": [
+    "nic.spa",
+    "plaza.spa",
+    "jav.spa"
+  ],
   "space": [
     "videlly.space",
     "porncide.space",
@@ -11427,8 +12273,16 @@
     "sulivebetting.sr",
     "swm.sr"
   ],
-  "srl": ["globogis.srl", "nic.srl", "vivere.srl", "go88.srl"],
-  "ss": ["nic.ss", "eservices.gov.ss"],
+  "srl": [
+    "globogis.srl",
+    "nic.srl",
+    "vivere.srl",
+    "go88.srl"
+  ],
+  "ss": [
+    "nic.ss",
+    "eservices.gov.ss"
+  ],
   "st": [
     "avito.st",
     "hhpanda.st",
@@ -11451,12 +12305,30 @@
     "stk.st",
     "returnstress.st"
   ],
-  "stada": ["nic.stada"],
-  "star": ["nic.star"],
-  "statebank": ["onlinesbiglobal.statebank", "sbiyonoglobal.statebank"],
-  "statefarm": ["c1.statefarm", "nic.statefarm", "ic1.statefarm"],
-  "stc": ["nic.stc"],
-  "stockholm": ["start.stockholm", "vaxer.stockholm", "jobba.stockholm", "nic.stockholm"],
+  "stada": [
+    "nic.stada"
+  ],
+  "star": [
+    "nic.star"
+  ],
+  "statebank": [
+    "onlinesbiglobal.statebank",
+    "sbiyonoglobal.statebank"
+  ],
+  "statefarm": [
+    "c1.statefarm",
+    "nic.statefarm",
+    "ic1.statefarm"
+  ],
+  "stc": [
+    "nic.stc"
+  ],
+  "stockholm": [
+    "start.stockholm",
+    "vaxer.stockholm",
+    "jobba.stockholm",
+    "nic.stockholm"
+  ],
   "storage": [
     "stack.storage",
     "nic.storage",
@@ -11598,8 +12470,16 @@
     "raec.su",
     "greenbullet.su"
   ],
-  "sucks": ["nic.sucks", "eth.sucks", "axa.sucks"],
-  "supplies": ["nic.supplies", "qlt.supplies", "arx.supplies"],
+  "sucks": [
+    "nic.sucks",
+    "eth.sucks",
+    "axa.sucks"
+  ],
+  "supplies": [
+    "nic.supplies",
+    "qlt.supplies",
+    "arx.supplies"
+  ],
   "supply": [
     "demand.supply",
     "sex-studentki.supply",
@@ -11657,8 +12537,14 @@
     "7casino.surf",
     "loli.surf"
   ],
-  "surgery": ["nic.surgery", "computer.surgery"],
-  "suzuki": ["bizapps.suzuki", "connect.suzuki"],
+  "surgery": [
+    "nic.surgery",
+    "computer.surgery"
+  ],
+  "suzuki": [
+    "bizapps.suzuki",
+    "connect.suzuki"
+  ],
   "sv": [
     "google.com.sv",
     "movistar.com.sv",
@@ -11747,7 +12633,9 @@
     "latakia-univ.edu.sy",
     "hifi.sy"
   ],
-  "sydney": ["nic.sydney"],
+  "sydney": [
+    "nic.sydney"
+  ],
   "systems": [
     "ajax.systems",
     "meli-iot.systems",
@@ -11787,7 +12675,9 @@
     "centralbank.org.sz",
     "recon.co.sz"
   ],
-  "tab": ["nic.tab"],
+  "tab": [
+    "nic.tab"
+  ],
   "taipei": [
     "gov.taipei",
     "travel.taipei",
@@ -11801,9 +12691,17 @@
     "org.taipei",
     "ptt2.taipei"
   ],
-  "talk": ["moviesda.talk", "nic.talk"],
-  "target": ["nic.target"],
-  "tatamotors": ["home.tatamotors", "cv.tatamotors"],
+  "talk": [
+    "moviesda.talk",
+    "nic.talk"
+  ],
+  "target": [
+    "nic.target"
+  ],
+  "tatamotors": [
+    "home.tatamotors",
+    "cv.tatamotors"
+  ],
   "tatar": [
     "tatneft.tatar",
     "speak.tatar",
@@ -11992,7 +12890,9 @@
     "itia.tennis",
     "swing.tennis"
   ],
-  "teva": ["nic.teva"],
+  "teva": [
+    "nic.teva"
+  ],
   "tf": [
     "backpack.tf",
     "scrap.tf",
@@ -12059,9 +12959,22 @@
     "dnr.ac.th",
     "glamira.co.th"
   ],
-  "theater": ["nic.theater", "5movierulz.theater"],
-  "tickets": ["onthestage.tickets", "nic.tickets", "eplus.tickets", "zig.tickets"],
-  "tienda": ["nic.tienda", "medicinaestetica.tienda", "didi.tienda", "9kmovies.tienda"],
+  "theater": [
+    "nic.theater",
+    "5movierulz.theater"
+  ],
+  "tickets": [
+    "onthestage.tickets",
+    "nic.tickets",
+    "eplus.tickets",
+    "zig.tickets"
+  ],
+  "tienda": [
+    "nic.tienda",
+    "medicinaestetica.tienda",
+    "didi.tienda",
+    "9kmovies.tienda"
+  ],
   "tips": [
     "word.tips",
     "outbound.tips",
@@ -12084,8 +12997,14 @@
     "laser247.tips",
     "wordunscrambler.tips"
   ],
-  "tires": ["nic.tires"],
-  "tirol": ["jungholz.tirol", "liferadio.tirol", "jagerhof.tirol"],
+  "tires": [
+    "nic.tires"
+  ],
+  "tirol": [
+    "jungholz.tirol",
+    "liferadio.tirol",
+    "jagerhof.tirol"
+  ],
   "tj": [
     "google.com.tj",
     "yandex.tj",
@@ -12306,8 +13225,13 @@
     "thiz.top",
     "neurostore.top"
   ],
-  "toshiba": ["global.toshiba"],
-  "total": ["cloud.total", "workspace-access.total"],
+  "toshiba": [
+    "global.toshiba"
+  ],
+  "total": [
+    "cloud.total",
+    "workspace-access.total"
+  ],
   "tours": [
     "hindilinks4u.tours",
     "nic.tours",
@@ -12346,7 +13270,11 @@
     "pointmall.town",
     "deal.town"
   ],
-  "toyota": ["global.toyota", "id.toyota", "toyotatimes-sports.toyota"],
+  "toyota": [
+    "global.toyota",
+    "id.toyota",
+    "toyotatimes-sports.toyota"
+  ],
   "toys": [
     "tbs.toys",
     "tcs.toys",
@@ -12463,7 +13391,9 @@
     "chip.travel",
     "arival.travel"
   ],
-  "trust": ["nccgroup.trust"],
+  "trust": [
+    "nccgroup.trust"
+  ],
   "tt": [
     "google.tt",
     "ift.tt",
@@ -12694,7 +13624,10 @@
     "paper-paper.uno",
     "sayhentai.uno"
   ],
-  "uol": ["pagseguro.uol", "conteudo.uol"],
+  "uol": [
+    "pagseguro.uol",
+    "conteudo.uol"
+  ],
   "us": [
     "zoom.us",
     "sevengames.us",
@@ -12783,8 +13716,13 @@
     "cfn.va",
     "pass.va"
   ],
-  "vacations": ["nic.vacations"],
-  "vanguard": ["de.vanguard", "nic.vanguard"],
+  "vacations": [
+    "nic.vacations"
+  ],
+  "vanguard": [
+    "de.vanguard",
+    "nic.vanguard"
+  ],
   "vc": [
     "google.com.vc",
     "rotero.vc",
@@ -12904,8 +13842,16 @@
     "domain.vg",
     "redbull.vg"
   ],
-  "vi": ["google.co.vi", "nic.vi", "broadband.vi", "sttj.k12.vi", "oli.vi"],
-  "viajes": ["nic.viajes"],
+  "vi": [
+    "google.co.vi",
+    "nic.vi",
+    "broadband.vi",
+    "sttj.k12.vi",
+    "oli.vi"
+  ],
+  "viajes": [
+    "nic.viajes"
+  ],
   "video": [
     "moe.video",
     "qstar.video",
@@ -12928,8 +13874,14 @@
     "kurban.video",
     "wisecut.video"
   ],
-  "vig": ["group.vig"],
-  "villas": ["asia.villas", "nic.villas", "robot.villas"],
+  "vig": [
+    "group.vig"
+  ],
+  "villas": [
+    "asia.villas",
+    "nic.villas",
+    "robot.villas"
+  ],
   "vin": [
     "nexus.vin",
     "nic.vin",
@@ -12996,7 +13948,10 @@
     "pluto.vision",
     "aiden.vision"
   ],
-  "vivo": ["v.vivo", "app.vivo"],
+  "vivo": [
+    "v.vivo",
+    "app.vivo"
+  ],
   "vlaanderen": [
     "katholiekonderwijs.vlaanderen",
     "nsset.vlaanderen",
@@ -13048,9 +14003,21 @@
     "branch.vote",
     "pgslot.vote"
   ],
-  "voting": ["nic.voting"],
-  "voto": ["syosetu.voto", "nic.voto", "ashoo.voto", "kinogo.voto"],
-  "voyage": ["nic.voyage", "greengo.voyage", "ginko.voyage", "vincent.voyage"],
+  "voting": [
+    "nic.voting"
+  ],
+  "voto": [
+    "syosetu.voto",
+    "nic.voto",
+    "ashoo.voto",
+    "kinogo.voto"
+  ],
+  "voyage": [
+    "nic.voyage",
+    "greengo.voyage",
+    "ginko.voyage",
+    "vincent.voyage"
+  ],
   "vu": [
     "google.vu",
     "de.vu",
@@ -13095,8 +14062,12 @@
     "sport.wales",
     "rfc.wales"
   ],
-  "walmart": ["nic.walmart"],
-  "walter": ["nic.walter"],
+  "walmart": [
+    "nic.walmart"
+  ],
+  "walter": [
+    "nic.walter"
+  ],
   "wang": [
     "zwcloud.wang",
     "zhuoyue.wang",
@@ -13140,7 +14111,11 @@
     "mydesiporn.watch",
     "88aa.watch"
   ],
-  "watches": ["loft.watches", "ufabet.watches", "nic.watches"],
+  "watches": [
+    "loft.watches",
+    "ufabet.watches",
+    "nic.watches"
+  ],
   "web.za": [
     "fzmovie.web.za",
     "quicksolve.web.za",
@@ -13171,7 +14146,14 @@
     "hunstanton.webcam",
     "bongo.webcam"
   ],
-  "weber": ["nic.weber", "fr.weber", "uk.weber", "quartzolit.weber", "de.weber", "es.weber"],
+  "weber": [
+    "nic.weber",
+    "fr.weber",
+    "uk.weber",
+    "quartzolit.weber",
+    "de.weber",
+    "es.weber"
+  ],
   "website": [
     "melb.website",
     "pakkitv.website",
@@ -13202,7 +14184,10 @@
     "favori.wedding",
     "sircle.wedding"
   ],
-  "weir": ["global.weir", "nic.weir"],
+  "weir": [
+    "global.weir",
+    "nic.weir"
+  ],
   "wf": [
     "tracker.wf",
     "paper.wf",
@@ -13258,7 +14243,10 @@
     "professional.wiki",
     "schubart.wiki"
   ],
-  "williamhill": ["nic.williamhill", "dns.williamhill"],
+  "williamhill": [
+    "nic.williamhill",
+    "dns.williamhill"
+  ],
   "win": [
     "24xxxx.win",
     "xx999.win",
@@ -13281,7 +14269,9 @@
     "pinco11y.win",
     "youni.win"
   ],
-  "windows": ["nic.windows"],
+  "windows": [
+    "nic.windows"
+  ],
   "wine": [
     "aagmaal.wine",
     "nic.wine",
@@ -13304,7 +14294,9 @@
     "xvideos.wine",
     "axa.wine"
   ],
-  "woodside": ["nic.woodside"],
+  "woodside": [
+    "nic.woodside"
+  ],
   "work": [
     "yaeby.work",
     "contents-group.work",
@@ -13371,7 +14363,9 @@
     "flowswave.world",
     "kiksi.world"
   ],
-  "wow": ["nic.wow"],
+  "wow": [
+    "nic.wow"
+  ],
   "ws": [
     "missav.ws",
     "cbox.ws",
@@ -13416,8 +14410,12 @@
     "hokibet88.wtf",
     "axa.wtf"
   ],
-  "xbox": ["nic.xbox"],
-  "xerox": ["nic.xerox"],
+  "xbox": [
+    "nic.xbox"
+  ],
+  "xerox": [
+    "nic.xerox"
+  ],
   "xin": [
     "nic.xin",
     "lauxanh.xin",
@@ -13444,7 +14442,9 @@
     "xn-----0b4asja8cbew2b4b0gd0edbjm2jpa1b1e9zva7a0347s4da2797e7qri.xn--1ck2e1b",
     "nic.xn--1ck2e1b"
   ],
-  "xn--2scrj9c": ["xn--3rc7bwa7a5hpa.xn--2scrj9c"],
+  "xn--2scrj9c": [
+    "xn--3rc7bwa7a5hpa.xn--2scrj9c"
+  ],
   "xn--3e0b707e": [
     "xn--vg1b14l6tk.xn--3e0b707e",
     "xn--h32bi4v.xn--3e0b707e",
@@ -13455,8 +14455,12 @@
     "xn--hk3b17f.xn--3e0b707e",
     "xn--2i0b10rqve.xn--3e0b707e"
   ],
-  "xn--55qx5d": ["xn--gps-8y0gm25n.xn--55qx5d"],
-  "xn--5tzm5g": ["nic.xn--5tzm5g"],
+  "xn--55qx5d": [
+    "xn--gps-8y0gm25n.xn--55qx5d"
+  ],
+  "xn--5tzm5g": [
+    "nic.xn--5tzm5g"
+  ],
   "xn--6frz82g": [
     "area188zam.xn--6frz82g",
     "obs188jadi.xn--6frz82g",
@@ -13502,7 +14506,9 @@
     "xn--d1acvi.xn--80aswg",
     "xn----btbhgbpv1d7d.xn--80aswg"
   ],
-  "xn--90ae": ["xn----7sbkofbbj4akz.xn--90ae"],
+  "xn--90ae": [
+    "xn----7sbkofbbj4akz.xn--90ae"
+  ],
   "xn--90ais": [
     "xn----7sbb3acajbee5aggvnq.xn--90ais",
     "xn----8sbec1b1ad1ae2f.xn--90ais",
@@ -13517,27 +14523,50 @@
     "7171.xn--90ais",
     "xn----7sbgfh2alwzdhpc0c.xn--90ais"
   ],
-  "xn--9dbq2a": ["xn----8hcborozt8bdd.xn--9dbq2a"],
-  "xn--c1avg": ["xn--d1asm.xn--c1avg", "nic.xn--c1avg", "xn--80aaig9ahr.xn--c1avg"],
-  "xn--czrs0t": ["nic.xn--czrs0t"],
+  "xn--9dbq2a": [
+    "xn----8hcborozt8bdd.xn--9dbq2a"
+  ],
+  "xn--c1avg": [
+    "xn--d1asm.xn--c1avg",
+    "nic.xn--c1avg",
+    "xn--80aaig9ahr.xn--c1avg"
+  ],
+  "xn--czrs0t": [
+    "nic.xn--czrs0t"
+  ],
   "xn--d1acj3b": [
     "xn--80aafey1amqq.xn--d1acj3b",
     "xn--80akpwk.xn--d1acj3b",
     "xn--80aalcbc2bocdadlpp9nfk.xn--d1acj3b",
     "xn--80akhbyjw.xn--d1acj3b"
   ],
-  "xn--fiqs8s": ["_wildcard_.xn--fiqs8s", "xn--lovu62d.xn--fiqs8s", "xn--0trq88c5upeii.xn--fiqs8s"],
-  "xn--fiqz9s": ["_wildcard_.xn--fiqz9s"],
-  "xn--fjq720a": ["nic.xn--fjq720a"],
-  "xn--fpcrj9c3d": ["xn--joc6a9di0b9hmd.xn--fpcrj9c3d"],
-  "xn--g2xx48c": ["nic.xn--g2xx48c"],
+  "xn--fiqs8s": [
+    "_wildcard_.xn--fiqs8s",
+    "xn--lovu62d.xn--fiqs8s",
+    "xn--0trq88c5upeii.xn--fiqs8s"
+  ],
+  "xn--fiqz9s": [
+    "_wildcard_.xn--fiqz9s"
+  ],
+  "xn--fjq720a": [
+    "nic.xn--fjq720a"
+  ],
+  "xn--fpcrj9c3d": [
+    "xn--joc6a9di0b9hmd.xn--fpcrj9c3d"
+  ],
+  "xn--g2xx48c": [
+    "nic.xn--g2xx48c"
+  ],
   "xn--h2brj9c": [
     "xn--11b7cb3a6a.xn--h2brj9c",
     "xn--l1b6a9di5a0j.xn--h2brj9c",
     "xn--d2b1ag0dl.xn--h2brj9c",
     "xn--11b3cgab9b4bm5d.xn--h2brj9c"
   ],
-  "xn--i1b6b1a6a2e": ["xn--l2bmcno7cen.xn--i1b6b1a6a2e", "nic.xn--i1b6b1a6a2e"],
+  "xn--i1b6b1a6a2e": [
+    "xn--l2bmcno7cen.xn--i1b6b1a6a2e",
+    "nic.xn--i1b6b1a6a2e"
+  ],
   "xn--j1amh": [
     "xn--41-4lcpj.xn--j1amh",
     "xn--80adi8aaufcj8j.xn--j1amh",
@@ -13555,8 +14584,12 @@
     "xn--12c2b2bzak7aj0a7jrc.xn--mk1bu44c",
     "xn--22cer5b2gl4d6eh5d.xn--mk1bu44c"
   ],
-  "xn--ngbc5azd": ["nic.xn--ngbc5azd"],
-  "xn--nqv7f": ["nic.xn--nqv7f"],
+  "xn--ngbc5azd": [
+    "nic.xn--ngbc5azd"
+  ],
+  "xn--nqv7f": [
+    "nic.xn--nqv7f"
+  ],
   "xn--p1acf": [
     "nic.xn--p1acf",
     "xn--80ahmgctc9ac5h.xn--p1acf",
@@ -13593,16 +14626,29 @@
     "xn--80adic7alej3d.xn--p1ai",
     "xn--90asjdo3a.xn--p1ai"
   ],
-  "xn--q9jyb4c": ["xn--nckua8gwd.xn--q9jyb4c", "xn--u9j6f5etbb5cc8mq305d.xn--q9jyb4c"],
-  "xn--ses554g": ["xn--vvvy5gw95a.xn--ses554g"],
+  "xn--q9jyb4c": [
+    "xn--nckua8gwd.xn--q9jyb4c",
+    "xn--u9j6f5etbb5cc8mq305d.xn--q9jyb4c"
+  ],
+  "xn--ses554g": [
+    "xn--vvvy5gw95a.xn--ses554g"
+  ],
   "xn--t60b56a": [
     "xn--9d0b3b09ur76a0vam4zga.xn--t60b56a",
     "xn--9l0b15itzcca83pcvb05ly0cba23wo3jnp6avoctu0d.xn--t60b56a"
   ],
-  "xn--unup4y": ["nic.xn--unup4y"],
-  "xn--vhquv": ["nic.xn--vhquv"],
-  "xn--vuq861b": ["xn--eqrt2g.xn--vuq861b"],
-  "xn--zfr164b": ["xn--fiq2a77c26ed7c94aipe3obthcs1bhel26dno4bxna.xn--zfr164b"],
+  "xn--unup4y": [
+    "nic.xn--unup4y"
+  ],
+  "xn--vhquv": [
+    "nic.xn--vhquv"
+  ],
+  "xn--vuq861b": [
+    "xn--eqrt2g.xn--vuq861b"
+  ],
+  "xn--zfr164b": [
+    "xn--fiq2a77c26ed7c94aipe3obthcs1bhel26dno4bxna.xn--zfr164b"
+  ],
   "xxx": [
     "rule34.xxx",
     "solopornoitaliani.xxx",
@@ -13669,8 +14715,12 @@
     "angkasetan.yachts",
     "porntrex.yachts"
   ],
-  "yahoo": ["nic.yahoo"],
-  "yamaxun": ["nic.yamaxun"],
+  "yahoo": [
+    "nic.yahoo"
+  ],
+  "yamaxun": [
+    "nic.yamaxun"
+  ],
   "yandex": [
     "eda.yandex",
     "cr.yandex",
@@ -13750,7 +14800,12 @@
     "curatedfor.you",
     "b52.you"
   ],
-  "youtube": ["blog.youtube", "about.youtube", "www.youtube", "artists.youtube"],
+  "youtube": [
+    "blog.youtube",
+    "about.youtube",
+    "www.youtube",
+    "artists.youtube"
+  ],
   "yt": [
     "hub.yt",
     "int.yt",
@@ -13795,8 +14850,13 @@
     "tnc.edu.za",
     "fundasentrum.org.za"
   ],
-  "zappos": ["nic.zappos", "itc.zappos"],
-  "zero": ["nic.zero"],
+  "zappos": [
+    "nic.zappos",
+    "itc.zappos"
+  ],
+  "zero": [
+    "nic.zero"
+  ],
   "zip": [
     "vcloud.zip",
     "pekora.zip",
@@ -13863,7 +14923,9 @@
     "9win.zone",
     "123-movies.zone"
   ],
-  "zuerich": ["nic.zuerich"],
+  "zuerich": [
+    "nic.zuerich"
+  ],
   "zw": [
     "google.co.zw",
     "zimswitch.co.zw",
