@@ -8,6 +8,7 @@
 // RFC 9083's objects are touched, by name: an extension's own objects (redacted, vcardArray)
 // are left as the server sent them. The names an answer is checked against (ldhName,
 // unicodeName) are left alone too, so that check sees what the server sent.
+import ipaddr from 'ipaddr.js';
 
 // members that hold a list of objects, each one conformed in turn
 const OBJECT_LISTS = new Set([
@@ -138,14 +139,17 @@ function asList<T>(
 }
 
 // an object's IP addresses as { v4: [...], v6: [...] }. Some servers send a list of objects,
-// each with one family's addresses. An address sent bare is filed by its form
+// each with one family's addresses. An address sent bare is filed by its family, and a bare
+// string that is not an address is dropped
+function bareAddress(item: string): Bag[] {
+  if (ipaddr.IPv4.isValidFourPartDecimal(item)) return [{ v4: [item] }];
+  if (ipaddr.IPv6.isValid(item)) return [{ v6: [item] }];
+  return [];
+}
+
 function asIpAddresses(value: unknown, fixes?: RdapConformFixes): Bag | undefined {
   const parts = (Array.isArray(value) ? (value as unknown[]) : [value]).flatMap(item =>
-    typeof item === 'string'
-      ? [{ [item.includes(':') ? 'v6' : 'v4']: [item] }]
-      : isBag(item)
-        ? [item]
-        : []
+    typeof item === 'string' ? bareAddress(item) : isBag(item) ? [item] : []
   );
   if (!parts.length) return undefined;
   if (!isBag(value)) fixes?.add('ipAddresses merged');

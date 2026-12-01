@@ -173,7 +173,9 @@ describe('conformRdap', () => {
   });
 
   it('files bare addresses by their form instead of dropping them', () => {
-    expect(conform({ ipAddresses: ['192.0.2.1', '2001:db8::1', 7] }).data).toEqual({
+    expect(
+      conform({ ipAddresses: ['192.0.2.1', '2001:db8::1', 7, 'ns1.example', 'foo:bar'] }).data
+    ).toEqual({
       ipAddresses: { v4: ['192.0.2.1'], v6: ['2001:db8::1'] },
     });
     expect(conform({ ipAddresses: '192.0.2.1' }).data).toEqual({
