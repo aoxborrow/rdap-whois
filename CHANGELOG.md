@@ -9,6 +9,8 @@ Routing data (which server answers for which TLD) changes in patch releases, lis
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-01
+
 ### Changed
 
 - WHOIS and RDAP routing for domains read one resolved table, `data/tlds.json`, generated
@@ -27,6 +29,29 @@ Routing data (which server answers for which TLD) changes in patch releases, lis
   about the name asked for is unchanged. So .网址 names, whose registrar
   sends the first two, no longer break code that trusts the RFC, and their record's
   `dnssec` is `false` instead of `null`; a WebNIC domain's record has its nameservers.
+  `RdapDsData.digestType` is typed `number` to match.
+
+### Fixed
+
+- An RDAP server given as `http://host:80/` upgrades to `https://host/`, not
+  `https://host:80/`. Any other explicit port is kept.
+- WHOIS dates with a space after the `T` (`2026-06-10T 03:02:23Z`, whois.french-connexion.com)
+  parse.
+- `Registrar Expiration Date` is read as the expiration date (and the registrar's
+  expiration date), as `Registrar Registration Expiration Date` already was.
+- An EPP status followed by an HTML link (whois.hupo.com) is read as the bare status code.
+
+### Routing data
+
+- 1,386 of 1,445 TLDs: 1,203 over RDAP and 1,250 over WHOIS.
+- .pr: WHOIS moves to whois.identitydigital.services, and RDAP is new at
+  https://rdap.identitydigital.services/rdap/ (both from IANA).
+- New WHOIS for the CentralNic second-level zones ae.org, africa.com, ar.com, com.de and
+  com.se (whois.centralnic.com), and co.com (whois.centralnic.net).
+- No WHOIS any more for .fj, .ggee, .pioneer and .zara: each server was dead for weeks and
+  IANA dropped it, and each zone still has RDAP.
+- No RDAP any more for .xihuan, which IANA took out of its bootstrap file. WHOIS stays at
+  whois.teleinfo.cn.
 
 ## [0.1.0] - 2026-11-22
 
