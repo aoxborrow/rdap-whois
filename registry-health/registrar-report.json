@@ -1,5 +1,5 @@
 {
-  "probedAt": "2026-11-27T09:36:35.008Z",
+  "probedAt": "2026-12-01T03:52:37.667Z",
   "coverage": {
     "accredited": 3323,
     "whois": 2383,
@@ -10,42 +10,38 @@
     "rdapBases": 475
   },
   "healthy": {
-    "whois": 2275,
-    "rdap": 3229,
-    "either": 3243
+    "whois": 2273,
+    "rdap": 3226,
+    "either": 3240
   },
   "servers": {
     "whois": {
       "dead-candidate": 75,
-      "healthy": 180,
-      "suspect": 6,
+      "healthy": 178,
+      "notfound-fp": 17,
+      "suspect": 5,
       "refused": 3,
-      "notfound-fp": 16
+      "throttled": 2
     },
     "rdap": {
-      "suspect": 55,
       "healthy": 385,
-      "dead-candidate": 34,
-      "throttled": 1
+      "suspect": 55,
+      "dead-candidate": 30,
+      "throttled": 5
     }
   },
   "parse": {
     "minScore": 7,
-    "answered": 173,
-    "parsed": 173,
-    "registrarsAnswered": 2268,
-    "registrarsParsed": 2268,
+    "answered": 172,
+    "parsed": 172,
+    "registrarsAnswered": 2267,
+    "registrarsParsed": 2267,
     "unparsed": [],
     "noRecord": [
       {
         "host": "grs-whois.aliyun.com",
         "registrars": 1,
         "firstLine": "Allow only queries : com,net,cc,tv"
-      },
-      {
-        "host": "rdap.routing.net",
-        "registrars": 1,
-        "firstLine": "Query Limit reached"
       },
       {
         "host": "whois.domainoriental.com",
@@ -74,5 +70,5 @@
       }
     ]
   },
-  "elapsedSeconds": 204
+  "elapsedSeconds": 177
 }
