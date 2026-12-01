@@ -28,6 +28,9 @@ export type RegistrarReport = {
     // answered healthy with none of the record's fields: a notice, not a record
     noRecord: Array<{ host: string; registrars: number; firstLine: string }>;
   };
+  // RDAP bases that answered with shapes the library conformed, and what it changed. Absent
+  // from a report written before this was measured
+  conformed?: Array<{ host: string; registrars: number; fixes: string[] }>;
   elapsedSeconds: number;
 };
 
@@ -44,6 +47,7 @@ export function renderRegistrarSection(): string {
     healthy,
     servers,
     parse,
+    conformed,
     elapsedSeconds,
   } = JSON.parse(readFileSync(REGISTRAR_REPORT_FILE, 'utf8')) as RegistrarReport;
   const lines = [
@@ -77,6 +81,18 @@ export function renderRegistrarSection(): string {
       ''
     );
     for (const n of parse.noRecord.slice(0, 20)) lines.push(`- ${n.host}: \`${n.firstLine}\``);
+    lines.push('');
+  }
+  if (conformed?.length) {
+    lines.push(
+      `RDAP bases whose answer needed conforming to RFC 9083's shapes (${conformed.length}):`,
+      ''
+    );
+    for (const c of conformed) {
+      lines.push(
+        `- ${c.host} (${c.registrars} registrar${c.registrars === 1 ? '' : 's'}): ${c.fixes.join(', ')}`
+      );
+    }
     lines.push('');
   }
   return lines.join('\n');

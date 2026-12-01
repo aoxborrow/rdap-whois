@@ -8,6 +8,7 @@ import {
   RdapWhoisError,
 } from '../errors';
 import { abortable, abortReason, deadline } from '../net/deadline';
+import { conformRdap } from './conform';
 import type { RdapErrorResponse, RdapResponse } from './types';
 import { isErrorResponse, isRdapResponse } from './utils';
 
@@ -270,6 +271,7 @@ export function interpretRdapResponse(http: RdapHttpResponse, url: string): Rdap
   }
 
   if (isRdapResponse(json)) {
+    conformRdap(json);
     const bodyCode = errorCodeOf(json);
     if (bodyCode === null) {
       // an object with a non-2xx status is still the server's answer

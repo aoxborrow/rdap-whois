@@ -14,6 +14,19 @@ Routing data (which server answers for which TLD) changes in patch releases, lis
 - WHOIS and RDAP routing for domains read one resolved table, `data/tlds.json`, generated
   from the routing layers, with the layer each server came from. RDAP no longer merges its
   layers when the library loads. Every zone routes as before.
+- An RDAP hop's `data`, and the record built from it, now come in the shapes RFC 9083 gives
+  their members, even when a server sends something else. A `description` sent as one string
+  is a list of one; `delegationSigned` and `zoneSigned` sent as `"true"` or `"false"` are
+  booleans; `maxSigLife`, `keyTag`, `algorithm` and `digestType` sent as strings are
+  numbers; a lone link, remark or public ID sent as an object is a list of one; a handle sent
+  as a number is a string; a member sent in another case (`nameServers`, `eventDate` as
+  `eventdate`) gets its own name; nameserver addresses sent as a list are `{ v4, v6 }`. A
+  member that cannot be brought to its shape, `null` included, is left out (a list keeps the
+  items that can be), and an event with no action or date is dropped; the lookup still
+  succeeds. `ldhName` and `unicodeName` are left as sent, so the check that an answer is
+  about the name asked for is unchanged. So .网址 names, whose registrar
+  sends the first two, no longer break code that trusts the RFC, and their record's
+  `dnssec` is `false` instead of `null`; a WebNIC domain's record has its nameservers.
 
 ## [0.1.0] - 2026-11-22
 

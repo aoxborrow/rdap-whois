@@ -1,0 +1,237 @@
+{
+  "rdapConformance": [
+    "rdap_level_0",
+    "icann_rdap_technical_implementation_guide_0",
+    "icann_rdap_response_profile_0"
+  ],
+  "objectClassName": "domain",
+  "notices": [
+    {
+      "description": [
+        "For more information on domain status codes, please visit https://icann.org/epp",
+        "",
+        "NOTICE: The expiration date displayed in this record is the date the",
+        "registrar's sponsorship of the domain name registration in the registry is",
+        "currently set to expire. This date does not necessarily reflect the expiration",
+        "date of the domain name registrant's agreement with the sponsoring",
+        "registrar. Users may consult the sponsoring registrar's Whois database to",
+        "view the registrar's reported date of expiration for this registration.",
+        "",
+        "TERMS OF USE: .网址(.xn--ses554g) Registry Operator， has collected this information for the WHOIS database through an ICANN-Accredited Registrar and do not guarantee its accuracy or completeness. This information is provided to you only for lawful purposes， and under no circumstances should be used: (1) to allow， enable， or otherwise support the transmission of mass unsolicited， commercial advertising or solicitations via direct mail， electronic mail， or by telephone; (2) in contravention of any applicable data and privacy protection acts; or (3) to enable high volume， automated， electronic processes that apply to the registry (or its systems). Compilation， repackaging， dissemination， or other use of the WHOIS database in its entirety， or of a substantial portion thereof， is not allowed without .网址 registrys prior written permission. .网址 registry reserves the right to modify or change these conditions at any time without prior or subsequent notification of any kind. By executing this query， in any manner whatsoever， you agree to abide by these terms."
+      ],
+      "links": [
+        {
+          "href": "http://www.nic.xn--ses554g",
+          "title": "Terms of Use"
+        }
+      ],
+      "title": "Terms of Use"
+    },
+    {
+      "description": [
+        "For more information on domain status codes, please visit https://icann.org/epp"
+      ],
+      "links": [
+        {
+          "rel": "related",
+          "href": "https://icann.org/epp",
+          "type": "text/html",
+          "value": "https://icann.org/epp"
+        }
+      ],
+      "title": "Status Codes"
+    },
+    {
+      "description": [
+        "URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf"
+      ],
+      "links": [
+        {
+          "rel": "related",
+          "href": "https://www.icann.org/wicf",
+          "type": "text/html",
+          "value": "https://www.icann.org/wicf"
+        }
+      ],
+      "title": "RDDS Inaccuracy Complaint Form"
+    }
+  ],
+  "port43": "whois.nic.xn--ses554g",
+  "secureDNS": {
+    "delegationSigned": "false"
+  },
+  "events": [
+    {
+      "eventAction": "registration",
+      "eventDate": "2014-04-15T03:09:53.000Z"
+    },
+    {
+      "eventAction": "expiration",
+      "eventDate": "2033-04-15T03:09:53.000Z"
+    },
+    {
+      "eventAction": "last update of RDAP database",
+      "eventDate": "2026-12-01T05:45:32.044Z"
+    }
+  ],
+  "status": [
+    "active"
+  ],
+  "ldhName": "nic.xn--ses554g",
+  "unicodeName": "nic.网址",
+  "nameservers": [
+    {
+      "objectClassName": "nameserver",
+      "ldhName": "nswz1.knetreg.cn",
+      "unicodeName": "nswz1.knetreg.cn"
+    },
+    {
+      "objectClassName": "nameserver",
+      "ldhName": "nswz2.knetreg.cn",
+      "unicodeName": "nswz2.knetreg.cn"
+    }
+  ],
+  "entities": [
+    {
+      "objectClassName": "entity",
+      "remarks": [
+        {
+          "description": "The object does not contain all data due to lack of authorization.",
+          "title": "Data Policy",
+          "type": "object truncated due to authorization"
+        },
+        {
+          "description": "Some of the data in this object has been removed.",
+          "title": "REDACTED FOR PRIVACY",
+          "type": "object truncated due to authorization"
+        },
+        {
+          "description": "Please query the RDDS service of the Registrar of Record identified in this output for information on how to contact the Registrant of the queried domain name.",
+          "title": "EMAIL REDACTED FOR PRIVACY",
+          "type": "object truncated due to authorization"
+        }
+      ],
+      "roles": [
+        "registrant",
+        "administrative",
+        "technical"
+      ],
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "iso-3166-1-alpha-2",
+            {},
+            "text",
+            "CN"
+          ]
+        ]
+      ]
+    },
+    {
+      "objectClassName": "entity",
+      "roles": [
+        "registrar"
+      ],
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "中网瑞吉思（天津）科技有限公司"
+          ],
+          [
+            "tel",
+            {
+              "type": "fax"
+            },
+            "text",
+            "01062506502"
+          ],
+          [
+            "iso-3166-1-alpha-2",
+            {},
+            "text",
+            "CN"
+          ]
+        ]
+      ],
+      "handle": "3225",
+      "entities": [
+        {
+          "objectClassName": "entity",
+          "roles": [
+            "abuse"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "email",
+                {},
+                "text",
+                "abuse@knetreg.cn"
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "Knet Registrar Co. Ltd"
+              ],
+              [
+                "org",
+                {},
+                "text",
+                "中网瑞吉思（天津）科技有限公司"
+              ],
+              [
+                "tel",
+                {
+                  "type": "voice"
+                },
+                "text",
+                "tel:4000800066"
+              ]
+            ]
+          ],
+          "handle": "not applicable"
+        }
+      ],
+      "publicIds": [
+        {
+          "identifier": "3225",
+          "type": "IANA Registrar ID"
+        }
+      ]
+    }
+  ],
+  "handle": "7129a15846f14161a77b3a450fc0bc12",
+  "links": [
+    {
+      "rel": "self",
+      "href": "https://rdap.knetreg.cn/domain/nic.xn--ses554g",
+      "type": "application/rdap+json",
+      "value": "https://rdap.knetreg.cn/domain/nic.xn--ses554g"
+    }
+  ]
+}

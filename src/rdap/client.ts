@@ -42,6 +42,7 @@ import {
   type RdapAnswer,
   type RdapHttpResponse,
 } from './request';
+import { conformRdap } from './conform';
 import { getRdapServer, getServerType as getRdapServerType } from './servers';
 import type { RdapResponse, RdapServerType } from './types';
 import {
@@ -118,7 +119,7 @@ function rdapErrorBody(error: unknown): RdapResponse | null {
       body = null;
     }
   }
-  return isRdapResponse(body) && isErrorResponse(body) ? body : null;
+  return isRdapResponse(body) && isErrorResponse(body) ? conformRdap(body) : null;
 }
 
 // the fetch to make one RDAP request with, and whether it goes through a proxy
