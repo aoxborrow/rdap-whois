@@ -138,11 +138,17 @@ function asList<T>(
 }
 
 // an object's IP addresses as { v4: [...], v6: [...] }. Some servers send a list of objects,
-// each with one family's addresses
+// each with one family's addresses. An address sent bare is filed by its form
 function asIpAddresses(value: unknown, fixes?: RdapConformFixes): Bag | undefined {
-  const parts = Array.isArray(value) ? value.filter(isBag) : isBag(value) ? [value] : [];
+  const parts = (Array.isArray(value) ? (value as unknown[]) : [value]).flatMap(item =>
+    typeof item === 'string'
+      ? [{ [item.includes(':') ? 'v6' : 'v4']: [item] }]
+      : isBag(item)
+        ? [item]
+        : []
+  );
   if (!parts.length) return undefined;
-  if (Array.isArray(value)) fixes?.add('ipAddresses merged');
+  if (!isBag(value)) fixes?.add('ipAddresses merged');
   const merged: Bag = {};
   for (const family of ['v4', 'v6']) {
     const lists = parts.map(part => asList(`ipAddresses.${family}`, part[family], asString, fixes));

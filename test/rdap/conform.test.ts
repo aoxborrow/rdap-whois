@@ -172,6 +172,15 @@ describe('conformRdap', () => {
     });
   });
 
+  it('files bare addresses by their form instead of dropping them', () => {
+    expect(conform({ ipAddresses: ['192.0.2.1', '2001:db8::1', 7] }).data).toEqual({
+      ipAddresses: { v4: ['192.0.2.1'], v6: ['2001:db8::1'] },
+    });
+    expect(conform({ ipAddresses: '192.0.2.1' }).data).toEqual({
+      ipAddresses: { v4: ['192.0.2.1'] },
+    });
+  });
+
   it('leaves members RFC 9083 does not define as they are', () => {
     const redacted = [
       { name: { type: 'Registrant Name' }, reason: { description: 'Server policy' } },
