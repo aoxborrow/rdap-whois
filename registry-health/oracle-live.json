@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T04:05:26.683Z",
+  "generatedAt": "2026-12-08T03:16:36.958Z",
   "mode": "live",
   "oracles": [
     "whoiser",
@@ -7,55 +7,37 @@
     "weppos",
     "rdap"
   ],
-  "compared": 21,
+  "compared": 11,
   "oracleStats": {
     "whoiser": {
-      "parsed": 21,
+      "parsed": 11,
       "errors": 0,
       "notFound": 0
     },
     "likexian": {
-      "parsed": 19,
-      "errors": 2,
+      "parsed": 11,
+      "errors": 0,
       "notFound": 0
     },
     "weppos": {
-      "parsed": 21,
+      "parsed": 11,
       "errors": 0,
       "notFound": 0
     },
     "rdap": {
-      "parsed": 17,
+      "parsed": 8,
       "errors": 0,
       "notFound": 0
     }
   },
   "buckets": {
-    "we-missing": 15,
-    "value-mismatch": 6,
-    "we-extra": 8
+    "we-missing": 9,
+    "value-mismatch": 1,
+    "we-extra": 3
   },
-  "groups": 29,
+  "groups": 13,
   "byKey": {
-    "whois.dotukr.com|creation_date|value-mismatch": {
-      "count": 1,
-      "maxAgree": 1,
-      "oracles": [
-        "whoiser"
-      ],
-      "top100": false,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "xn--80aaukc.xn--j1amh",
-          "ours": "2015-10-27T18:39:48Z",
-          "votes": {
-            "whoiser": "27-Oct-2015 18:39:48 UTC"
-          }
-        }
-      ]
-    },
-    "whois.dotukr.com|domain_name|we-extra": {
+    "whois.amnic.net|registrant_name|we-extra": {
       "count": 1,
       "maxAgree": 0,
       "oracles": [],
@@ -63,303 +45,77 @@
       "top100Strong": false,
       "samples": [
         {
-          "query": "xn--80aaukc.xn--j1amh",
-          "ours": "казка.укр",
+          "query": "shtemaran.am",
+          "ours": "domain privacy",
           "votes": {}
         }
       ]
     },
-    "whois.dotukr.com|expiration_date|value-mismatch": {
-      "count": 1,
-      "maxAgree": 1,
-      "oracles": [
-        "whoiser"
-      ],
-      "top100": false,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "xn--80aaukc.xn--j1amh",
-          "ours": "2028-10-27T17:39:48Z",
-          "votes": {
-            "whoiser": "27-Oct-2028 17:39:48 UTC"
-          }
-        }
-      ]
-    },
-    "whois.dotukr.com|nameservers|we-extra": {
-      "count": 1,
-      "maxAgree": 0,
-      "oracles": [],
-      "top100": false,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "xn--80aaukc.xn--j1amh",
-          "ours": [
-            "ns10.uadns.com",
-            "ns11.uadns.com",
-            "ns12.uadns.com"
-          ],
-          "votes": {}
-        }
-      ]
-    },
-    "whois.dotukr.com|registrant_name|we-extra": {
-      "count": 1,
-      "maxAgree": 0,
-      "oracles": [],
-      "top100": false,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "xn--80aaukc.xn--j1amh",
-          "ours": "hidden",
-          "votes": {}
-        }
-      ]
-    },
-    "whois.dotukr.com|status|we-extra": {
-      "count": 1,
-      "maxAgree": 0,
-      "oracles": [],
-      "top100": false,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "xn--80aaukc.xn--j1amh",
-          "ours": [
-            "ok"
-          ],
-          "votes": {}
-        }
-      ]
-    },
-    "whois.dotukr.com|updated_date|value-mismatch": {
-      "count": 1,
-      "maxAgree": 1,
-      "oracles": [
-        "whoiser"
-      ],
-      "top100": false,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "xn--80aaukc.xn--j1amh",
-          "ours": "2026-09-24T07:42:02Z",
-          "votes": {
-            "whoiser": "24-Sep-2026 07:42:02 UTC"
-          }
-        }
-      ]
-    },
-    "whois.kg|admin_email|we-extra": {
-      "count": 1,
-      "maxAgree": 0,
-      "oracles": [],
-      "top100": false,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "kutbilim.kg",
-          "ours": "kutbilims@gmail.com",
-          "votes": {}
-        }
-      ]
-    },
-    "whois.kg|admin_name|we-extra": {
-      "count": 1,
-      "maxAgree": 0,
-      "oracles": [],
-      "top100": false,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "kutbilim.kg",
-          "ours": "учреждение \"медиа центр \"кут билим\" при министерстве образования и науки кыргызской республики",
-          "votes": {}
-        }
-      ]
-    },
-    "whois.kg|status|value-mismatch": {
-      "count": 1,
-      "maxAgree": 1,
-      "oracles": [
-        "rdap"
-      ],
-      "top100": false,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "kutbilim.kg",
-          "ours": [
-            "active"
-          ],
-          "votes": {
-            "rdap": [
-              "ok"
-            ]
-          }
-        }
-      ]
-    },
-    "whois.kg|tech_email|we-extra": {
-      "count": 1,
-      "maxAgree": 0,
-      "oracles": [],
-      "top100": false,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "kutbilim.kg",
-          "ours": "kutbilims@gmail.com",
-          "votes": {}
-        }
-      ]
-    },
-    "whois.kg|tech_name|we-extra": {
-      "count": 1,
-      "maxAgree": 0,
-      "oracles": [],
-      "top100": false,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "kutbilim.kg",
-          "ours": "учреждение \"медиа центр \"кут билим\" при министерстве образования и науки кыргызской республики",
-          "votes": {}
-        }
-      ]
-    },
-    "whois.kg|updated_date|value-mismatch": {
-      "count": 1,
-      "maxAgree": 1,
-      "oracles": [
-        "rdap"
-      ],
-      "top100": false,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "kutbilim.kg",
-          "ours": "2026-07-21T17:03:05Z",
-          "votes": {
-            "rdap": "2026-07-21T11:03:05Z"
-          }
-        }
-      ]
-    },
-    "whois.nic.ar|registrant_name|value-mismatch": {
-      "count": 1,
-      "maxAgree": 1,
-      "oracles": [
-        "whoiser"
-      ],
-      "top100": true,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "beautyweb.com.ar",
-          "ours": "vmp sa",
-          "votes": {
-            "whoiser": "30714995312"
-          }
-        }
-      ]
-    },
-    "whois.nic.ar|registrant_org|we-missing": {
+    "whois.amnic.net|registrant_org|we-missing": {
       "count": 1,
       "maxAgree": 1,
       "oracles": [
         "likexian"
       ],
-      "top100": true,
+      "top100": false,
       "top100Strong": false,
       "samples": [
         {
-          "query": "beautyweb.com.ar",
+          "query": "shtemaran.am",
           "ours": null,
           "votes": {
-            "likexian": "30714995312"
+            "likexian": "domain privacy,name.am,domain registration, domain marketplace, backorder, hosting etc., -,am"
           }
         }
       ]
     },
-    "whois.nic.ar|status|we-missing": {
+    "whois.gg|creation_date|we-extra": {
+      "count": 1,
+      "maxAgree": 0,
+      "oracles": [],
+      "top100": false,
+      "top100Strong": false,
+      "samples": [
+        {
+          "query": "racecontrol.gg",
+          "ours": "2024-02-13T11:16:06Z",
+          "votes": {}
+        }
+      ]
+    },
+    "whois.gg|registrar_name|value-mismatch": {
       "count": 1,
       "maxAgree": 1,
       "oracles": [
-        "rdap"
+        "whoiser"
       ],
-      "top100": true,
+      "top100": false,
       "top100Strong": false,
       "samples": [
         {
-          "query": "beautyweb.com.ar",
-          "ours": null,
+          "query": "racecontrol.gg",
+          "ours": "gandi sas",
           "votes": {
-            "rdap": [
-              "ok"
-            ]
+            "whoiser": "gandi sas (http://www.gandi.net)"
           }
         }
       ]
     },
-    "whois.nic.blog|registrant_name|we-missing": {
+    "whois.gg|registrar_url|we-extra": {
       "count": 1,
-      "maxAgree": 1,
-      "oracles": [
-        "rdap"
-      ],
-      "top100": true,
+      "maxAgree": 0,
+      "oracles": [],
+      "top100": false,
       "top100Strong": false,
       "samples": [
         {
-          "query": "pornorama.blog",
-          "ours": null,
-          "votes": {
-            "rdap": "dynadot privacy service"
-          }
+          "query": "racecontrol.gg",
+          "ours": "www.gandi.net",
+          "votes": {}
         }
       ]
     },
-    "whois.nic.blog|registrant_org|we-missing": {
-      "count": 1,
-      "maxAgree": 1,
-      "oracles": [
-        "rdap"
-      ],
-      "top100": true,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "pornorama.blog",
-          "ours": null,
-          "votes": {
-            "rdap": "super privacy service ltd c/o dynadot"
-          }
-        }
-      ]
-    },
-    "whois.nic.design|registrant_name|we-missing": {
-      "count": 1,
-      "maxAgree": 1,
-      "oracles": [
-        "rdap"
-      ],
-      "top100": true,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "itembox.design",
-          "ours": null,
-          "votes": {
-            "rdap": "yosikazu sueda"
-          }
-        }
-      ]
-    },
-    "whois.nic.download|registrant_name|we-missing": {
+    "whois.lbdr.org.lb|registrant_org|we-missing": {
       "count": 1,
       "maxAgree": 1,
       "oracles": [
@@ -369,7 +125,61 @@
       "top100Strong": false,
       "samples": [
         {
-          "query": "xchina.download",
+          "query": "olx.com.lb",
+          "ours": null,
+          "votes": {
+            "rdap": "olx b.v."
+          }
+        }
+      ]
+    },
+    "whois.nic.amex|registrant_name|we-missing": {
+      "count": 1,
+      "maxAgree": 1,
+      "oracles": [
+        "rdap"
+      ],
+      "top100": false,
+      "top100Strong": false,
+      "samples": [
+        {
+          "query": "m.amex",
+          "ours": null,
+          "votes": {
+            "rdap": "american express travel related services company, inc."
+          }
+        }
+      ]
+    },
+    "whois.nic.rent|registrant_email|we-missing": {
+      "count": 1,
+      "maxAgree": 1,
+      "oracles": [
+        "rdap"
+      ],
+      "top100": false,
+      "top100Strong": false,
+      "samples": [
+        {
+          "query": "kinogo.rent",
+          "ours": null,
+          "votes": {
+            "rdap": "6bc8f554f0e849b58117329629645438.protect@withheldforprivacy.com"
+          }
+        }
+      ]
+    },
+    "whois.nic.rent|registrant_name|we-missing": {
+      "count": 1,
+      "maxAgree": 1,
+      "oracles": [
+        "rdap"
+      ],
+      "top100": false,
+      "top100Strong": false,
+      "samples": [
+        {
+          "query": "kinogo.rent",
           "ours": null,
           "votes": {
             "rdap": "privacy service provided by withheld for privacy llc"
@@ -377,7 +187,7 @@
         }
       ]
     },
-    "whois.nic.giving|registrant_email|we-missing": {
+    "whois.nic.rent|registrant_org|we-missing": {
       "count": 1,
       "maxAgree": 1,
       "oracles": [
@@ -387,15 +197,15 @@
       "top100Strong": false,
       "samples": [
         {
-          "query": "cum.giving",
+          "query": "canopy.rent",
           "ours": null,
           "votes": {
-            "rdap": "https://porkbun.com/whois/contact/registrant/cum.giving"
+            "rdap": "domains by proxy, llc"
           }
         }
       ]
     },
-    "whois.nic.giving|registrant_name|we-missing": {
+    "whois.nic.xxx|registrant_name|we-missing": {
       "count": 1,
       "maxAgree": 1,
       "oracles": [
@@ -405,61 +215,7 @@
       "top100Strong": false,
       "samples": [
         {
-          "query": "cum.giving",
-          "ours": null,
-          "votes": {
-            "rdap": "whois privacy"
-          }
-        }
-      ]
-    },
-    "whois.nic.giving|registrant_org|we-missing": {
-      "count": 1,
-      "maxAgree": 1,
-      "oracles": [
-        "rdap"
-      ],
-      "top100": false,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "cum.giving",
-          "ours": null,
-          "votes": {
-            "rdap": "private by design, llc"
-          }
-        }
-      ]
-    },
-    "whois.nic.quest|registrant_email|we-missing": {
-      "count": 1,
-      "maxAgree": 1,
-      "oracles": [
-        "rdap"
-      ],
-      "top100": false,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "lordux.quest",
-          "ours": null,
-          "votes": {
-            "rdap": "eb3861ec984248a39966a95c0c9b6c53.protect@withheldforprivacy.com"
-          }
-        }
-      ]
-    },
-    "whois.nic.quest|registrant_name|we-missing": {
-      "count": 1,
-      "maxAgree": 1,
-      "oracles": [
-        "rdap"
-      ],
-      "top100": false,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "lordux.quest",
+          "query": "7dak100.xxx",
           "ours": null,
           "votes": {
             "rdap": "privacy service provided by withheld for privacy llc"
@@ -467,7 +223,7 @@
         }
       ]
     },
-    "whois.nic.re|registrar_id|we-missing": {
+    "whois.registry.click|registrant_email|we-missing": {
       "count": 1,
       "maxAgree": 1,
       "oracles": [
@@ -477,15 +233,15 @@
       "top100Strong": false,
       "samples": [
         {
-          "query": "ville-port.re",
+          "query": "deltatogel.living",
           "ours": null,
           "votes": {
-            "rdap": "433"
+            "rdap": "45e955fbc05e4d379d03458d07518ccd.protect@withheldforprivacy.com"
           }
         }
       ]
     },
-    "whois.nic.sex|registrant_name|we-missing": {
+    "whois.registry.click|registrant_name|we-missing": {
       "count": 1,
       "maxAgree": 1,
       "oracles": [
@@ -495,43 +251,7 @@
       "top100Strong": false,
       "samples": [
         {
-          "query": "18porn.sex",
-          "ours": null,
-          "votes": {
-            "rdap": "whois privacy"
-          }
-        }
-      ]
-    },
-    "whois.nic.yachts|registrant_email|we-missing": {
-      "count": 1,
-      "maxAgree": 1,
-      "oracles": [
-        "rdap"
-      ],
-      "top100": false,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "porntrex.yachts",
-          "ours": null,
-          "votes": {
-            "rdap": "2f6eda2553b04ef1923c7fd3a831ffee.protect@withheldforprivacy.com"
-          }
-        }
-      ]
-    },
-    "whois.nic.yachts|registrant_name|we-missing": {
-      "count": 1,
-      "maxAgree": 1,
-      "oracles": [
-        "rdap"
-      ],
-      "top100": false,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "porntrex.yachts",
+          "query": "deltatogel.living",
           "ours": null,
           "votes": {
             "rdap": "privacy service provided by withheld for privacy llc"

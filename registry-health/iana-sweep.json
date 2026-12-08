@@ -1,11 +1,11 @@
 {
   "source": "https://data.iana.org/TLD/tlds-alpha-by-domain.txt",
-  "sweptAt": "2026-12-01T03:59:16.661Z",
-  "elapsedSeconds": 398,
+  "sweptAt": "2026-12-08T03:10:07.286Z",
+  "elapsedSeconds": 434,
   "totals": {
     "tlds": 1435,
-    "withWhois": 843,
-    "withoutWhois": 592,
+    "withWhois": 822,
+    "withoutWhois": 613,
     "failed": 0,
     "carriedForward": 0
   },
@@ -668,7 +668,7 @@
       "status": "ACTIVE"
     },
     "bridgestone": {
-      "server": "whois.nic.bridgestone",
+      "server": null,
       "status": "ACTIVE"
     },
     "broadway": {
@@ -680,7 +680,7 @@
       "status": "ACTIVE"
     },
     "brother": {
-      "server": "whois.nic.brother",
+      "server": null,
       "status": "ACTIVE"
     },
     "brussels": {
@@ -1472,7 +1472,7 @@
       "status": "ACTIVE"
     },
     "epson": {
-      "server": "whois.nic.epson",
+      "server": null,
       "status": "ACTIVE"
     },
     "equipment": {
@@ -1636,7 +1636,7 @@
       "status": "ACTIVE"
     },
     "firestone": {
-      "server": "whois.nic.firestone",
+      "server": null,
       "status": "ACTIVE"
     },
     "firmdale": {
@@ -1764,7 +1764,7 @@
       "status": "ACTIVE"
     },
     "fujitsu": {
-      "server": "whois.nic.gmo",
+      "server": null,
       "status": "ACTIVE"
     },
     "fun": {
@@ -1864,7 +1864,7 @@
       "status": "ACTIVE"
     },
     "gf": {
-      "server": "whois.mediaserv.net",
+      "server": "whois.nic.gf",
       "status": "ACTIVE"
     },
     "gg": {
@@ -2116,7 +2116,7 @@
       "status": "ACTIVE"
     },
     "hisamitsu": {
-      "server": "whois.nic.gmo",
+      "server": null,
       "status": "ACTIVE"
     },
     "hitachi": {
@@ -2172,7 +2172,7 @@
       "status": "ACTIVE"
     },
     "honda": {
-      "server": "whois.nic.honda",
+      "server": null,
       "status": "ACTIVE"
     },
     "horse": {
@@ -2236,7 +2236,7 @@
       "status": "ACTIVE"
     },
     "hyundai": {
-      "server": "whois.nic.hyundai",
+      "server": null,
       "status": "ACTIVE"
     },
     "ibm": {
@@ -2524,7 +2524,7 @@
       "status": "ACTIVE"
     },
     "kia": {
-      "server": "whois.nic.kia",
+      "server": null,
       "status": "ACTIVE"
     },
     "kids": {
@@ -2560,7 +2560,7 @@
       "status": "ACTIVE"
     },
     "komatsu": {
-      "server": "whois.nic.komatsu",
+      "server": null,
       "status": "ACTIVE"
     },
     "kosher": {
@@ -2696,7 +2696,7 @@
       "status": "ACTIVE"
     },
     "lexus": {
-      "server": "whois.nic.lexus",
+      "server": null,
       "status": "ACTIVE"
     },
     "lgbt": {
@@ -3012,7 +3012,7 @@
       "status": "ACTIVE"
     },
     "mitsubishi": {
-      "server": "whois.nic.gmo",
+      "server": null,
       "status": "ACTIVE"
     },
     "mk": {
@@ -3116,7 +3116,7 @@
       "status": "ACTIVE"
     },
     "mq": {
-      "server": "whois.mediaserv.net",
+      "server": "whois.nic.mq",
       "status": "ACTIVE"
     },
     "mr": {
@@ -3208,7 +3208,7 @@
       "status": "ACTIVE"
     },
     "nec": {
-      "server": "whois.nic.nec",
+      "server": null,
       "status": "ACTIVE"
     },
     "net": {
@@ -3464,7 +3464,7 @@
       "status": "ACTIVE"
     },
     "panasonic": {
-      "server": "whois.nic.gmo",
+      "server": null,
       "status": "ACTIVE"
     },
     "paris": {
@@ -3604,7 +3604,7 @@
       "status": "ACTIVE"
     },
     "playstation": {
-      "server": "whois.nic.playstation",
+      "server": null,
       "status": "ACTIVE"
     },
     "plumbing": {
@@ -3860,7 +3860,7 @@
       "status": "ACTIVE"
     },
     "ricoh": {
-      "server": "whois.nic.ricoh",
+      "server": null,
       "status": "ACTIVE"
     },
     "ril": {
@@ -4124,7 +4124,7 @@
       "status": "ACTIVE"
     },
     "sharp": {
-      "server": "whois.nic.gmo",
+      "server": null,
       "status": "ACTIVE"
     },
     "shell": {
@@ -4244,7 +4244,7 @@
       "status": "ACTIVE"
     },
     "softbank": {
-      "server": "whois.nic.softbank",
+      "server": null,
       "status": "ACTIVE"
     },
     "software": {
@@ -4268,7 +4268,7 @@
       "status": "ACTIVE"
     },
     "sony": {
-      "server": "whois.nic.sony",
+      "server": null,
       "status": "ACTIVE"
     },
     "soy": {
@@ -4616,7 +4616,7 @@
       "status": "ACTIVE"
     },
     "toray": {
-      "server": "whois.nic.toray",
+      "server": null,
       "status": "ACTIVE"
     },
     "toshiba": {
@@ -4636,7 +4636,7 @@
       "status": "ACTIVE"
     },
     "toyota": {
-      "server": "whois.nic.toyota",
+      "server": null,
       "status": "ACTIVE"
     },
     "toys": {
