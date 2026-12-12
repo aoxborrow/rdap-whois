@@ -3,6 +3,7 @@
 // are dead, and TLDs with no working lookup — not all ~1,500 TLDs. Reading prior-run
 // committed state is deliberate: discovery is slow and propose-only, so last run's verdict
 // is fine, and it keeps the rdap lane independent of the whois lane at runtime (§10.1).
+import { rdapRouteSets } from '../whois/decide';
 import { getRdapRoutes, getTldServers } from '../whois/generate-tlds';
 import { loadState } from './state';
 
@@ -11,7 +12,7 @@ export type ProblemSet = {
   deadWhois: Array<{ tld: string; server: string }>;
   // top-level whois-only TLDs with NO RDAP route at all (the moat) → want any RDAP
   whoisOnlyNoRdap: string[];
-  // TLDs whose RDAP route is listed but last probed unhealthy → want a working RDAP
+  // TLDs whose RDAP route is listed but not known to work → want a working RDAP
   rdapUnhealthy: string[];
 };
 
@@ -19,14 +20,11 @@ export function computeProblemSet(): ProblemSet {
   const tldServers = getTldServers();
   const state = loadState();
 
-  // RDAP route sets (same construction the whois decision uses, §10.2)
-  const rdapListed = new Set<string>();
-  const rdapHealthy = new Set<string>();
-  for (const [tld, base] of Object.entries(getRdapRoutes())) {
-    const key = tld.toLowerCase();
-    rdapListed.add(key);
-    if (state.rdap[base]?.classification === 'healthy') rdapHealthy.add(key);
-  }
+  // RDAP route sets (the same ones the whois decision uses, §10.2)
+  const { rdapListedTlds: rdapListed, rdapWorkingTlds: rdapWorking } = rdapRouteSets(
+    getRdapRoutes(),
+    state.rdap
+  );
 
   const deadWhois: Array<{ tld: string; server: string }> = [];
   const whoisOnlyNoRdap: string[] = [];
@@ -41,7 +39,9 @@ export function computeProblemSet(): ProblemSet {
     }
   }
 
-  const rdapUnhealthy = [...rdapListed].filter(tld => !rdapHealthy.has(tld)).sort();
+  // a route not known to work, failing or unknown (only bare 429s), is worth a search:
+  // discovery only proposes
+  const rdapUnhealthy = [...rdapListed].filter(tld => !rdapWorking.has(tld)).sort();
 
   deadWhois.sort((a, b) => a.tld.localeCompare(b.tld));
   whoisOnlyNoRdap.sort();

@@ -48,7 +48,8 @@ export function recordThrottling(
 ): string[] {
   const seen: string[] = [];
   for (const [server, outcome] of outcomes) {
-    if (outcome.classification !== 'throttled') continue;
+    // a bare RDAP 429 (`unknown`) is still a rate limit, whoever sent it
+    if (outcome.classification !== 'throttled' && outcome.classification !== 'unknown') continue;
     const host = hostOf(server);
     const known = KNOWN_SERVER_LIMITS[host];
     const previous = throttling[host];

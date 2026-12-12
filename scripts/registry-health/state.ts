@@ -55,7 +55,8 @@ export type ProbeClassification =
   | 'suspect' // empty/non-conformant response — counted separately from dead
   | 'dead-candidate' // timeout/connection failure — increments consecutive failures
   | 'refused' // answered with an error page instead of a record ("TLD is not supported.") — counts as failure
-  | 'error'; // unexpected error shape — investigate, counts as failure
+  | 'error' // unexpected error shape — investigate, counts as failure
+  | 'unknown'; // the probe learned nothing (an RDAP 429 that is not RDAP, from a CDN or firewall) — neither alive nor failing
 
 export type ProbeRecord = {
   classification: ProbeClassification;
@@ -71,6 +72,9 @@ export type ProbeRecord = {
   // rdap: null (liveness only)
   score: number | null;
   detail: string | null;
+  // on an `unknown` record only: the last classification a probe could read, carried
+  // forward through unknown probes, or null when no probe ever could
+  lastKnown?: ProbeClassification | null;
 };
 
 // one accredited registrar by IANA ID: the probe records of its WHOIS server and RDAP base
@@ -91,6 +95,12 @@ export type HealthState = {
 };
 
 const ALIVE: ProbeClassification[] = ['healthy', 'notfound-fp', 'throttled'];
+
+// the classification a record stands for: its own, or for an `unknown` record the last one
+// a probe could read (null when none could)
+export function knownClassification(record: ProbeRecord): ProbeClassification | null {
+  return record.classification === 'unknown' ? (record.lastKnown ?? null) : record.classification;
+}
 
 // the failures the phase-out gate counts (scripts/whois/decide.ts)
 const PHASEOUT_EVIDENCE: ProbeClassification[] = ['dead-candidate', 'refused'];
@@ -122,6 +132,7 @@ function orderRecord(r: ProbeRecord): ProbeRecord {
     probeQuery: r.probeQuery,
     score: r.score,
     detail: r.detail,
+    ...(r.classification === 'unknown' && { lastKnown: r.lastKnown ?? null }),
   };
 }
 
@@ -170,14 +181,32 @@ export function recordProbe(
 ): ProbeRecord {
   const now = new Date().toISOString();
   const previous = records[server];
+  // an unknown probe changes nothing it could not see: the counter, the last healthy time
+  // and the score stay, and the last known classification carries forward
+  if (outcome.classification === 'unknown') {
+    const record: ProbeRecord = {
+      classification: 'unknown',
+      consecutiveFailures: previous?.consecutiveFailures ?? 0,
+      firstProbeAt: previous?.firstProbeAt ?? now,
+      lastProbeAt: now,
+      lastHealthyAt: previous?.lastHealthyAt ?? null,
+      probeQuery: outcome.probeQuery,
+      score: previous?.score ?? null,
+      detail: outcome.detail ?? null,
+      lastKnown: previous ? knownClassification(previous) : null,
+    };
+    records[server] = record;
+    return record;
+  }
   const alive = ALIVE.includes(outcome.classification);
   // a failure streak carries on only while the failures are of one kind: phase-out evidence
   // (a connection failure or a refusal) or not (an odd answer), so the phase-out gate's
   // count is never made up of failures that are not evidence
+  const previousKnown = previous && knownClassification(previous);
   const streak =
     previous &&
-    PHASEOUT_EVIDENCE.includes(previous.classification) ===
-      PHASEOUT_EVIDENCE.includes(outcome.classification)
+    previousKnown &&
+    PHASEOUT_EVIDENCE.includes(previousKnown) === PHASEOUT_EVIDENCE.includes(outcome.classification)
       ? previous.consecutiveFailures
       : 0;
   const record: ProbeRecord = {

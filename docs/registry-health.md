@@ -83,6 +83,10 @@ consecutive-failure counter the decision engine reads:
   the server is up
 - `suspect`, `error`: an empty or odd answer; counts as a failure, never phase-out evidence
 - `dead-candidate`: timeout or connection failure; phase-out evidence
+- `unknown`: the probe learned nothing, such as an RDAP 429 whose body is not RDAP (a CDN or
+  firewall page). It counts neither as alive nor as a failure: the counter and the last
+  healthy time stay as they were, and the record keeps the last classification a probe could
+  read as `lastKnown`
 
 The counter starts again when the failures switch between phase-out evidence and odd
 answers, so the gate's failure count is made only of evidence. Its age gate still runs from
@@ -90,7 +94,10 @@ the last healthy answer: any time without a proper answer counts toward the 45 d
 
 A server is never dropped from the routing data on one bad week: that takes repeated
 connection failures or refusals, at least 45 days without a proper answer, IANA dropping it,
-and a working RDAP server for the zone. Nothing is
+and a working RDAP server for the zone: one whose last probe got an RDAP answer, or a 429 with an
+RDAP error body, since a server that rate-limits the probe is up. A bare 429 counts as
+whatever the server last answered (a working answer for up to 45 days), and as not known
+when it never answered, which holds the phase-out. Nothing is
 adopted automatically either: discovery and the community lists propose, probes verify, and
 the weekly pull request is reviewed by a person.
 

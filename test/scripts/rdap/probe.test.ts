@@ -24,4 +24,17 @@ describe('classifyRdap', () => {
       detail: '404 (conformant no-such-object)',
     });
   });
+
+  it('tells an RDAP 429 from a 429 page that is not RDAP', () => {
+    const body = JSON.stringify({
+      rdapConformance: ['rdap_level_0'],
+      errorCode: 429,
+      title: 'Too Many Requests',
+    });
+    expect(classifyRdap(429, body)).toEqual({ classification: 'throttled', detail: '429' });
+    expect(classifyRdap(429, '<html>Too Many Requests</html>')).toEqual({
+      classification: 'unknown',
+      detail: '429 non-conformant',
+    });
+  });
 });

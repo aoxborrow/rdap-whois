@@ -24,4 +24,30 @@ describe('recordProbe failure streaks', () => {
     expect(run(['refused', 'refused', 'throttled'])).toBe(0);
     expect(run(['refused', 'healthy', 'refused'])).toBe(1);
   });
+
+  it('leaves the record alone on an unknown probe and carries the last known state', () => {
+    const records: Record<string, ProbeRecord> = {};
+    const probe = (classification: ProbeRecord['classification']) =>
+      recordProbe(records, 'https://rdap.example/', {
+        classification,
+        probeQuery: 'domain/nic.example',
+      });
+    probe('dead-candidate');
+    probe('dead-candidate');
+    const unknown = probe('unknown');
+    expect(unknown.classification).toBe('unknown');
+    expect(unknown.consecutiveFailures).toBe(2);
+    expect(unknown.lastHealthyAt).toBeNull();
+    expect(unknown.lastKnown).toBe('dead-candidate');
+    expect(probe('unknown').lastKnown).toBe('dead-candidate');
+    // the streak goes on from the last known failure
+    expect(probe('dead-candidate').consecutiveFailures).toBe(3);
+  });
+
+  it('knows nothing from unknown probes alone', () => {
+    expect(run(['unknown', 'unknown'])).toBe(0);
+    const records: Record<string, ProbeRecord> = {};
+    const r = recordProbe(records, 'x', { classification: 'unknown', probeQuery: null });
+    expect([r.lastKnown, r.lastHealthyAt]).toEqual([null, null]);
+  });
 });

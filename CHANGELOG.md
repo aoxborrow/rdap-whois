@@ -15,6 +15,16 @@ Routing data (which server answers for which TLD) changes in patch releases, lis
   and .mq, are read in AFNIC's format, as .fr's are. The generic reading left out the
   contacts' names and addresses and took the registrar's details for the registrant's.
 
+### Routing data
+
+- The weekly registry check counts an RDAP server that answers 429 with an RDAP error as
+  working when it decides whether a dead WHOIS server can be dropped, since a server that
+  rate-limits the check is up. rdap.gmoregistry.net answers one query and throttles the next,
+  so .shop, .tokyo, .canon, .nissan and the other GMO Registry zones had stayed on WHOIS
+  servers that have timed out since August, after IANA dropped them. A 429 that is not RDAP
+  (a CDN or firewall page) tells the check nothing: the server keeps the state it last
+  answered with (a working one for up to 45 days), and a server never seen working is held.
+
 ## [0.2.0] - 2026-12-01
 
 ### Changed
