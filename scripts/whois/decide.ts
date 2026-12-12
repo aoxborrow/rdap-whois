@@ -8,9 +8,9 @@
 //   - A whois server is only phased out (routed to null) with THREE signals agreeing:
 //     ≥N consecutive probe failures, IANA no longer lists a whois server for the TLD,
 //     AND the TLD has a probe-verified WORKING RDAP route (§10.2 — its routed RDAP base
-//     is currently `healthy` in state.rdap, not merely present in the IANA bootstrap; a
-//     listed-but-dead endpoint does not count, since nulling the whois server would then
-//     make the TLD unlookupable). ICANN's port-43 sunset is expected. The failures are
+//     last probed `healthy` or `throttled` in state.rdap, not merely present in the IANA
+//     bootstrap; a listed-but-dead endpoint does not count, since nulling the whois server
+//     would then make the TLD unlookupable). ICANN's port-43 sunset is expected. The failures are
 //     connection-level (`dead-candidate`) or a refusal page (`refused`, such as Identity
 //     Digital's `TLD is not supported.` once a TLD left port 43); a refusal never counts
 //     toward a moat outage, since the server is up.
@@ -61,11 +61,11 @@ export type DecisionInputs = {
   // ← discovered ← overrides, §10.4). Defines moat membership: a whois server with NO
   // entry here is the product's whois-only moat.
   rdapListedTlds: Set<string>;
-  // TLDs whose routed RDAP base URL last probed `healthy` in state.rdap — the
+  // TLDs whose routed RDAP base URL is working (RDAP_WORKING) in state.rdap — the
   // probe-verified "working RDAP route" the phase-out gate requires (§10.2). A subset of
   // rdapListedTlds. The whois lane reads this from the COMMITTED rdap state (§10.1); it
   // never probes RDAP itself.
-  rdapHealthyTlds: Set<string>;
+  rdapWorkingTlds: Set<string>;
   // IANA sweep result, tld → whether IANA currently lists a whois server
   ianaListsServer: Record<string, boolean>;
   // probe state, server host → record
@@ -130,6 +130,29 @@ export type Decisions = {
 // classifications the probe harness treats as ALIVE (never phase-out evidence)
 const ALIVE = new Set(['healthy', 'notfound-fp', 'throttled']);
 
+// RDAP probe classifications that make a working RDAP route. A 429 is the server up and
+// rate-limiting the probe (rdap.gmoregistry.net answers one query and throttles the next),
+// so it covers the TLD as well as a record does: lookups get the same answer a client
+// rate-limited by any RDAP server gets
+export const RDAP_WORKING = new Set(['healthy', 'throttled']);
+
+// Build the two RDAP inputs decide() needs from the routed RDAP bases (tld → base URL) and
+// the rdap probe state, keyed by the same normalized base URL the routes use
+export function rdapRouteSets(
+  rdapRoutes: Record<string, string>,
+  rdapState: Record<string, ProbeRecord>
+): { rdapListedTlds: Set<string>; rdapWorkingTlds: Set<string> } {
+  const rdapListedTlds = new Set<string>();
+  const rdapWorkingTlds = new Set<string>();
+  for (const [tld, base] of Object.entries(rdapRoutes)) {
+    const key = tld.toLowerCase();
+    rdapListedTlds.add(key);
+    const classification = rdapState[base]?.classification;
+    if (classification && RDAP_WORKING.has(classification)) rdapWorkingTlds.add(key);
+  }
+  return { rdapListedTlds, rdapWorkingTlds };
+}
+
 // is this a two-letter ccTLD (the moat set skews here, but the real signal is
 // "has whois and no RDAP" — a ccTLD label just sharpens the report wording)
 function isCcTld(tld: string): boolean {
@@ -140,7 +163,7 @@ export function decide(inputs: DecisionInputs): Decisions {
   const {
     tldServers,
     rdapListedTlds,
-    rdapHealthyTlds,
+    rdapWorkingTlds,
     ianaListsServer,
     whoisState,
     overriddenTlds,
@@ -175,7 +198,7 @@ export function decide(inputs: DecisionInputs): Decisions {
     const failures = record.consecutiveFailures;
     const deadDays = deadDaysSince(record, now);
     const hasRdapRoute = rdapListedTlds.has(tld); // any RDAP route → not the moat
-    const hasWorkingRdap = rdapHealthyTlds.has(tld); // probe-verified route → phase-out ok
+    const hasWorkingRdap = rdapWorkingTlds.has(tld); // probe-verified route → phase-out ok
 
     // moat: dead whois AND no RDAP route at all → the TLD would become unlookupable.
     // Never null. Down longer than the red window is an outage; fresher is a watch entry

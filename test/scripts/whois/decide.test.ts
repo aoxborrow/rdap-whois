@@ -5,6 +5,7 @@ import {
   MOAT_RED_AGE_DAYS,
   PHASEOUT_MIN_AGE_DAYS,
   PHASEOUT_MIN_FAILURES,
+  rdapRouteSets,
 } from '../../../scripts/whois/decide';
 import type { ProbeRecord } from '../../../scripts/registry-health/state';
 
@@ -49,7 +50,7 @@ function inputs(overrides: Partial<Parameters<typeof decide>[0]> = {}) {
   return {
     tldServers: { com: 'whois.verisign-grs.com' },
     rdapListedTlds: new Set(['com']),
-    rdapHealthyTlds: new Set(['com']),
+    rdapWorkingTlds: new Set(['com']),
     ianaListsServer: { com: true },
     whoisState: { 'whois.verisign-grs.com': record('healthy', 0) },
     overriddenTlds: new Set<string>(),
@@ -72,7 +73,7 @@ describe('registry-health decide()', () => {
       inputs({
         tldServers: { com: 'whois.verisign-grs.com', net: 'whois.throttled' },
         rdapListedTlds: new Set(['com', 'net']),
-        rdapHealthyTlds: new Set(['com', 'net']),
+        rdapWorkingTlds: new Set(['com', 'net']),
         ianaListsServer: { com: true, net: false },
         whoisState: {
           'whois.verisign-grs.com': record('notfound-fp', 0),
@@ -90,7 +91,7 @@ describe('registry-health decide()', () => {
       inputs({
         tldServers: { app: 'whois.nic.google' },
         rdapListedTlds: new Set(['app']),
-        rdapHealthyTlds: new Set(['app']), // has a working RDAP fallback
+        rdapWorkingTlds: new Set(['app']), // has a working RDAP fallback
         ianaListsServer: { app: false }, // IANA dropped the whois line
         whoisState: { 'whois.nic.google': record('dead-candidate', PHASEOUT_MIN_FAILURES) },
       })
@@ -112,7 +113,7 @@ describe('registry-health decide()', () => {
       inputs({
         tldServers: { app: 'whois.nic.google' },
         rdapListedTlds: new Set(['app']),
-        rdapHealthyTlds: new Set(['app']),
+        rdapWorkingTlds: new Set(['app']),
         ianaListsServer: { app: false },
         // old enough (OLD_DAYS) but only MIN-1 failed instances span the window
         whoisState: { 'whois.nic.google': record('dead-candidate', PHASEOUT_MIN_FAILURES - 1) },
@@ -128,7 +129,7 @@ describe('registry-health decide()', () => {
       inputs({
         tldServers: { app: 'whois.nic.google' },
         rdapListedTlds: new Set(['app']),
-        rdapHealthyTlds: new Set(['app']),
+        rdapWorkingTlds: new Set(['app']),
         ianaListsServer: { app: false },
         // plenty of failures but first seen only YOUNG_DAYS ago (a stale state file on an
         // early run must not qualify on wall-clock alone)
@@ -150,7 +151,7 @@ describe('registry-health decide()', () => {
       inputs({
         tldServers: { app: 'whois.nic.google' },
         rdapListedTlds: new Set(['app']),
-        rdapHealthyTlds: new Set(['app']),
+        rdapWorkingTlds: new Set(['app']),
         ianaListsServer: { app: true }, // IANA still lists a server
         whoisState: { 'whois.nic.google': record('dead-candidate', PHASEOUT_MIN_FAILURES + 5) },
       })
@@ -160,7 +161,7 @@ describe('registry-health decide()', () => {
     expect(d.candidates[0].reason).toContain('IANA still lists');
   });
 
-  it('does NOT phase out when RDAP is listed but not probe-verified healthy (§10.2)', () => {
+  it('does NOT phase out when RDAP is listed but not probe-verified working (§10.2)', () => {
     // .app has an RDAP route in the bootstrap, but the live probe found it unhealthy —
     // nulling the (fully-failed, IANA-dropped) whois server would make .app unlookupable,
     // so it stays a candidate, never a phase-out, and is NOT treated as a moat outage.
@@ -168,7 +169,7 @@ describe('registry-health decide()', () => {
       inputs({
         tldServers: { app: 'whois.nic.google' },
         rdapListedTlds: new Set(['app']), // bootstrap lists an RDAP endpoint for .app
-        rdapHealthyTlds: new Set<string>(), // ...but it did not probe healthy
+        rdapWorkingTlds: new Set<string>(), // ...but it did not probe working
         ianaListsServer: { app: false },
         whoisState: { 'whois.nic.google': record('dead-candidate', PHASEOUT_MIN_FAILURES + 5) },
       })
@@ -185,7 +186,7 @@ describe('registry-health decide()', () => {
       inputs({
         tldServers: { xx: 'whois.nic.xx' },
         rdapListedTlds: new Set<string>(),
-        rdapHealthyTlds: new Set<string>(), // no RDAP fallback — moat
+        rdapWorkingTlds: new Set<string>(), // no RDAP fallback — moat
         ianaListsServer: { xx: false },
         whoisState: { 'whois.nic.xx': record('dead-candidate', 5) }, // dead OLD_DAYS (default)
       })
@@ -208,7 +209,7 @@ describe('registry-health decide()', () => {
     const moat = {
       tldServers: { xx: 'whois.nic.xx', yy: 'whois.nic.yy' },
       rdapListedTlds: new Set<string>(),
-      rdapHealthyTlds: new Set<string>(),
+      rdapWorkingTlds: new Set<string>(),
       whoisState: {
         'whois.nic.xx': record('dead-candidate', 5),
         'whois.nic.yy': record('dead-candidate', 5),
@@ -226,7 +227,7 @@ describe('registry-health decide()', () => {
       inputs({
         tldServers: { xx: 'whois.nic.xx' },
         rdapListedTlds: new Set<string>(),
-        rdapHealthyTlds: new Set<string>(),
+        rdapWorkingTlds: new Set<string>(),
         ianaListsServer: { xx: false },
         // dead only FRESH_MOAT_DAYS — inside the watch window, short of moat-red
         whoisState: {
@@ -246,7 +247,7 @@ describe('registry-health decide()', () => {
       inputs({
         tldServers: { app: 'whois.nic.google' },
         rdapListedTlds: new Set(['app']),
-        rdapHealthyTlds: new Set(['app']),
+        rdapWorkingTlds: new Set(['app']),
         ianaListsServer: { app: false },
         whoisState: {
           'whois.nic.google': record('dead-candidate', PHASEOUT_MIN_FAILURES + 5, {
@@ -266,7 +267,7 @@ describe('registry-health decide()', () => {
       inputs({
         tldServers: { dk: 'whois.punktum.dk' },
         rdapListedTlds: new Set(['dk']),
-        rdapHealthyTlds: new Set(['dk']),
+        rdapWorkingTlds: new Set(['dk']),
         ianaListsServer: { dk: false },
         whoisState: { 'whois.punktum.dk': record('dead-candidate', PHASEOUT_MIN_FAILURES + 1) },
         overriddenTlds: new Set(['dk']),
@@ -284,7 +285,7 @@ describe('registry-health decide()', () => {
       inputs({
         tldServers: { xx: 'whois.nic.xx' },
         rdapListedTlds: new Set<string>(),
-        rdapHealthyTlds: new Set<string>(), // no RDAP → would be a moat if it were dead
+        rdapWorkingTlds: new Set<string>(), // no RDAP → would be a moat if it were dead
         ianaListsServer: { xx: false },
         whoisState: {
           'whois.nic.xx': record('suspect', PHASEOUT_MIN_FAILURES + 10, {
@@ -304,7 +305,7 @@ describe('registry-health decide()', () => {
       inputs({
         tldServers: { app: 'whois.nic.google' },
         rdapListedTlds: new Set(['app']),
-        rdapHealthyTlds: new Set(['app']),
+        rdapWorkingTlds: new Set(['app']),
         ianaListsServer: { app: false },
         whoisState: { 'whois.nic.google': record('suspect', PHASEOUT_MIN_FAILURES + 5) },
       })
@@ -320,7 +321,7 @@ describe('registry-health decide()', () => {
       inputs({
         tldServers: { agency: 'whois.nic.agency' },
         rdapListedTlds: new Set(['agency']),
-        rdapHealthyTlds: new Set(['agency']),
+        rdapWorkingTlds: new Set(['agency']),
         ianaListsServer: { agency: false },
         whoisState: {
           'whois.nic.agency': record('refused', PHASEOUT_MIN_FAILURES, {
@@ -346,7 +347,7 @@ describe('registry-health decide()', () => {
         inputs({
           tldServers: { agency: 'whois.nic.agency' },
           rdapListedTlds: new Set(['agency']),
-          rdapHealthyTlds: new Set(['agency']),
+          rdapWorkingTlds: new Set(['agency']),
           ianaListsServer: { agency: false },
           whoisState: {
             'whois.nic.agency': record('refused', PHASEOUT_MIN_FAILURES, {
@@ -382,7 +383,7 @@ describe('registry-health decide()', () => {
     expect(few.phaseout).toEqual([]);
     expect(few.candidates[0].reason).toContain('failed probe');
 
-    const rdapDown = refusing({ rdapHealthyTlds: new Set<string>() });
+    const rdapDown = refusing({ rdapWorkingTlds: new Set<string>() });
     expect(rdapDown.phaseout).toEqual([]);
     expect(rdapDown.candidates[0].reason).toBe('RDAP listed but unhealthy');
   });
@@ -393,7 +394,7 @@ describe('registry-health decide()', () => {
       inputs({
         tldServers: { info: 'whois.shared', bz: 'whois.shared' },
         rdapListedTlds: new Set(['info', 'bz']),
-        rdapHealthyTlds: new Set(['info', 'bz']),
+        rdapWorkingTlds: new Set(['info', 'bz']),
         ianaListsServer: { info: false, bz: false },
         whoisState: {
           'whois.shared': record('refused', PHASEOUT_MIN_FAILURES, { probeQuery: 'google.info' }),
@@ -410,7 +411,7 @@ describe('registry-health decide()', () => {
       inputs({
         tldServers: { xx: 'whois.nic.xx' },
         rdapListedTlds: new Set<string>(),
-        rdapHealthyTlds: new Set<string>(),
+        rdapWorkingTlds: new Set<string>(),
         ianaListsServer: { xx: false },
         whoisState: {
           'whois.nic.xx': record('refused', PHASEOUT_MIN_FAILURES + 10, { probeQuery: 'nic.xx' }),
@@ -429,7 +430,7 @@ describe('registry-health decide()', () => {
       inputs({
         tldServers: { com: 'whois.verisign-grs.com', biz: 'whois.suspect' },
         rdapListedTlds: new Set(['com', 'biz']),
-        rdapHealthyTlds: new Set(['com', 'biz']),
+        rdapWorkingTlds: new Set(['com', 'biz']),
         ianaListsServer: { com: true, biz: true },
         whoisState: {
           'whois.verisign-grs.com': record('healthy', 0),
@@ -449,7 +450,7 @@ describe('registry-health decide()', () => {
       inputs({
         tldServers: { com: 'whois.verisign-grs.com', gone: null, unprobed: 'whois.unprobed' },
         rdapListedTlds: new Set(['com']),
-        rdapHealthyTlds: new Set(['com']),
+        rdapWorkingTlds: new Set(['com']),
         ianaListsServer: {},
         whoisState: { 'whois.verisign-grs.com': record('healthy', 0) },
       })
@@ -500,7 +501,7 @@ describe('registry-health decide()', () => {
       inputs({
         tldServers: { aa: 'whois.shared', bb: 'whois.shared' },
         rdapListedTlds: new Set(['aa']),
-        rdapHealthyTlds: new Set(['aa']),
+        rdapWorkingTlds: new Set(['aa']),
         ianaListsServer: { aa: false, bb: false },
         whoisState: { 'whois.shared': record('dead-candidate', PHASEOUT_MIN_FAILURES) },
       })
@@ -508,5 +509,45 @@ describe('registry-health decide()', () => {
     expect(d.phaseout.map(p => p.tld)).toEqual(['aa']);
     expect(d.moatOutages.map(m => m.tld)).toEqual(['bb']);
     expect(d.red).toBe(true);
+  });
+
+  describe('rdapRouteSets', () => {
+    const GMO = 'https://rdap.gmoregistry.net/rdap/';
+    const routes = {
+      shop: GMO,
+      tokyo: GMO,
+      cm: 'https://rdap.nic.cm/',
+      aco: 'https://rdap.nic.aco/',
+    };
+
+    it('counts a throttled RDAP base as working: a 429 is the server up and rate-limiting', () => {
+      const { rdapListedTlds, rdapWorkingTlds } = rdapRouteSets(routes, {
+        [GMO]: record('throttled', 0),
+        'https://rdap.nic.cm/': record('dead-candidate', 3),
+        'https://rdap.nic.aco/': record('suspect', 2),
+      });
+      expect([...rdapListedTlds].sort()).toEqual(['aco', 'cm', 'shop', 'tokyo']);
+      expect([...rdapWorkingTlds].sort()).toEqual(['shop', 'tokyo']);
+    });
+
+    it('leaves a route that was never probed out of the working set', () => {
+      expect(rdapRouteSets({ shop: GMO }, {}).rdapWorkingTlds.size).toBe(0);
+    });
+
+    it('lets a dead, IANA-dropped whois server phase out behind a throttled RDAP route', () => {
+      // .shop: whois.nic.shop has timed out since August and IANA dropped it, while
+      // rdap.gmoregistry.net answers 429 to the probe. That is a working RDAP route
+      const sets = rdapRouteSets({ shop: GMO }, { [GMO]: record('throttled', 0) });
+      const d = decide(
+        inputs({
+          tldServers: { shop: 'whois.nic.shop' },
+          ...sets,
+          ianaListsServer: { shop: false },
+          whoisState: { 'whois.nic.shop': record('dead-candidate', PHASEOUT_MIN_FAILURES) },
+        })
+      );
+      expect(d.phaseout.map(p => p.tld)).toEqual(['shop']);
+      expect(d.candidates).toEqual([]);
+    });
   });
 });

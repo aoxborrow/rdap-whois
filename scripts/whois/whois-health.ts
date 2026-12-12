@@ -40,6 +40,7 @@ import {
   MOAT_RED_AGE_DAYS,
   PHASEOUT_MIN_AGE_DAYS,
   PHASEOUT_MIN_FAILURES,
+  rdapRouteSets,
   type Decisions,
 } from './decide';
 import { HEALTH_DIR, PACKAGE_DIR, WHOIS_DATA_DIR } from '../lib/paths';
@@ -80,28 +81,6 @@ function run(label: string, command: string): void {
 
 function loadJson<T>(path: string, fallback: T): T {
   return existsSync(path) ? (JSON.parse(readFileSync(path, 'utf8')) as T) : fallback;
-}
-
-// Build the two RDAP inputs the decision engine needs, entirely from the COMMITTED rdap
-// state (§10.1: the whois lane never probes RDAP itself):
-//   - rdapListedTlds:  every TLD with an RDAP route in the layers, read fresh — the same
-//     bootstrap ← discovered ← overrides merge data/tlds.json holds (§10.4). A whois
-//     server with no entry here is the whois-only moat.
-//   - rdapHealthyTlds: those whose routed base URL last probed `healthy` in state.rdap —
-//     §10.2's probe-verified "working RDAP route". `check-rdap` records state keyed by
-//     the same normalizeRdapServer() form the routes use, so the keys line up.
-function loadRdapRouteSets(rdapState: HealthState['rdap']): {
-  rdapListedTlds: Set<string>;
-  rdapHealthyTlds: Set<string>;
-} {
-  const rdapListedTlds = new Set<string>();
-  const rdapHealthyTlds = new Set<string>();
-  for (const [tld, base] of Object.entries(getRdapRoutes())) {
-    const key = tld.toLowerCase();
-    rdapListedTlds.add(key);
-    if (rdapState[base]?.classification === 'healthy') rdapHealthyTlds.add(key);
-  }
-  return { rdapListedTlds, rdapHealthyTlds };
 }
 
 // IANA sweep: tld → whether IANA currently lists a whois server (from update-tlds)
@@ -366,7 +345,9 @@ function main(): void {
   // loadState() backfills firstProbeAt for any pre-§10.3 records defensively
   const state = loadState();
   const overrides = loadJson<Record<string, string | null>>(`${WHOIS_DIR}tlds-overrides.json`, {});
-  const { rdapListedTlds, rdapHealthyTlds } = loadRdapRouteSets(state.rdap);
+  // the RDAP inputs come from the COMMITTED rdap state (§10.1) over the same layered
+  // routes data/tlds.json holds (§10.4): this lane never probes RDAP itself
+  const { rdapListedTlds, rdapWorkingTlds } = rdapRouteSets(getRdapRoutes(), state.rdap);
   // the outages the last committed run already reported, read before this run overwrites
   // decisions.json
   const knownMoatOutages = new Set(
@@ -375,7 +356,7 @@ function main(): void {
   const decisions = decide({
     tldServers: getTldServers(),
     rdapListedTlds,
-    rdapHealthyTlds,
+    rdapWorkingTlds,
     ianaListsServer: loadIanaListsServer(),
     whoisState: state.whois,
     overriddenTlds: new Set(Object.keys(overrides)),
