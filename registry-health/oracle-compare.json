@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T04:04:36.606Z",
+  "generatedAt": "2026-12-08T03:15:20.353Z",
   "mode": "corpus",
   "oracles": [
     "whoiser",
@@ -30,13 +30,7 @@
     "we-extra": 838
   },
   "groups": 424,
-  "newKeys": [
-    "whois.aitdomains.com|expiration_date|we-extra",
-    "whois.french-connexion.com|creation_date|value-mismatch",
-    "whois.french-connexion.com|dnssec|we-extra",
-    "whois.french-connexion.com|expiration_date|value-mismatch",
-    "whois.french-connexion.com|updated_date|value-mismatch"
-  ],
+  "newKeys": [],
   "redKeys": [],
   "byKey": {
     "whois.acens.net|registrar_abuse_phone|we-extra": {

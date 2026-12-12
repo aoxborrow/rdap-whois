@@ -1,52 +1,46 @@
 {
-  "probedAt": "2026-12-01T03:52:37.667Z",
+  "probedAt": "2026-12-08T03:02:52.299Z",
   "coverage": {
-    "accredited": 3323,
-    "whois": 2383,
+    "accredited": 3324,
+    "whois": 2384,
     "rdap": 3320,
-    "both": 2383,
-    "neither": 3,
-    "whoisServers": 280,
+    "both": 2384,
+    "neither": 4,
+    "whoisServers": 281,
     "rdapBases": 475
   },
   "healthy": {
-    "whois": 2273,
-    "rdap": 3226,
-    "either": 3240
+    "whois": 2274,
+    "rdap": 3219,
+    "either": 3239
   },
   "servers": {
     "whois": {
-      "dead-candidate": 75,
       "healthy": 178,
+      "dead-candidate": 76,
       "notfound-fp": 17,
-      "suspect": 5,
-      "refused": 3,
-      "throttled": 2
+      "suspect": 7,
+      "refused": 3
     },
     "rdap": {
-      "healthy": 385,
-      "suspect": 55,
-      "dead-candidate": 30,
-      "throttled": 5
+      "suspect": 52,
+      "healthy": 386,
+      "dead-candidate": 34,
+      "throttled": 3
     }
   },
   "parse": {
     "minScore": 7,
     "answered": 172,
     "parsed": 172,
-    "registrarsAnswered": 2267,
-    "registrarsParsed": 2267,
+    "registrarsAnswered": 2268,
+    "registrarsParsed": 2268,
     "unparsed": [],
     "noRecord": [
       {
         "host": "grs-whois.aliyun.com",
         "registrars": 1,
         "firstLine": "Allow only queries : com,net,cc,tv"
-      },
-      {
-        "host": "whois.domainoriental.com",
-        "registrars": 1,
-        "firstLine": "Your request is too frequent,Please try again later!"
       },
       {
         "host": "whois.global-village.de",
@@ -57,6 +51,11 @@
         "host": "whois.infomaniak.com",
         "registrars": 1,
         "firstLine": "There is no match for this domain name."
+      },
+      {
+        "host": "whois.names4ever.com",
+        "registrars": 1,
+        "firstLine": "No whois information found. We are not the registrar of record for this domain name."
       },
       {
         "host": "whois.register.eu",
@@ -70,5 +69,202 @@
       }
     ]
   },
-  "elapsedSeconds": 177
+  "conformed": [
+    {
+      "host": "https://rdap.webnames.ru/rdap/",
+      "registrars": 2,
+      "fixes": [
+        "description wrapped",
+        "zoneSigned coerced"
+      ]
+    },
+    {
+      "host": "https://domains.zoho.com/rdap/v1/",
+      "registrars": 1,
+      "fixes": [
+        "eventDate dropped",
+        "events item dropped"
+      ]
+    },
+    {
+      "host": "https://dp.boterosolutions.com/",
+      "registrars": 1,
+      "fixes": [
+        "description wrapped",
+        "handle coerced",
+        "identifier coerced",
+        "remarks wrapped"
+      ]
+    },
+    {
+      "host": "https://instantdomains.com/services/rdap/",
+      "registrars": 1,
+      "fixes": [
+        "hreflang wrapped"
+      ]
+    },
+    {
+      "host": "https://namejuice.com/rdap/",
+      "registrars": 1,
+      "fixes": [
+        "remarks wrapped"
+      ]
+    },
+    {
+      "host": "https://rdap.007names.net/",
+      "registrars": 1,
+      "fixes": [
+        "nameserverSearchResults dropped"
+      ]
+    },
+    {
+      "host": "https://rdap.alantron.com/",
+      "registrars": 1,
+      "fixes": [
+        "algorithm coerced",
+        "delegationSigned coerced",
+        "digestType coerced",
+        "eventAction renamed",
+        "eventDate renamed",
+        "keyTag coerced",
+        "nameservers renamed"
+      ]
+    },
+    {
+      "host": "https://rdap.cm-tech-reg.com/",
+      "registrars": 1,
+      "fixes": [
+        "href dropped"
+      ]
+    },
+    {
+      "host": "https://rdap.domainipr.net/rdap/",
+      "registrars": 1,
+      "fixes": [
+        "rdapConformance wrapped"
+      ]
+    },
+    {
+      "host": "https://rdap.domainit.com/",
+      "registrars": 1,
+      "fixes": [
+        "delegationSigned coerced"
+      ]
+    },
+    {
+      "host": "https://rdap.ksdom.kr/",
+      "registrars": 1,
+      "fixes": [
+        "nameservers item dropped",
+        "nameservers wrapped",
+        "status wrapped"
+      ]
+    },
+    {
+      "host": "https://rdap.netzone.ch/",
+      "registrars": 1,
+      "fixes": [
+        "href dropped"
+      ]
+    },
+    {
+      "host": "https://rdap.oray.com/",
+      "registrars": 1,
+      "fixes": [
+        "handle coerced",
+        "identifier coerced",
+        "links wrapped"
+      ]
+    },
+    {
+      "host": "https://rdap.paknic.com/",
+      "registrars": 1,
+      "fixes": [
+        "entities dropped",
+        "eventActor dropped",
+        "handle dropped",
+        "keyData dropped",
+        "links dropped",
+        "maxSigLife dropped",
+        "publicIds dropped",
+        "remarks dropped",
+        "title dropped",
+        "type dropped",
+        "zoneSigned dropped"
+      ]
+    },
+    {
+      "host": "https://rdap.peoplebrowsr.com/",
+      "registrars": 1,
+      "fixes": [
+        "href dropped"
+      ]
+    },
+    {
+      "host": "https://rdap.regne.net/",
+      "registrars": 1,
+      "fixes": [
+        "href dropped"
+      ]
+    },
+    {
+      "host": "https://rdap.storkregistry.com/",
+      "registrars": 1,
+      "fixes": [
+        "description wrapped",
+        "links wrapped",
+        "publicIds wrapped"
+      ]
+    },
+    {
+      "host": "https://rdap.taku.com/",
+      "registrars": 1,
+      "fixes": [
+        "href dropped"
+      ]
+    },
+    {
+      "host": "https://rdap.webnic.cc/",
+      "registrars": 1,
+      "fixes": [
+        "nameservers renamed"
+      ]
+    },
+    {
+      "host": "https://rdap.your-server.de/",
+      "registrars": 1,
+      "fixes": [
+        "href dropped"
+      ]
+    },
+    {
+      "host": "https://rdapanchor.com/",
+      "registrars": 1,
+      "fixes": [
+        "handle coerced"
+      ]
+    },
+    {
+      "host": "https://whois.oxygen.nyc/",
+      "registrars": 1,
+      "fixes": [
+        "href dropped"
+      ]
+    },
+    {
+      "host": "https://whois.sudu.cn/",
+      "registrars": 1,
+      "fixes": [
+        "hreflang wrapped"
+      ]
+    },
+    {
+      "host": "https://www.pairdomains.com/rdap/",
+      "registrars": 1,
+      "fixes": [
+        "digest dropped"
+      ]
+    }
+  ],
+  "elapsedSeconds": 195
 }

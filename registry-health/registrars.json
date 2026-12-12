@@ -1,6 +1,6 @@
 {
   "description": "Every ICANN-accredited registrar by IANA registrar ID: its RDAP base from the IANA registrar-ids registry, the WHOIS server it runs when one is known (matched from registry referrals and its own answers), and a domain a registry confirmed it sponsors, used as the probe query. Built by npm run registrars:update; probed into registry-health/state.json under registrars.",
-  "updated": "2026-11-25",
+  "updated": "2026-12-03",
   "registrars": {
     "2": {
       "name": "Network Solutions, LLC",
@@ -16439,8 +16439,8 @@
     "4315": {
       "name": "Nametrust Inc.",
       "rdap": "https://rdap.nametrust.com/",
-      "whois": null,
-      "domain": null
+      "whois": "nametrust.com",
+      "domain": "nametrust.com"
     },
     "4316": {
       "name": "Amazon Domain Registrar US LLC",
@@ -19931,6 +19931,12 @@
     "4899": {
       "name": "SEAIONL INC (CERTPING)",
       "rdap": "https://rdap.certping.com/",
+      "whois": null,
+      "domain": null
+    },
+    "4904": {
+      "name": "Budget Domains Ltd",
+      "rdap": null,
       "whois": null,
       "domain": null
     },

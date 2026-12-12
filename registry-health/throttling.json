@@ -97,9 +97,9 @@
   },
   "rdap.gomontenegrodomains.com": {
     "protocol": "rdap",
-    "runs": 1,
+    "runs": 2,
     "firstSeen": "2026-11-27T09:24:10.980Z",
-    "lastSeen": "2026-11-27T09:24:10.980Z",
+    "lastSeen": "2026-12-08T03:02:52.347Z",
     "detail": "429",
     "limit": {
       "concurrency": 2,
@@ -119,11 +119,23 @@
     },
     "published": false
   },
-  "rdap.routing.net": {
+  "rdap.networksolutions.com": {
     "protocol": "rdap",
     "runs": 1,
+    "firstSeen": "2026-12-08T03:02:52.347Z",
+    "lastSeen": "2026-12-08T03:02:52.347Z",
+    "detail": "429",
+    "limit": {
+      "concurrency": 2,
+      "minInterval": 250
+    },
+    "published": false
+  },
+  "rdap.routing.net": {
+    "protocol": "rdap",
+    "runs": 2,
     "firstSeen": "2026-12-01T03:52:37.698Z",
-    "lastSeen": "2026-12-01T03:52:37.698Z",
+    "lastSeen": "2026-12-08T03:02:52.347Z",
     "detail": "429",
     "limit": {
       "concurrency": 2,
@@ -181,9 +193,9 @@
   },
   "whois.nic.ch": {
     "protocol": "whois",
-    "runs": 3,
+    "runs": 4,
     "firstSeen": "2026-11-25T21:45:03.943Z",
-    "lastSeen": "2026-12-01T04:04:29.933Z",
+    "lastSeen": "2026-12-08T03:15:13.193Z",
     "detail": "whois.nic.ch is rate limiting",
     "limit": {
       "concurrency": 1,
@@ -193,9 +205,9 @@
   },
   "whois.nic.li": {
     "protocol": "whois",
-    "runs": 3,
+    "runs": 4,
     "firstSeen": "2026-11-25T21:45:03.943Z",
-    "lastSeen": "2026-12-01T04:04:29.933Z",
+    "lastSeen": "2026-12-08T03:15:13.193Z",
     "detail": "whois.nic.li is rate limiting",
     "limit": {
       "concurrency": 1,

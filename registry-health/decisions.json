@@ -1,2648 +1,2548 @@
 {
   "phaseout": [
     {
-      "tld": "fj",
-      "server": "www.whois.fj",
+      "tld": "bridgestone",
+      "server": "whois.nic.bridgestone",
       "consecutiveFailures": 6,
-      "deadDays": 122
+      "deadDays": 98
+    },
+    {
+      "tld": "brother",
+      "server": "whois.nic.brother",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "canon",
+      "server": "whois.nic.canon",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "datsun",
+      "server": "whois.nic.gmo",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "dnp",
+      "server": "whois.nic.dnp",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "epson",
+      "server": "whois.nic.epson",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "firestone",
+      "server": "whois.nic.firestone",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "fujitsu",
+      "server": "whois.nic.gmo",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "gmo",
+      "server": "whois.nic.gmo",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "goldpoint",
+      "server": "whois.nic.goldpoint",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "hisamitsu",
+      "server": "whois.nic.gmo",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "hitachi",
+      "server": "whois.nic.gmo",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "honda",
+      "server": "whois.nic.honda",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "hyundai",
+      "server": "whois.nic.hyundai",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "infiniti",
+      "server": "whois.nic.gmo",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "jcb",
+      "server": "whois.nic.gmo",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "kddi",
+      "server": "whois.nic.kddi",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "kia",
+      "server": "whois.nic.kia",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "komatsu",
+      "server": "whois.nic.komatsu",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "kyoto",
+      "server": "whois.nic.kyoto",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "lexus",
+      "server": "whois.nic.lexus",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "lotte",
+      "server": "whois.nic.lotte",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "mitsubishi",
+      "server": "whois.nic.gmo",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "nagoya",
+      "server": "whois.nic.nagoya",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "nec",
+      "server": "whois.nic.nec",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "nhk",
+      "server": "whois.nic.nhk",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "nico",
+      "server": "whois.nic.nico",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "nissan",
+      "server": "whois.nic.gmo",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "okinawa",
+      "server": "whois.nic.okinawa",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "otsuka",
+      "server": "whois.nic.otsuka",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "panasonic",
+      "server": "whois.nic.gmo",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "playstation",
+      "server": "whois.nic.playstation",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "ricoh",
+      "server": "whois.nic.ricoh",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "ryukyu",
+      "server": "whois.nic.ryukyu",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "sharp",
+      "server": "whois.nic.gmo",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "shop",
+      "server": "whois.nic.shop",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "softbank",
+      "server": "whois.nic.softbank",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "sony",
+      "server": "whois.nic.sony",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "suzuki",
+      "server": "whois.nic.suzuki",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "tokyo",
+      "server": "whois.nic.tokyo",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "toray",
+      "server": "whois.nic.toray",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "toshiba",
+      "server": "whois.nic.toshiba",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "toyota",
+      "server": "whois.nic.toyota",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "yodobashi",
+      "server": "whois.nic.gmo",
+      "consecutiveFailures": 6,
+      "deadDays": 98
+    },
+    {
+      "tld": "yokohama",
+      "server": "whois.nic.yokohama",
+      "consecutiveFailures": 6,
+      "deadDays": 98
     }
   ],
   "moatOutages": [
     {
       "tld": "ac.za",
       "server": "whois.ac.za",
-      "consecutiveFailures": 11,
-      "deadDays": 140,
+      "consecutiveFailures": 12,
+      "deadDays": 147,
       "detail": "Could not connect to whois.ac.za:43: host unreachable"
-    },
-    {
-      "tld": "af",
-      "server": "whois.nic.af",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "detail": "Timed out waiting for the proxy to connect to whois.nic.af:43"
     },
     {
       "tld": "alt.za",
       "server": "whois.alt.za",
-      "consecutiveFailures": 11,
-      "deadDays": 140,
+      "consecutiveFailures": 12,
+      "deadDays": 147,
       "detail": "Could not connect to whois.alt.za:43: host unreachable"
     },
     {
       "tld": "bentley",
       "server": "whois.nic.bentley",
-      "consecutiveFailures": 11,
-      "deadDays": 140,
+      "consecutiveFailures": 12,
+      "deadDays": 147,
       "detail": "Could not connect to whois.nic.bentley:43: host unreachable"
     },
     {
       "tld": "cf",
       "server": "whois.dot.cf",
-      "consecutiveFailures": 11,
-      "deadDays": 140,
+      "consecutiveFailures": 12,
+      "deadDays": 147,
       "detail": "Could not connect to whois.dot.cf:43: host unreachable"
     },
     {
       "tld": "dunlop",
       "server": "whois.nic.dunlop",
-      "consecutiveFailures": 11,
-      "deadDays": 140,
+      "consecutiveFailures": 12,
+      "deadDays": 147,
       "detail": "Could not connect to whois.nic.dunlop:43: host unreachable"
     },
     {
       "tld": "edu.cn",
       "server": "whois.edu.cn",
-      "consecutiveFailures": 11,
-      "deadDays": 140,
+      "consecutiveFailures": 12,
+      "deadDays": 147,
       "detail": "Could not connect to whois.edu.cn:43: host unreachable"
     },
     {
       "tld": "edu.ru",
       "server": "whois.informika.ru",
-      "consecutiveFailures": 11,
-      "deadDays": 140,
+      "consecutiveFailures": 12,
+      "deadDays": 147,
       "detail": "Timed out waiting for the proxy to connect to whois.informika.ru:43"
     },
     {
       "tld": "es",
       "server": "whois.nic.es",
-      "consecutiveFailures": 7,
-      "deadDays": 126,
+      "consecutiveFailures": 8,
+      "deadDays": 133,
       "detail": "Timed out waiting for the proxy to connect to whois.nic.es:43"
     },
     {
       "tld": "eu.org",
       "server": "whois.eu.org",
-      "consecutiveFailures": 11,
-      "deadDays": 140,
+      "consecutiveFailures": 12,
+      "deadDays": 147,
       "detail": "Timed out waiting for the proxy to connect to whois.eu.org:43"
     },
     {
       "tld": "goo",
       "server": "whois.nic.gmo",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
+      "consecutiveFailures": 6,
+      "deadDays": 98,
       "detail": "Timed out waiting for the proxy to connect to whois.nic.gmo:43"
     },
     {
       "tld": "gov.za",
       "server": "whois.gov.za",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
+      "consecutiveFailures": 6,
+      "deadDays": 98,
       "detail": "Timed out waiting for the proxy to connect to whois.gov.za:43"
     },
     {
       "tld": "gp",
       "server": "whois.nic.gp",
-      "consecutiveFailures": 11,
-      "deadDays": 140,
+      "consecutiveFailures": 12,
+      "deadDays": 147,
       "detail": "Timed out waiting for the proxy to connect to whois.nic.gp:43"
     },
     {
       "tld": "helsinki",
       "server": "whois.nic.helsinki",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
+      "consecutiveFailures": 6,
+      "deadDays": 98,
       "detail": "Could not connect to whois.nic.helsinki:43: host unreachable"
     },
     {
       "tld": "hm",
       "server": "whois.registry.hm",
-      "consecutiveFailures": 11,
-      "deadDays": 140,
+      "consecutiveFailures": 12,
+      "deadDays": 147,
       "detail": "Could not connect to whois.registry.hm:43: host unreachable"
     },
     {
       "tld": "iq",
       "server": "whois.cmc.iq",
-      "consecutiveFailures": 11,
-      "deadDays": 140,
+      "consecutiveFailures": 12,
+      "deadDays": 147,
       "detail": "Could not connect to whois.cmc.iq:43: host unreachable"
     },
     {
       "tld": "juniper",
       "server": "whois.nic.juniper",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
+      "consecutiveFailures": 6,
+      "deadDays": 98,
       "detail": "Could not connect to whois.nic.juniper:43: host unreachable"
-    },
-    {
-      "tld": "ki",
-      "server": "whois.nic.ki",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "detail": "Timed out waiting for the proxy to connect to whois.nic.ki:43"
     },
     {
       "tld": "lancaster",
       "server": "whois.nic.lancaster",
-      "consecutiveFailures": 11,
-      "deadDays": 140,
+      "consecutiveFailures": 12,
+      "deadDays": 147,
       "detail": "Could not connect to whois.nic.lancaster:43: host unreachable"
     },
     {
       "tld": "lk",
       "server": "whois.nic.lk",
-      "consecutiveFailures": 11,
-      "deadDays": 140,
+      "consecutiveFailures": 12,
+      "deadDays": 147,
       "detail": "Timed out waiting for the proxy to connect to whois.nic.lk:43"
-    },
-    {
-      "tld": "ma",
-      "server": "whois.registre.ma",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "detail": "Timed out waiting for the proxy to connect to whois.registre.ma:43"
     },
     {
       "tld": "mt",
       "server": "whois.nic.org.mt",
-      "consecutiveFailures": 11,
-      "deadDays": 140,
+      "consecutiveFailures": 12,
+      "deadDays": 147,
       "detail": "Could not connect to whois.nic.org.mt:43: host unreachable"
     },
     {
       "tld": "pf",
       "server": "whois.registry.pf",
-      "consecutiveFailures": 11,
-      "deadDays": 140,
+      "consecutiveFailures": 12,
+      "deadDays": 147,
       "detail": "Timed out waiting for the proxy to connect to whois.registry.pf:43"
     },
     {
       "tld": "ps",
       "server": "whois.pnina.ps",
-      "consecutiveFailures": 11,
-      "deadDays": 140,
+      "consecutiveFailures": 12,
+      "deadDays": 147,
       "detail": "Could not connect to whois.pnina.ps:43: host unreachable"
     },
     {
       "tld": "pt",
       "server": "whois.dns.pt",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
+      "consecutiveFailures": 4,
+      "deadDays": 21,
       "detail": "Timed out waiting for the proxy to connect to whois.dns.pt:43"
     },
     {
       "tld": "redstone",
       "server": "whois.nic.redstone",
-      "consecutiveFailures": 11,
-      "deadDays": 140,
+      "consecutiveFailures": 12,
+      "deadDays": 147,
       "detail": "Could not connect to whois.nic.redstone:43: host unreachable"
     },
     {
       "tld": "sb",
       "server": "whois.nic.net.sb",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
+      "consecutiveFailures": 5,
+      "deadDays": 28,
       "detail": "Timed out waiting for the proxy to connect to whois.nic.net.sb:43"
     },
     {
       "tld": "sy",
       "server": "whois.tld.sy",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
+      "consecutiveFailures": 6,
+      "deadDays": 98,
       "detail": "Could not connect to whois.tld.sy:43: host unreachable"
     },
     {
       "tld": "tk",
       "server": "whois.dot.tk",
-      "consecutiveFailures": 11,
-      "deadDays": 140,
+      "consecutiveFailures": 12,
+      "deadDays": 147,
       "detail": "Timed out waiting for the proxy to connect to whois.dot.tk:43"
     },
     {
       "tld": "tl",
       "server": "whois.nic.tl",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
+      "consecutiveFailures": 5,
+      "deadDays": 28,
       "detail": "Timed out waiting for the proxy to connect to whois.nic.tl:43"
     },
     {
       "tld": "uk.co",
       "server": "whois.uk.co",
-      "consecutiveFailures": 11,
-      "deadDays": 140,
+      "consecutiveFailures": 12,
+      "deadDays": 147,
       "detail": "Could not connect to whois.uk.co:43: host unreachable"
     },
     {
       "tld": "uy",
       "server": "whois.nic.org.uy",
-      "consecutiveFailures": 11,
-      "deadDays": 140,
+      "consecutiveFailures": 12,
+      "deadDays": 147,
       "detail": "Timed out waiting for the proxy to connect to whois.nic.org.uy:43"
     },
     {
       "tld": "wolterskluwer",
       "server": "whois.nic.wolterskluwer",
-      "consecutiveFailures": 11,
-      "deadDays": 140,
+      "consecutiveFailures": 12,
+      "deadDays": 147,
       "detail": "Could not connect to whois.nic.wolterskluwer:43: host unreachable"
     },
     {
       "tld": "xn--fzc2c9e2c",
       "server": "whois.nic.lk",
-      "consecutiveFailures": 11,
-      "deadDays": 140,
+      "consecutiveFailures": 12,
+      "deadDays": 147,
       "detail": "Timed out waiting for the proxy to connect to whois.nic.lk:43"
     },
     {
       "tld": "xn--l1acc",
       "server": "whois.mn",
-      "consecutiveFailures": 11,
-      "deadDays": 140,
+      "consecutiveFailures": 12,
+      "deadDays": 147,
       "detail": "Timed out waiting for the proxy to connect to whois.mn:43"
     },
     {
       "tld": "xn--mgbtx2b",
       "server": "whois.cmc.iq",
-      "consecutiveFailures": 11,
-      "deadDays": 140,
+      "consecutiveFailures": 12,
+      "deadDays": 147,
       "detail": "Could not connect to whois.cmc.iq:43: host unreachable"
     },
     {
       "tld": "xn--ogbpf8fl",
       "server": "whois.tld.sy",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
+      "consecutiveFailures": 6,
+      "deadDays": 98,
       "detail": "Could not connect to whois.tld.sy:43: host unreachable"
     },
     {
       "tld": "xn--wgbh1c",
       "server": "whois.dotmasr.eg",
-      "consecutiveFailures": 11,
-      "deadDays": 140,
+      "consecutiveFailures": 12,
+      "deadDays": 147,
       "detail": "Could not connect to whois.dotmasr.eg:43: host unreachable"
     },
     {
       "tld": "xn--xkc2al3hye2a",
       "server": "whois.nic.lk",
-      "consecutiveFailures": 11,
-      "deadDays": 140,
+      "consecutiveFailures": 12,
+      "deadDays": 147,
       "detail": "Timed out waiting for the proxy to connect to whois.nic.lk:43"
     },
     {
       "tld": "xn--ygbi2ammx",
       "server": "whois.pnina.ps",
-      "consecutiveFailures": 11,
-      "deadDays": 140,
+      "consecutiveFailures": 12,
+      "deadDays": 147,
       "detail": "Could not connect to whois.pnina.ps:43: host unreachable"
     },
     {
       "tld": "za.net",
       "server": "whois.za.net",
-      "consecutiveFailures": 11,
-      "deadDays": 140,
+      "consecutiveFailures": 12,
+      "deadDays": 147,
       "detail": "Could not connect to whois.za.net:43: host unreachable"
     },
     {
       "tld": "za.org",
       "server": "whois.za.org",
-      "consecutiveFailures": 11,
-      "deadDays": 140,
+      "consecutiveFailures": 12,
+      "deadDays": 147,
       "detail": "Could not connect to whois.za.org:43: host unreachable"
     }
   ],
   "moatWatch": [
     {
+      "tld": "jo",
+      "server": "whois.nic.net.jo",
+      "consecutiveFailures": 1,
+      "deadDays": 6,
+      "detail": "Timed out waiting for the proxy to connect to whois.nic.net.jo:43"
+    },
+    {
       "tld": "nc",
       "server": "whois.nc",
-      "consecutiveFailures": 1,
-      "deadDays": 5,
+      "consecutiveFailures": 2,
+      "deadDays": 12,
       "detail": "Timed out waiting for the proxy to connect to whois.nc:43"
+    },
+    {
+      "tld": "priv.at",
+      "server": "whois.nic.priv.at",
+      "consecutiveFailures": 1,
+      "deadDays": 6,
+      "detail": "Timed out waiting for the proxy to connect to whois.nic.priv.at:43"
     }
   ],
   "candidates": [
     {
       "tld": "academy",
       "server": "whois.nic.academy",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "accountants",
       "server": "whois.nic.accountants",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "actor",
       "server": "whois.nic.actor",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "agency",
       "server": "whois.nic.agency",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "airforce",
       "server": "whois.nic.airforce",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "apartments",
       "server": "whois.nic.apartments",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "archi",
       "server": "whois.nic.archi",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "army",
       "server": "whois.nic.army",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "associates",
       "server": "whois.nic.associates",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "attorney",
       "server": "whois.nic.attorney",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "auction",
       "server": "whois.nic.auction",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "band",
       "server": "whois.nic.band",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "bargains",
       "server": "whois.nic.bargains",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "bbc",
       "server": "whois.nic.bbc",
-      "consecutiveFailures": 11,
-      "deadDays": 140,
+      "consecutiveFailures": 12,
+      "deadDays": 147,
       "reason": "IANA still lists a whois server"
     },
     {
       "tld": "bet",
       "server": "whois.nic.bet",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "bike",
       "server": "whois.nic.bike",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "bingo",
       "server": "whois.nic.bingo",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "bio",
       "server": "whois.nic.bio",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "black",
       "server": "whois.nic.black",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "blue",
       "server": "whois.nic.blue",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "boutique",
       "server": "whois.nic.boutique",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
-    },
-    {
-      "tld": "bridgestone",
-      "server": "whois.nic.bridgestone",
       "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "broker",
       "server": "whois.nic.broker",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
-    },
-    {
-      "tld": "brother",
-      "server": "whois.nic.brother",
       "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "builders",
       "server": "whois.nic.builders",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "business",
       "server": "whois.nic.business",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "cab",
       "server": "whois.nic.cab",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "cafe",
       "server": "whois.nic.cafe",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "camera",
       "server": "whois.nic.camera",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "camp",
       "server": "whois.nic.camp",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
-    },
-    {
-      "tld": "canon",
-      "server": "whois.nic.canon",
       "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "capital",
       "server": "whois.nic.capital",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "cards",
       "server": "whois.nic.cards",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "care",
       "server": "whois.nic.care",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "careers",
       "server": "whois.nic.careers",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "cash",
       "server": "whois.nic.cash",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "casino",
       "server": "whois.nic.casino",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "catering",
       "server": "whois.nic.catering",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "center",
       "server": "whois.nic.center",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "chat",
       "server": "whois.nic.chat",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "cheap",
       "server": "whois.nic.cheap",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "church",
       "server": "whois.nic.church",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "circle",
       "server": "whois.nic.circle",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "city",
       "server": "whois.nic.city",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "claims",
       "server": "whois.nic.claims",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "cleaning",
       "server": "whois.nic.cleaning",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "clinic",
       "server": "whois.nic.clinic",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "clothing",
       "server": "whois.nic.clothing",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "coach",
       "server": "whois.nic.coach",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "codes",
       "server": "whois.nic.codes",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "coffee",
       "server": "whois.nic.coffee",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "community",
       "server": "whois.nic.community",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "company",
       "server": "whois.nic.company",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "computer",
       "server": "whois.nic.computer",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "condos",
       "server": "whois.nic.condos",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "construction",
       "server": "whois.nic.construction",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "consulting",
       "server": "whois.nic.consulting",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "contact",
       "server": "whois.nic.contact",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "contractors",
       "server": "whois.nic.contractors",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "cool",
       "server": "whois.nic.cool",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "coupons",
       "server": "whois.nic.coupons",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "credit",
       "server": "whois.nic.credit",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "creditcard",
       "server": "whois.nic.creditcard",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "cruises",
       "server": "whois.nic.cruises",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
-    },
-    {
-      "tld": "cx",
-      "server": "whois.nic.cx",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d); IANA still lists a whois server"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "dance",
       "server": "whois.nic.dance",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "dating",
       "server": "whois.nic.dating",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
-    },
-    {
-      "tld": "datsun",
-      "server": "whois.nic.gmo",
       "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "deals",
       "server": "whois.nic.deals",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "degree",
       "server": "whois.nic.degree",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "delivery",
       "server": "whois.nic.delivery",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "democrat",
       "server": "whois.nic.democrat",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "dental",
       "server": "whois.nic.dental",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "dentist",
       "server": "whois.nic.dentist",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "diamonds",
       "server": "whois.nic.diamonds",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "digital",
       "server": "whois.nic.digital",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "direct",
       "server": "whois.nic.direct",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "directory",
       "server": "whois.nic.directory",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "discount",
       "server": "whois.nic.discount",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
-    },
-    {
-      "tld": "dnp",
-      "server": "whois.nic.dnp",
       "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "doctor",
       "server": "whois.nic.doctor",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "dog",
       "server": "whois.nic.dog",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "domains",
       "server": "whois.nic.domains",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "education",
       "server": "whois.nic.education",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "email",
       "server": "whois.nic.email",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "energy",
       "server": "whois.nic.energy",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "engineer",
       "server": "whois.nic.engineer",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "engineering",
       "server": "whois.nic.engineering",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "enterprises",
       "server": "whois.nic.enterprises",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
-    },
-    {
-      "tld": "epson",
-      "server": "whois.nic.epson",
       "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "equipment",
       "server": "whois.nic.equipment",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "estate",
       "server": "whois.nic.estate",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "events",
       "server": "whois.nic.events",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "exchange",
       "server": "whois.nic.exchange",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "expert",
       "server": "whois.nic.expert",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "exposed",
       "server": "whois.nic.exposed",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "express",
       "server": "whois.nic.express",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "fail",
       "server": "whois.nic.fail",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "family",
       "server": "whois.nic.family",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "fan",
       "server": "whois.nic.fan",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "farm",
       "server": "whois.nic.farm",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "finance",
       "server": "whois.nic.finance",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "financial",
       "server": "whois.nic.financial",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
-    },
-    {
-      "tld": "firestone",
-      "server": "whois.nic.firestone",
       "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "fish",
       "server": "whois.nic.fish",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "fitness",
       "server": "whois.nic.fitness",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "flights",
       "server": "whois.nic.flights",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "florist",
       "server": "whois.nic.florist",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "football",
       "server": "whois.nic.football",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "forex",
       "server": "whois.nic.forex",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "forsale",
       "server": "whois.nic.forsale",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
-    },
-    {
-      "tld": "fujitsu",
-      "server": "whois.nic.gmo",
       "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "fund",
       "server": "whois.nic.fund",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "furniture",
       "server": "whois.nic.furniture",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "futbol",
       "server": "whois.nic.futbol",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "fyi",
       "server": "whois.nic.fyi",
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
+    },
+    {
+      "tld": "gallery",
+      "server": "whois.nic.gallery",
       "consecutiveFailures": 4,
       "deadDays": 21,
       "reason": "dead only 21d (<45d)"
     },
     {
-      "tld": "gallery",
-      "server": "whois.nic.gallery",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
       "tld": "games",
       "server": "whois.nic.games",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "gdn",
       "server": "whois.nic.gdn",
-      "consecutiveFailures": 11,
-      "deadDays": 140,
+      "consecutiveFailures": 12,
+      "deadDays": 147,
       "reason": "IANA still lists a whois server"
     },
     {
       "tld": "gifts",
       "server": "whois.nic.gifts",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
-      "tld": "glass",
-      "server": "whois.nic.glass",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
-      "tld": "global",
-      "server": "whois.nic.global",
       "consecutiveFailures": 4,
       "deadDays": 21,
       "reason": "dead only 21d (<45d)"
     },
     {
-      "tld": "gmbh",
-      "server": "whois.nic.gmbh",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "tld": "glass",
+      "server": "whois.nic.glass",
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
-      "tld": "gmo",
-      "server": "whois.nic.gmo",
+      "tld": "global",
+      "server": "whois.nic.global",
       "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
+    },
+    {
+      "tld": "gmbh",
+      "server": "whois.nic.gmbh",
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "gold",
       "server": "whois.nic.gold",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
-      "tld": "goldpoint",
-      "server": "whois.nic.goldpoint",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "golf",
       "server": "whois.nic.golf",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "gop",
       "server": "whois.nic.gop",
-      "consecutiveFailures": 11,
-      "deadDays": 140,
+      "consecutiveFailures": 12,
+      "deadDays": 147,
       "reason": "IANA still lists a whois server"
     },
     {
       "tld": "got",
       "server": "whois.nic.got",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "graphics",
       "server": "whois.nic.graphics",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "gratis",
       "server": "whois.nic.gratis",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "green",
       "server": "whois.nic.green",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "gripe",
       "server": "whois.nic.gripe",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "group",
       "server": "whois.nic.group",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
-      "tld": "gs",
-      "server": "whois.nic.gs",
       "consecutiveFailures": 4,
       "deadDays": 21,
-      "reason": "dead only 21d (<45d); IANA still lists a whois server"
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "guide",
       "server": "whois.nic.guide",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "guru",
       "server": "whois.nic.guru",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
-      "tld": "gy",
-      "server": "whois.registry.gy",
       "consecutiveFailures": 4,
       "deadDays": 21,
-      "reason": "dead only 21d (<45d); IANA still lists a whois server"
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "haus",
       "server": "whois.nic.haus",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "healthcare",
       "server": "whois.nic.healthcare",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
-      "tld": "hisamitsu",
-      "server": "whois.nic.gmo",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
-    },
-    {
-      "tld": "hitachi",
-      "server": "whois.nic.gmo",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
-    },
-    {
-      "tld": "hn",
-      "server": "whois.nic.hn",
-      "consecutiveFailures": 1,
-      "deadDays": 5,
-      "reason": "RDAP listed but unhealthy"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "hockey",
       "server": "whois.nic.hockey",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "holdings",
       "server": "whois.nic.holdings",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "holiday",
       "server": "whois.nic.holiday",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
-      "tld": "honda",
-      "server": "whois.nic.honda",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "hospital",
       "server": "whois.nic.hospital",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "house",
       "server": "whois.nic.house",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
-      "tld": "ht",
-      "server": "whois.nic.ht",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "IANA still lists a whois server"
-    },
-    {
-      "tld": "hyundai",
-      "server": "whois.nic.hyundai",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "immo",
       "server": "whois.nic.immo",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "immobilien",
       "server": "whois.nic.immobilien",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "industries",
       "server": "whois.nic.industries",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
-      "tld": "infiniti",
-      "server": "whois.nic.gmo",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "info",
       "server": "whois.nic.info",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "institute",
       "server": "whois.nic.institute",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "insure",
       "server": "whois.nic.insure",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "international",
       "server": "whois.nic.international",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "investments",
       "server": "whois.nic.investments",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "irish",
       "server": "whois.nic.irish",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
-      "tld": "jcb",
-      "server": "whois.nic.gmo",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "jetzt",
       "server": "whois.nic.jetzt",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "jewelry",
       "server": "whois.nic.jewelry",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "jot",
       "server": "whois.nic.jot",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "kaufen",
       "server": "whois.nic.kaufen",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
-      "tld": "kddi",
-      "server": "whois.nic.kddi",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
-    },
-    {
-      "tld": "kia",
-      "server": "whois.nic.kia",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "kim",
       "server": "whois.nic.kim",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "kitchen",
       "server": "whois.nic.kitchen",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
-      "tld": "komatsu",
-      "server": "whois.nic.komatsu",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
-    },
-    {
-      "tld": "kyoto",
-      "server": "whois.nic.kyoto",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "land",
       "server": "whois.nic.land",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "lawyer",
       "server": "whois.nic.lawyer",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "lease",
       "server": "whois.nic.lease",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "legal",
       "server": "whois.nic.legal",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
-      "tld": "lexus",
-      "server": "whois.nic.lexus",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "lgbt",
       "server": "whois.nic.lgbt",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "life",
       "server": "whois.nic.life",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "lighting",
       "server": "whois.nic.lighting",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "limited",
       "server": "whois.nic.limited",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "limo",
       "server": "whois.nic.limo",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "live",
       "server": "whois.nic.live",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "llc",
       "server": "whois.nic.llc",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "loans",
       "server": "whois.nic.loans",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
-      "tld": "lotte",
-      "server": "whois.nic.lotte",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "lotto",
       "server": "whois.nic.lotto",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "ltd",
       "server": "whois.nic.ltd",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
-      "tld": "maison",
-      "server": "whois.nic.maison",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
-      "tld": "management",
-      "server": "whois.nic.management",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
-      "tld": "market",
-      "server": "whois.nic.market",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
-      "tld": "marketing",
-      "server": "whois.nic.marketing",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
-      "tld": "markets",
-      "server": "whois.nic.markets",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
-      "tld": "mba",
-      "server": "whois.nic.mba",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
-      "tld": "media",
-      "server": "whois.nic.media",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
-      "tld": "memorial",
-      "server": "whois.nic.memorial",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
-      "tld": "mitsubishi",
-      "server": "whois.nic.gmo",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
-    },
-    {
-      "tld": "mobi",
-      "server": "whois.nic.mobi",
       "consecutiveFailures": 4,
       "deadDays": 21,
       "reason": "dead only 21d (<45d)"
     },
     {
+      "tld": "maison",
+      "server": "whois.nic.maison",
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
+    },
+    {
+      "tld": "management",
+      "server": "whois.nic.management",
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
+    },
+    {
+      "tld": "market",
+      "server": "whois.nic.market",
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
+    },
+    {
+      "tld": "marketing",
+      "server": "whois.nic.marketing",
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
+    },
+    {
+      "tld": "markets",
+      "server": "whois.nic.markets",
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
+    },
+    {
+      "tld": "mba",
+      "server": "whois.nic.mba",
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
+    },
+    {
+      "tld": "media",
+      "server": "whois.nic.media",
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
+    },
+    {
+      "tld": "memorial",
+      "server": "whois.nic.memorial",
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
+    },
+    {
+      "tld": "mobi",
+      "server": "whois.nic.mobi",
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
+    },
+    {
       "tld": "moda",
       "server": "whois.nic.moda",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "money",
       "server": "whois.nic.money",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "mortgage",
       "server": "whois.nic.mortgage",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "movie",
       "server": "whois.nic.movie",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "ms",
       "server": "whois.nic.ms",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d); IANA still lists a whois server"
-    },
-    {
-      "tld": "nagoya",
-      "server": "whois.nic.nagoya",
       "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d); IANA still lists a whois server"
     },
     {
       "tld": "navy",
       "server": "whois.nic.navy",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
-      "tld": "nec",
-      "server": "whois.nic.nec",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "network",
       "server": "whois.nic.network",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "news",
       "server": "whois.nic.news",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
-      "tld": "nf",
-      "server": "whois.nic.nf",
       "consecutiveFailures": 4,
       "deadDays": 21,
-      "reason": "dead only 21d (<45d); IANA still lists a whois server"
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "ng",
       "server": "whois.nic.net.ng",
-      "consecutiveFailures": 6,
-      "deadDays": 122,
-      "reason": "IANA still lists a whois server"
-    },
-    {
-      "tld": "nhk",
-      "server": "whois.nic.nhk",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
-    },
-    {
-      "tld": "nico",
-      "server": "whois.nic.nico",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
+      "consecutiveFailures": 7,
+      "deadDays": 129,
       "reason": "RDAP listed but unhealthy"
     },
     {
       "tld": "ninja",
       "server": "whois.nic.ninja",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
-      "tld": "nissan",
-      "server": "whois.nic.gmo",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
-    },
-    {
-      "tld": "okinawa",
-      "server": "whois.nic.okinawa",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "onl",
       "server": "whois.nic.onl",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "organic",
       "server": "whois.nic.organic",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
-    },
-    {
-      "tld": "otsuka",
-      "server": "whois.nic.otsuka",
       "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
-    },
-    {
-      "tld": "panasonic",
-      "server": "whois.nic.gmo",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "partners",
       "server": "whois.nic.partners",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "parts",
       "server": "whois.nic.parts",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "pet",
       "server": "whois.nic.pet",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "photography",
       "server": "whois.nic.photography",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "photos",
       "server": "whois.nic.photos",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "pictures",
       "server": "whois.nic.pictures",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "pink",
       "server": "whois.nic.pink",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "pizza",
       "server": "whois.nic.pizza",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "place",
       "server": "whois.nic.place",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
-      "tld": "playstation",
-      "server": "whois.nic.playstation",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "plumbing",
       "server": "whois.nic.plumbing",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "plus",
       "server": "whois.nic.plus",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "poker",
       "server": "whois.nic.poker",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "pro",
       "server": "whois.nic.pro",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "productions",
       "server": "whois.nic.productions",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "promo",
       "server": "whois.nic.promo",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "properties",
       "server": "whois.nic.properties",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "pub",
       "server": "whois.nic.pub",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "recipes",
       "server": "whois.nic.recipes",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "red",
       "server": "whois.nic.red",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "rehab",
       "server": "whois.nic.rehab",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "reise",
       "server": "whois.nic.reise",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "reisen",
       "server": "whois.nic.reisen",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "rentals",
       "server": "whois.nic.rentals",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "repair",
       "server": "whois.nic.repair",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "report",
       "server": "whois.nic.report",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "republican",
       "server": "whois.nic.republican",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "restaurant",
       "server": "whois.nic.restaurant",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "reviews",
       "server": "whois.nic.reviews",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
-      "tld": "ricoh",
-      "server": "whois.nic.ricoh",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "rip",
       "server": "whois.nic.rip",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "rocks",
       "server": "whois.nic.rocks",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "run",
       "server": "whois.nic.run",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
-      "tld": "ryukyu",
-      "server": "whois.nic.ryukyu",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "safety",
       "server": "whois.nic.safety",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "sale",
       "server": "whois.nic.sale",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "salon",
       "server": "whois.nic.salon",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "sarl",
       "server": "whois.nic.sarl",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "school",
       "server": "whois.nic.school",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "schule",
       "server": "whois.nic.schule",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "services",
       "server": "whois.nic.services",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
-      "tld": "sharp",
-      "server": "whois.nic.gmo",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "shiksha",
       "server": "whois.nic.shiksha",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "shoes",
       "server": "whois.nic.shoes",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
-      "tld": "shop",
-      "server": "whois.nic.shop",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "shopping",
       "server": "whois.nic.shopping",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "show",
       "server": "whois.nic.show",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "singles",
       "server": "whois.nic.singles",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "ski",
       "server": "whois.nic.ski",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "soccer",
       "server": "whois.nic.soccer",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "social",
       "server": "whois.nic.social",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
-      "tld": "softbank",
-      "server": "whois.nic.softbank",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "software",
       "server": "whois.nic.software",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "solar",
       "server": "whois.nic.solar",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "solutions",
       "server": "whois.nic.solutions",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
-      "tld": "sony",
-      "server": "whois.nic.sony",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "studio",
       "server": "whois.nic.studio",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "style",
       "server": "whois.nic.style",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "supplies",
       "server": "whois.nic.supplies",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "supply",
       "server": "whois.nic.supply",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "support",
       "server": "whois.nic.support",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "surgery",
       "server": "whois.nic.surgery",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
-      "tld": "suzuki",
-      "server": "whois.nic.suzuki",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "systems",
       "server": "whois.nic.systems",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "tax",
       "server": "whois.nic.tax",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "taxi",
       "server": "whois.nic.taxi",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "team",
       "server": "whois.nic.team",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "technology",
       "server": "whois.nic.technology",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "tennis",
       "server": "whois.nic.tennis",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "theater",
       "server": "whois.nic.theater",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "tienda",
       "server": "whois.nic.tienda",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "tips",
       "server": "whois.nic.tips",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "tires",
       "server": "whois.nic.tires",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "today",
       "server": "whois.nic.today",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
-      "tld": "tokyo",
-      "server": "whois.nic.tokyo",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "tools",
       "server": "whois.nic.tools",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
-      "tld": "toray",
-      "server": "whois.nic.toray",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
-    },
-    {
-      "tld": "toshiba",
-      "server": "whois.nic.toshiba",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "tours",
       "server": "whois.nic.tours",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "town",
       "server": "whois.nic.town",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
-      "tld": "toyota",
-      "server": "whois.nic.toyota",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "toys",
       "server": "whois.nic.toys",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "trading",
       "server": "whois.nic.trading",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "training",
       "server": "whois.nic.training",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "travel",
       "server": "whois.nic.travel",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "university",
       "server": "whois.nic.university",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "vacations",
       "server": "whois.nic.vacations",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "ventures",
       "server": "whois.nic.ventures",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "vet",
       "server": "whois.nic.vet",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "viajes",
       "server": "whois.nic.viajes",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "video",
       "server": "whois.nic.video",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "villas",
       "server": "whois.nic.villas",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "vin",
       "server": "whois.nic.vin",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "vision",
       "server": "whois.nic.vision",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "vote",
       "server": "whois.nic.vote",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "voto",
       "server": "whois.nic.voto",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "voyage",
       "server": "whois.nic.voyage",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "watch",
       "server": "whois.nic.watch",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "watches",
       "server": "whois.nic.watches",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "wine",
       "server": "whois.nic.wine",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "works",
       "server": "whois.nic.works",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "world",
       "server": "whois.nic.world",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "wtf",
       "server": "whois.nic.wtf",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "xn--5tzm5g",
       "server": "whois.nic.xn--5tzm5g",
-      "consecutiveFailures": 4,
-      "deadDays": 21,
-      "reason": "dead only 21d (<45d)"
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
     },
     {
       "tld": "xn--6frz82g",
       "server": "whois.nic.xn--6frz82g",
+      "consecutiveFailures": 5,
+      "deadDays": 28,
+      "reason": "dead only 28d (<45d)"
+    },
+    {
+      "tld": "xn--czrs0t",
+      "server": "whois.nic.xn--czrs0t",
       "consecutiveFailures": 4,
       "deadDays": 21,
       "reason": "dead only 21d (<45d)"
     },
     {
-      "tld": "xn--czrs0t",
-      "server": "whois.nic.xn--czrs0t",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
       "tld": "xn--fjq720a",
       "server": "whois.nic.xn--fjq720a",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
+    },
+    {
+      "tld": "xn--mgbca7dzdo",
+      "server": "whois.nic.xn--mgbca7dzdo",
+      "consecutiveFailures": 1,
+      "deadDays": 6,
+      "reason": "dead only 6d (<45d); only 1 failed probe(s) (<4); IANA still lists a whois server"
     },
     {
       "tld": "xn--ses554g",
       "server": "whois.nic.xn--ses554g",
-      "consecutiveFailures": 11,
-      "deadDays": 140,
+      "consecutiveFailures": 12,
+      "deadDays": 147,
       "reason": "IANA still lists a whois server"
     },
     {
       "tld": "xn--unup4y",
       "server": "whois.nic.xn--unup4y",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "xn--vhquv",
       "server": "whois.nic.xn--vhquv",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
-    },
-    {
-      "tld": "ye",
-      "server": "whois.y.net.ye",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "RDAP listed but unhealthy"
-    },
-    {
-      "tld": "yodobashi",
-      "server": "whois.nic.gmo",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
-    },
-    {
-      "tld": "yokohama",
-      "server": "whois.nic.yokohama",
-      "consecutiveFailures": 5,
-      "deadDays": 91,
-      "reason": "RDAP listed but unhealthy"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     },
     {
       "tld": "zone",
       "server": "whois.nic.zone",
-      "consecutiveFailures": 3,
-      "deadDays": 14,
-      "reason": "dead only 14d (<45d); only 3 failed probe(s) (<4)"
+      "consecutiveFailures": 4,
+      "deadDays": 21,
+      "reason": "dead only 21d (<45d)"
     }
   ],
   "unhealthyRoutes": [
@@ -4135,5 +4035,5 @@
       "detail": "error page: TLD is not supported."
     }
   ],
-  "red": true
+  "red": false
 }
