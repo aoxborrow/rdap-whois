@@ -66,7 +66,7 @@ describe('known parser bugs', () => {
   });
 
   it('reads AFNIC’s rate-limit reply as a throttle on every AFNIC server', () => {
-    // .gf and .mq moved to AFNIC; a throttle read as a found record has every field empty
+    // the reply also says `No entries found`, which must not make a rate-limited lookup unregistered
     const reply = readFixture(`${ROOT}vendored/weppos/throttled/whois.nic.pm___pm.txt`);
     for (const server of [
       'whois.nic.fr',
