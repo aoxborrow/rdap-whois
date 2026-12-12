@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T03:59:17.748Z",
+  "generatedAt": "2026-12-08T03:10:08.756Z",
   "ourTlds": 1510,
   "perSource": {
     "debian/whois": {
@@ -188,6 +188,11 @@
         {
           "tld": "fire",
           "server": "whois.nic.fire",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "fj",
+          "server": "www.whois.fj",
           "ourEntry": "null"
         },
         {
@@ -763,6 +768,11 @@
           "theirs": "whois.nic.gea"
         },
         {
+          "tld": "gf",
+          "ours": "whois.nic.gf",
+          "theirs": "whois.mediaserv.net"
+        },
+        {
           "tld": "gift",
           "ours": "whois.registry.gift",
           "theirs": "whois.nic.gift"
@@ -831,6 +841,11 @@
           "tld": "mitsubishi",
           "ours": "whois.nic.gmo",
           "theirs": "whois.nic.mitsubishi"
+        },
+        {
+          "tld": "mq",
+          "ours": "whois.nic.mq",
+          "theirs": "whois.mediaserv.net"
         },
         {
           "tld": "music",
@@ -1350,6 +1365,11 @@
         {
           "tld": "fire",
           "server": "whois.nic.fire",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "fj",
+          "server": "whois.usp.ac.fj",
           "ourEntry": "null"
         },
         {
@@ -2360,11 +2380,6 @@
           "theirs": "whois.afilias-srs.net"
         },
         {
-          "tld": "fj",
-          "ours": "www.whois.fj",
-          "theirs": "whois.usp.ac.fj"
-        },
-        {
           "tld": "flowers",
           "ours": "whois.nic.flowers",
           "theirs": "whois.uniregistry.net"
@@ -2398,6 +2413,11 @@
           "tld": "ge",
           "ours": "whois.nic.ge",
           "theirs": "whois.registration.ge"
+        },
+        {
+          "tld": "gf",
+          "ours": "whois.nic.gf",
+          "theirs": "whois.mediaserv.net"
         },
         {
           "tld": "gi",
@@ -2643,6 +2663,11 @@
           "tld": "motorcycles",
           "ours": "whois.nic.motorcycles",
           "theirs": "whois.afilias-srs.net"
+        },
+        {
+          "tld": "mq",
+          "ours": "whois.nic.mq",
+          "theirs": "whois.mediaserv.net"
         },
         {
           "tld": "mu",
@@ -3698,10 +3723,12 @@
     }
   ],
   "newDivergences": [
-    "debian/whois|missing-tld|ggee",
-    "debian/whois|missing-tld|pioneer",
-    "weppos/whois|missing-tld|ggee",
-    "weppos/whois|missing-tld|pioneer"
+    "debian/whois|missing-tld|fj",
+    "debian/whois|server-disagrees|gf",
+    "debian/whois|server-disagrees|mq",
+    "weppos/whois|missing-tld|fj",
+    "weppos/whois|server-disagrees|gf",
+    "weppos/whois|server-disagrees|mq"
   ],
   "probes": [
     {
@@ -3902,7 +3929,7 @@
       "bucket": "missing-tld",
       "classification": "dead-candidate",
       "adopted": false,
-      "detail": "Timed out waiting for the proxy to connect to whois.nic.cityeats:43"
+      "detail": "Could not connect to whois.nic.cityeats:43: host unreachable"
     },
     {
       "tld": "comcast",
@@ -3944,9 +3971,9 @@
         "weppos/whois"
       ],
       "bucket": "missing-tld",
-      "classification": "dead-candidate",
+      "classification": "refused",
       "adopted": false,
-      "detail": "Timed out waiting for the proxy to connect to whois.afilias-srs.net:43"
+      "detail": "error page: TLD is not supported."
     },
     {
       "tld": "doosan",
