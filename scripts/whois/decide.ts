@@ -8,7 +8,7 @@
 //   - A whois server is only phased out (routed to null) with THREE signals agreeing:
 //     ≥N consecutive probe failures, IANA no longer lists a whois server for the TLD,
 //     AND the TLD has a probe-verified WORKING RDAP route (§10.2 — its routed RDAP base
-//     last probed `healthy` or `throttled` in state.rdap, not merely present in the IANA
+//     last probed `healthy`, or throttled with an RDAP error body, in state.rdap, not merely present in the IANA
 //     bootstrap; a listed-but-dead endpoint does not count, since nulling the whois server
 //     would then make the TLD unlookupable). ICANN's port-43 sunset is expected. The failures are
 //     connection-level (`dead-candidate`) or a refusal page (`refused`, such as Identity
@@ -61,7 +61,7 @@ export type DecisionInputs = {
   // ← discovered ← overrides, §10.4). Defines moat membership: a whois server with NO
   // entry here is the product's whois-only moat.
   rdapListedTlds: Set<string>;
-  // TLDs whose routed RDAP base URL is working (RDAP_WORKING) in state.rdap — the
+  // TLDs whose routed RDAP base URL is working (isWorkingRdap) in state.rdap — the
   // probe-verified "working RDAP route" the phase-out gate requires (§10.2). A subset of
   // rdapListedTlds. The whois lane reads this from the COMMITTED rdap state (§10.1); it
   // never probes RDAP itself.
@@ -130,11 +130,19 @@ export type Decisions = {
 // classifications the probe harness treats as ALIVE (never phase-out evidence)
 const ALIVE = new Set(['healthy', 'notfound-fp', 'throttled']);
 
-// RDAP probe classifications that make a working RDAP route. A 429 is the server up and
-// rate-limiting the probe (rdap.gmoregistry.net answers one query and throttles the next),
-// so it covers the TLD as well as a record does: lookups get the same answer a client
-// rate-limited by any RDAP server gets
-export const RDAP_WORKING = new Set(['healthy', 'throttled']);
+// The detail the RDAP probe gives a 429 whose body is an RDAP error: the server speaks RDAP
+// and is rate-limiting the probe. A 429 page that is not RDAP (a CDN or WAF in front of a
+// stale host) is throttled too, for the limits, but with another detail
+export const RDAP_THROTTLED_CONFORMANT = '429 (conformant RDAP error)';
+
+// whether a probed RDAP base is a working RDAP route: it answered with RDAP, or with an RDAP
+// error saying it is rate-limiting. rdap.gmoregistry.net answers one query and throttles
+// the next, so a 429 covers the TLD as well as a record does: lookups get the same answer a
+// client rate-limited by any RDAP server gets
+export function isWorkingRdap(record: ProbeRecord | undefined): boolean {
+  if (record?.classification === 'healthy') return true;
+  return record?.classification === 'throttled' && record.detail === RDAP_THROTTLED_CONFORMANT;
+}
 
 // Build the two RDAP inputs decide() needs from the routed RDAP bases (tld → base URL) and
 // the rdap probe state, keyed by the same normalized base URL the routes use
@@ -147,8 +155,7 @@ export function rdapRouteSets(
   for (const [tld, base] of Object.entries(rdapRoutes)) {
     const key = tld.toLowerCase();
     rdapListedTlds.add(key);
-    const classification = rdapState[base]?.classification;
-    if (classification && RDAP_WORKING.has(classification)) rdapWorkingTlds.add(key);
+    if (isWorkingRdap(rdapState[base])) rdapWorkingTlds.add(key);
   }
   return { rdapListedTlds, rdapWorkingTlds };
 }

@@ -90,8 +90,8 @@ the last healthy answer: any time without a proper answer counts toward the 45 d
 
 A server is never dropped from the routing data on one bad week: that takes repeated
 connection failures or refusals, at least 45 days without a proper answer, IANA dropping it,
-and a working RDAP server for the zone: one whose last probe got an RDAP answer or a 429,
-since a server that rate-limits the probe is up. Nothing is
+and a working RDAP server for the zone: one whose last probe got an RDAP answer, or a 429 with an
+RDAP error body, since a server that rate-limits the probe is up. Nothing is
 adopted automatically either: discovery and the community lists propose, probes verify, and
 the weekly pull request is reviewed by a person.
 

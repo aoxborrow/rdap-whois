@@ -5,6 +5,7 @@ import {
   MOAT_RED_AGE_DAYS,
   PHASEOUT_MIN_AGE_DAYS,
   PHASEOUT_MIN_FAILURES,
+  RDAP_THROTTLED_CONFORMANT,
   rdapRouteSets,
 } from '../../../scripts/whois/decide';
 import type { ProbeRecord } from '../../../scripts/registry-health/state';
@@ -520,14 +521,22 @@ describe('registry-health decide()', () => {
       aco: 'https://rdap.nic.aco/',
     };
 
-    it('counts a throttled RDAP base as working: a 429 is the server up and rate-limiting', () => {
+    const throttled = (detail: string) => record('throttled', 0, { detail });
+
+    it('counts an RDAP base that sent an RDAP 429 as working: it is up and rate-limiting', () => {
       const { rdapListedTlds, rdapWorkingTlds } = rdapRouteSets(routes, {
-        [GMO]: record('throttled', 0),
+        [GMO]: throttled(RDAP_THROTTLED_CONFORMANT),
         'https://rdap.nic.cm/': record('dead-candidate', 3),
         'https://rdap.nic.aco/': record('suspect', 2),
       });
       expect([...rdapListedTlds].sort()).toEqual(['aco', 'cm', 'shop', 'tokyo']);
       expect([...rdapWorkingTlds].sort()).toEqual(['shop', 'tokyo']);
+    });
+
+    it('does not count a 429 whose body is not RDAP, such as a CDN page', () => {
+      const sets = rdapRouteSets({ shop: GMO }, { [GMO]: throttled('429 non-conformant') });
+      expect(sets.rdapListedTlds.has('shop')).toBe(true);
+      expect(sets.rdapWorkingTlds.size).toBe(0);
     });
 
     it('leaves a route that was never probed out of the working set', () => {
@@ -537,7 +546,7 @@ describe('registry-health decide()', () => {
     it('lets a dead, IANA-dropped whois server phase out behind a throttled RDAP route', () => {
       // .shop: whois.nic.shop has timed out since August and IANA dropped it, while
       // rdap.gmoregistry.net answers 429 to the probe. That is a working RDAP route
-      const sets = rdapRouteSets({ shop: GMO }, { [GMO]: record('throttled', 0) });
+      const sets = rdapRouteSets({ shop: GMO }, { [GMO]: throttled(RDAP_THROTTLED_CONFORMANT) });
       const d = decide(
         inputs({
           tldServers: { shop: 'whois.nic.shop' },
