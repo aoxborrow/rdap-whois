@@ -9,6 +9,12 @@ Routing data (which server answers for which TLD) changes in patch releases, lis
 
 ## [Unreleased]
 
+### Fixed
+
+- WHOIS answers from whois.nic.gf and whois.nic.mq, the AFNIC servers IANA now lists for .gf
+  and .mq, are read in AFNIC's format, as .fr's are. The generic reading left out the
+  contacts' names and addresses and took the registrar's details for the registrant's.
+
 ## [0.2.0] - 2026-12-01
 
 ### Changed

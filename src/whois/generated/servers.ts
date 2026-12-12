@@ -67,6 +67,7 @@ import { config as whoisNicCx } from '../servers/whois.nic.cx';
 import { config as whoisNicCz } from '../servers/whois.nic.cz';
 import { config as whoisNicDo } from '../servers/whois.nic.do';
 import { config as whoisNicFr } from '../servers/whois.nic.fr';
+import { config as whoisNicGf } from '../servers/whois.nic.gf';
 import { config as whoisNicGs } from '../servers/whois.nic.gs';
 import { config as whoisNicHn } from '../servers/whois.nic.hn';
 import { config as whoisNicHt } from '../servers/whois.nic.ht';
@@ -80,6 +81,7 @@ import { config as whoisNicLs } from '../servers/whois.nic.ls';
 import { config as whoisNicLv } from '../servers/whois.nic.lv';
 import { config as whoisNicLy } from '../servers/whois.nic.ly';
 import { config as whoisNicMd } from '../servers/whois.nic.md';
+import { config as whoisNicMq } from '../servers/whois.nic.mq';
 import { config as whoisNicMs } from '../servers/whois.nic.ms';
 import { config as whoisNicMw } from '../servers/whois.nic.mw';
 import { config as whoisNicNetSa } from '../servers/whois.nic.net.sa';
@@ -192,6 +194,7 @@ export const FORMAT_CONFIGS: Record<string, FormatConfig> = {
   'whois.nic.cz': whoisNicCz,
   'whois.nic.do': whoisNicDo,
   'whois.nic.fr': whoisNicFr,
+  'whois.nic.gf': whoisNicGf,
   'whois.nic.gs': whoisNicGs,
   'whois.nic.hn': whoisNicHn,
   'whois.nic.ht': whoisNicHt,
@@ -205,6 +208,7 @@ export const FORMAT_CONFIGS: Record<string, FormatConfig> = {
   'whois.nic.lv': whoisNicLv,
   'whois.nic.ly': whoisNicLy,
   'whois.nic.md': whoisNicMd,
+  'whois.nic.mq': whoisNicMq,
   'whois.nic.ms': whoisNicMs,
   'whois.nic.mw': whoisNicMw,
   'whois.nic.net.sa': whoisNicNetSa,

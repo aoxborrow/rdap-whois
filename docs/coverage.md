@@ -39,7 +39,7 @@ the parse expected of them.
 
 Recorded tests: 1144 responses from 1010
 WHOIS servers that zones are routed to (they serve 1140 zones), and
-256 from 185 other servers,
+258 from 187 other servers,
 mostly registrars ([below](#registrars-and-other-servers)).
 
 ## Zones
@@ -1691,8 +1691,10 @@ its own. Status is shown only for the servers the health run probes.
 | whois.nic.feedback |  | generic-kv | 1 |
 | whois.nic.food |  | generic-kv | 1 |
 | whois.nic.forum |  | generic-kv | 1 |
+| whois.nic.gf |  | **rpsl** | 1 |
 | whois.nic.google | failing | generic-kv | 1 |
 | whois.nic.lifestyle |  | generic-kv | 1 |
+| whois.nic.mq |  | **rpsl** | 1 |
 | whois.nic.mu |  | generic-kv | 1 |
 | whois.nic.music |  | generic-kv | 1 |
 | whois.nic.pharmacy | failing | generic-kv | 1 |

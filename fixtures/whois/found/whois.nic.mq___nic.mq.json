@@ -1,0 +1,64 @@
+{
+  "query": "nic.mq",
+  "server": "whois.nic.mq",
+  "domainName": "nic.mq",
+  "creationDate": "2010-11-17T00:00:00Z",
+  "expirationDate": "2027-11-23T00:00:00Z",
+  "updatedDate": "2026-11-26T13:33:24Z",
+  "eppStatus": [
+    "ok",
+    "serverDeleteProhibited",
+    "serverTransferProhibited"
+  ],
+  "eppStatusRaw": [
+    "ACTIVE",
+    "serverTransferProhibited",
+    "serverDeleteProhibited"
+  ],
+  "nameservers": [
+    "ns4.nic.fr",
+    "ns6.ext.nic.fr",
+    "ns7.ext.nic.fr"
+  ],
+  "registrarName": "Registry Operations",
+  "registrarAddress": [
+    "AFNIC",
+    "immeuble le Stephenson",
+    "1, rue Stephenson",
+    "78180 Montigny-Le-Bretonneux"
+  ],
+  "registrarCountry": "FR",
+  "registrarPhone": "+33.139308300",
+  "registrarFax": "+33.139308301",
+  "registrarEmail": "support@afnic.fr",
+  "registrarUrl": "https://www.afnic.fr",
+  "registrantId": "ANO00-FRNIC",
+  "registrantName": "Registry Ops Contact",
+  "registrantAddress": [
+    "7 avenue du 8 Mai 1945",
+    "78260 Guyancourt"
+  ],
+  "registrantCountry": "FR",
+  "registrantPhone": "+33.139308300",
+  "registrantEmail": "support@nic.fr",
+  "adminId": "CTC6788001-FRNIC",
+  "adminName": "Afnic Backend Registry Operator",
+  "adminAddress": [
+    "Afnic Backend Registry Operator",
+    "7 avenue du 8 Mai 1945",
+    "78260 Guyancourt"
+  ],
+  "adminCountry": "FR",
+  "adminPhone": "+33.139308300",
+  "adminEmail": "support@nic.fr",
+  "techId": "CTC6788001-FRNIC",
+  "techName": "Afnic Backend Registry Operator",
+  "techAddress": [
+    "Afnic Backend Registry Operator",
+    "7 avenue du 8 Mai 1945",
+    "78260 Guyancourt"
+  ],
+  "techCountry": "FR",
+  "techPhone": "+33.139308300",
+  "techEmail": "support@nic.fr"
+}
