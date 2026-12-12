@@ -32,13 +32,13 @@ the parse expected of them.
 | RDAP or WHOIS | 1386 | 1451 |
 | Neither: no lookup possible | 59 | 59 |
 | WHOIS only | 181 | 207 |
-| WHOIS server with a tuned parser | 124 | 130 |
-| WHOIS server with recorded tests | 1080 | 1121 |
+| WHOIS server with a tuned parser | 126 | 132 |
+| WHOIS server with recorded tests | 1082 | 1123 |
 | RDAP ok | 1198 | 1237 |
 | WHOIS ok | 869 | 912 |
 
-Recorded tests: 1137 responses from 1004
-WHOIS servers that zones are routed to (they serve 1121 zones), and
+Recorded tests: 1139 responses from 1006
+WHOIS servers that zones are routed to (they serve 1123 zones), and
 263 from 191 other servers,
 mostly registrars ([below](#registrars-and-other-servers)).
 
@@ -538,7 +538,7 @@ mostly registrars ([below](#registrars-and-other-servers)).
 | gent | https://rdap.centralnic.com/gent/ | ok | whois.nic.gent | misreads | generic-kv | 1 |
 | genting | https://rdap.identitydigital.services/rdap/ | ok | whois.nic.genting | ok | generic-kv | 1 |
 | george | https://rdap.nic.george/ | ok | whois.nic.george | ok | generic-kv | 1 |
-| gf | https://rdap.nic.gf/ | ok | whois.nic.gf | ok | generic-kv |  |
+| gf | https://rdap.nic.gf/ | ok | whois.nic.gf | ok | **rpsl** | 1 |
 | gg |  |  | whois.gg | ok | **labeled-blocks** | 1 |
 | ggee | https://rdap.gmoregistry.net/rdap/ | ok |  |  |  |  |
 | gh |  |  | whois.nic.gh | ok | generic-kv | 1 |
@@ -864,7 +864,7 @@ mostly registrars ([below](#registrars-and-other-servers)).
 | mov | https://pubapi.registry.google/rdap/ | ok |  |  |  |  |
 | movie | https://rdap.identitydigital.services/rdap/ | ok | whois.nic.movie | refuses | generic-kv | 1 |
 | mp |  |  |  |  |  |  |
-| mq | https://rdap.nic.mq/ | ok | whois.nic.mq | ok | generic-kv |  |
+| mq | https://rdap.nic.mq/ | ok | whois.nic.mq | ok | **rpsl** | 1 |
 | mr |  |  | whois.nic.mr | ok | generic-kv | 1 |
 | ms | https://rdap.nic.ms/ | ok | whois.nic.ms | failing | **cocca** | 1 |
 | msd | https://rdap.nic.msd/ | ok | whois.nic.msd | ok | generic-kv | 1 |

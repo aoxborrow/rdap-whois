@@ -65,6 +65,20 @@ describe('known parser bugs', () => {
     expect(parseBlocks(refusal, 'whois.nic.ch', DOMAIN_QUERY_TYPE).status).toBe('throttled');
   });
 
+  it('reads AFNIC’s rate-limit reply as a throttle on every AFNIC server', () => {
+    // the reply also says `No entries found`, which must not make a rate-limited lookup unregistered
+    const reply = readFixture(`${ROOT}vendored/weppos/throttled/whois.nic.pm___pm.txt`);
+    for (const server of [
+      'whois.nic.fr',
+      'whois.nic.gf',
+      'whois.nic.mq',
+      'whois.nic.tf',
+      'whois.nic.yt',
+    ]) {
+      expect(parseBlocks(reply, server, DOMAIN_QUERY_TYPE).status).toBe('throttled');
+    }
+  });
+
   it('gives no date for a server’s placeholder for "never updated"', () => {
     expect(parse('found/whois.cdmon.com___boqueria.barcelona').data.updatedDate).toBeNull();
     expect(parse('found/whois.namecheap.com___urlowl.com').data.updatedDate).toBeNull();
