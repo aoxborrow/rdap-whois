@@ -20,7 +20,7 @@
 //     on. Data drift alone is green-with-PR; only moat outages (and, later, top-100
 //     parser regressions or a job error) turn the build red.
 
-import type { ProbeRecord } from '../registry-health/state';
+import { knownClassification, type ProbeRecord } from '../registry-health/state';
 
 // ── Time-based thresholds (§10.3). A consecutive-failure COUNT silently encodes the run
 // cadence ("×3" means 3 weeks only while runs are weekly), so the gates are wall-clock
@@ -66,6 +66,9 @@ export type DecisionInputs = {
   // rdapListedTlds. The whois lane reads this from the COMMITTED rdap state (§10.1); it
   // never probes RDAP itself.
   rdapWorkingTlds: Set<string>;
+  // TLDs whose routed RDAP base has only ever probed `unknown` (a bare 429), so nothing is
+  // known about it either way. Held like an unhealthy route, with its own reason
+  rdapUnknownTlds?: Set<string>;
   // IANA sweep result, tld → whether IANA currently lists a whois server
   ianaListsServer: Record<string, boolean>;
   // probe state, server host → record
@@ -130,18 +133,14 @@ export type Decisions = {
 // classifications the probe harness treats as ALIVE (never phase-out evidence)
 const ALIVE = new Set(['healthy', 'notfound-fp', 'throttled']);
 
-// The detail the RDAP probe gives a 429 whose body is an RDAP error: the server speaks RDAP
-// and is rate-limiting the probe. A 429 page that is not RDAP (a CDN or WAF in front of a
-// stale host) is throttled too, for the limits, but with another detail
-export const RDAP_THROTTLED_CONFORMANT = '429 (conformant RDAP error)';
-
 // whether a probed RDAP base is a working RDAP route: it answered with RDAP, or with an RDAP
-// error saying it is rate-limiting. rdap.gmoregistry.net answers one query and throttles
-// the next, so a 429 covers the TLD as well as a record does: lookups get the same answer a
-// client rate-limited by any RDAP server gets
+// error saying it is rate-limiting (`throttled`). rdap.gmoregistry.net answers one query and
+// throttles the next, so a 429 covers the TLD as well as a record does: lookups get the same
+// answer a client rate-limited by any RDAP server gets. An `unknown` probe (a bare 429 from a
+// CDN or firewall) carries forward the last state a probe could read
 export function isWorkingRdap(record: ProbeRecord | undefined): boolean {
-  if (record?.classification === 'healthy') return true;
-  return record?.classification === 'throttled' && record.detail === RDAP_THROTTLED_CONFORMANT;
+  const known = record && knownClassification(record);
+  return known === 'healthy' || known === 'throttled';
 }
 
 // Build the two RDAP inputs decide() needs from the routed RDAP bases (tld → base URL) and
@@ -149,15 +148,18 @@ export function isWorkingRdap(record: ProbeRecord | undefined): boolean {
 export function rdapRouteSets(
   rdapRoutes: Record<string, string>,
   rdapState: Record<string, ProbeRecord>
-): { rdapListedTlds: Set<string>; rdapWorkingTlds: Set<string> } {
+): { rdapListedTlds: Set<string>; rdapWorkingTlds: Set<string>; rdapUnknownTlds: Set<string> } {
   const rdapListedTlds = new Set<string>();
   const rdapWorkingTlds = new Set<string>();
+  const rdapUnknownTlds = new Set<string>();
   for (const [tld, base] of Object.entries(rdapRoutes)) {
     const key = tld.toLowerCase();
+    const record = rdapState[base];
     rdapListedTlds.add(key);
-    if (isWorkingRdap(rdapState[base])) rdapWorkingTlds.add(key);
+    if (isWorkingRdap(record)) rdapWorkingTlds.add(key);
+    else if (record && knownClassification(record) === null) rdapUnknownTlds.add(key);
   }
-  return { rdapListedTlds, rdapWorkingTlds };
+  return { rdapListedTlds, rdapWorkingTlds, rdapUnknownTlds };
 }
 
 // is this a two-letter ccTLD (the moat set skews here, but the real signal is
@@ -171,6 +173,7 @@ export function decide(inputs: DecisionInputs): Decisions {
     tldServers,
     rdapListedTlds,
     rdapWorkingTlds,
+    rdapUnknownTlds = new Set<string>(),
     ianaListsServer,
     whoisState,
     overriddenTlds,
@@ -240,7 +243,7 @@ export function decide(inputs: DecisionInputs): Decisions {
       continue;
     }
 
-    // §10.2: the TLD has an RDAP route on paper, but it did NOT probe healthy. Nulling
+    // §10.2: the TLD has an RDAP route on paper, but it is not known to work. Nulling
     // the whois server here could make the TLD unlookupable (dead whois + dead RDAP), so
     // it stays a candidate, never a phase-out — until the RDAP route is probe-verified
     // (or discovery finds a working one, §10.4).
@@ -250,7 +253,9 @@ export function decide(inputs: DecisionInputs): Decisions {
         server,
         consecutiveFailures: failures,
         deadDays,
-        reason: 'RDAP listed but unhealthy',
+        reason: rdapUnknownTlds.has(tld)
+          ? 'RDAP state unknown (no probe could read it yet)'
+          : 'RDAP listed but unhealthy',
       });
       continue;
     }

@@ -9,7 +9,6 @@ import { conformRdap, type RdapConformFixes } from '../../../src/rdap/conform';
 import { isRdapResponse } from '../../../src/rdap/utils';
 import { TOOLING_USER_AGENT, toolingFetch } from '../../lib/client';
 import type { ProbeClassification } from '../../registry-health/state';
-import { RDAP_THROTTLED_CONFORMANT } from '../../whois/decide';
 
 export const RDAP_TIMEOUT_MS = 8000;
 export const RDAP_MAX_REDIRECTS = 3;
@@ -61,11 +60,12 @@ export function classifyRdap(status: number, body: string): RdapProbeOutcome {
   }
   const conformant = json !== undefined && isRdapResponse(json);
 
+  // a 429 with an RDAP error body is the server up and rate-limiting the probe. A bare 429
+  // (a CDN or firewall page) says nothing about the RDAP server behind it: unknown
   if (status === 429) {
-    return {
-      classification: 'throttled',
-      detail: conformant ? RDAP_THROTTLED_CONFORMANT : '429 non-conformant',
-    };
+    return conformant
+      ? { classification: 'throttled', detail: '429' }
+      : { classification: 'unknown', detail: '429 non-conformant' };
   }
   // liveness = a conformant RDAP body. A 404 whose body is a real RDAP "no such object"
   // (errorCode 404) proves the server works; a 200 with a proper response likewise.

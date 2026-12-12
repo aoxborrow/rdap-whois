@@ -26,7 +26,11 @@ const README_FILE = `${PACKAGE_DIR}README.md`;
 const README_START = '<!-- coverage:start';
 const README_END = '<!-- coverage:end -->';
 
-type HealthEntry = { classification: string; consecutiveFailures: number };
+type HealthEntry = {
+  classification: string;
+  consecutiveFailures: number;
+  lastKnown?: string | null;
+};
 type HealthState = {
   updatedAt: string;
   whois: Record<string, HealthEntry>;
@@ -80,7 +84,10 @@ function fixtureCounts(): Map<string, number> {
 
 function health(entry: HealthEntry | undefined): string {
   if (!entry) return 'not probed';
-  return HEALTH_LABELS[entry.classification] ?? entry.classification;
+  // an unknown probe (a bare 429) shows the last state a probe could read
+  const classification =
+    entry.classification === 'unknown' ? (entry.lastKnown ?? 'unknown') : entry.classification;
+  return HEALTH_LABELS[classification] ?? classification;
 }
 
 function buildRows(state: HealthState): Row[] {

@@ -347,7 +347,10 @@ function main(): void {
   const overrides = loadJson<Record<string, string | null>>(`${WHOIS_DIR}tlds-overrides.json`, {});
   // the RDAP inputs come from the COMMITTED rdap state (§10.1) over the same layered
   // routes data/tlds.json holds (§10.4): this lane never probes RDAP itself
-  const { rdapListedTlds, rdapWorkingTlds } = rdapRouteSets(getRdapRoutes(), state.rdap);
+  const { rdapListedTlds, rdapWorkingTlds, rdapUnknownTlds } = rdapRouteSets(
+    getRdapRoutes(),
+    state.rdap
+  );
   // the outages the last committed run already reported, read before this run overwrites
   // decisions.json
   const knownMoatOutages = new Set(
@@ -357,6 +360,7 @@ function main(): void {
     tldServers: getTldServers(),
     rdapListedTlds,
     rdapWorkingTlds,
+    rdapUnknownTlds,
     ianaListsServer: loadIanaListsServer(),
     whoisState: state.whois,
     overriddenTlds: new Set(Object.keys(overrides)),

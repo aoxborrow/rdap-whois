@@ -5,10 +5,10 @@ import {
   MOAT_RED_AGE_DAYS,
   PHASEOUT_MIN_AGE_DAYS,
   PHASEOUT_MIN_FAILURES,
-  RDAP_THROTTLED_CONFORMANT,
   rdapRouteSets,
 } from '../../../scripts/whois/decide';
-import type { ProbeRecord } from '../../../scripts/registry-health/state';
+import { classifyRdap } from '../../../scripts/rdap/probe/rdap-probe';
+import { recordProbe, type ProbeRecord } from '../../../scripts/registry-health/state';
 
 // fixed clock so the time-based gates (§10.3) are deterministic
 const NOW = new Date('2026-07-14T00:00:00Z');
@@ -514,49 +514,83 @@ describe('registry-health decide()', () => {
 
   describe('rdapRouteSets', () => {
     const GMO = 'https://rdap.gmoregistry.net/rdap/';
-    const routes = {
-      shop: GMO,
-      tokyo: GMO,
-      cm: 'https://rdap.nic.cm/',
-      aco: 'https://rdap.nic.aco/',
-    };
-
-    const throttled = (detail: string) => record('throttled', 0, { detail });
-
-    it('counts an RDAP base that sent an RDAP 429 as working: it is up and rate-limiting', () => {
-      const { rdapListedTlds, rdapWorkingTlds } = rdapRouteSets(routes, {
-        [GMO]: throttled(RDAP_THROTTLED_CONFORMANT),
-        'https://rdap.nic.cm/': record('dead-candidate', 3),
-        'https://rdap.nic.aco/': record('suspect', 2),
-      });
-      expect([...rdapListedTlds].sort()).toEqual(['aco', 'cm', 'shop', 'tokyo']);
-      expect([...rdapWorkingTlds].sort()).toEqual(['shop', 'tokyo']);
+    const RDAP_429 = JSON.stringify({
+      rdapConformance: ['rdap_level_0'],
+      errorCode: 429,
+      title: 'Too Many Requests',
     });
-
-    it('does not count a 429 whose body is not RDAP, such as a CDN page', () => {
-      const sets = rdapRouteSets({ shop: GMO }, { [GMO]: throttled('429 non-conformant') });
-      expect(sets.rdapListedTlds.has('shop')).toBe(true);
-      expect(sets.rdapWorkingTlds.size).toBe(0);
+    const RDAP_200 = JSON.stringify({
+      rdapConformance: ['rdap_level_0'],
+      objectClassName: 'domain',
     });
+    const CDN_429 = '<html><body>Too Many Requests</body></html>';
 
-    it('leaves a route that was never probed out of the working set', () => {
-      expect(rdapRouteSets({ shop: GMO }, {}).rdapWorkingTlds.size).toBe(0);
-    });
+    // the rdap state after probing GMO's base with each (status, body) in turn
+    function probed(...answers: Array<[number, string]>): Record<string, ProbeRecord> {
+      const state: Record<string, ProbeRecord> = {};
+      for (const [status, body] of answers) {
+        recordProbe(state, GMO, { ...classifyRdap(status, body), probeQuery: 'domain/nic.shop' });
+      }
+      return state;
+    }
 
-    it('lets a dead, IANA-dropped whois server phase out behind a throttled RDAP route', () => {
-      // .shop: whois.nic.shop has timed out since August and IANA dropped it, while
-      // rdap.gmoregistry.net answers 429 to the probe. That is a working RDAP route
-      const sets = rdapRouteSets({ shop: GMO }, { [GMO]: throttled(RDAP_THROTTLED_CONFORMANT) });
-      const d = decide(
+    // .shop: whois.nic.shop has timed out since August and IANA dropped it
+    function decideShop(rdapState: Record<string, ProbeRecord>) {
+      return decide(
         inputs({
           tldServers: { shop: 'whois.nic.shop' },
-          ...sets,
+          ...rdapRouteSets({ shop: GMO }, rdapState),
           ianaListsServer: { shop: false },
           whoisState: { 'whois.nic.shop': record('dead-candidate', PHASEOUT_MIN_FAILURES) },
         })
       );
+    }
+
+    it('counts a 429 with an RDAP error body as working: the server is up and rate-limiting', () => {
+      const d = decideShop(probed([429, RDAP_429]));
       expect(d.phaseout.map(p => p.tld)).toEqual(['shop']);
       expect(d.candidates).toEqual([]);
+    });
+
+    it('carries the last known working state through a bare 429', () => {
+      const state = probed([200, RDAP_200], [429, CDN_429]);
+      expect(state[GMO].classification).toBe('unknown');
+      expect(decideShop(state).phaseout.map(p => p.tld)).toEqual(['shop']);
+    });
+
+    it('carries the last known failing state through a bare 429', () => {
+      const d = decideShop(probed([200, '<html>parked</html>'], [429, CDN_429]));
+      expect(d.phaseout).toEqual([]);
+      expect(d.candidates[0].reason).toBe('RDAP listed but unhealthy');
+    });
+
+    it('holds on a bare 429 with no earlier answer it could read', () => {
+      const state = probed([429, CDN_429], [429, CDN_429]);
+      const sets = rdapRouteSets({ shop: GMO }, state);
+      expect(sets.rdapWorkingTlds.size).toBe(0);
+      expect([...sets.rdapUnknownTlds]).toEqual(['shop']);
+      const d = decideShop(state);
+      expect(d.phaseout).toEqual([]);
+      expect(d.candidates[0].reason).toBe('RDAP state unknown (no probe could read it yet)');
+    });
+
+    it('lists every route and leaves dead, odd and unprobed ones out of the working set', () => {
+      const sets = rdapRouteSets(
+        {
+          shop: GMO,
+          cm: 'https://rdap.nic.cm/',
+          aco: 'https://rdap.nic.aco/',
+          new: 'https://rdap.nic.new/',
+        },
+        {
+          [GMO]: record('throttled', 0),
+          'https://rdap.nic.cm/': record('dead-candidate', 3),
+          'https://rdap.nic.aco/': record('suspect', 2),
+        }
+      );
+      expect([...sets.rdapListedTlds].sort()).toEqual(['aco', 'cm', 'new', 'shop']);
+      expect([...sets.rdapWorkingTlds]).toEqual(['shop']);
+      expect(sets.rdapUnknownTlds.size).toBe(0);
     });
   });
 });

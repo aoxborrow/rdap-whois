@@ -2,7 +2,6 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { classifyRdap } from '../../../scripts/rdap/probe/rdap-probe';
-import { RDAP_THROTTLED_CONFORMANT } from '../../../scripts/whois/decide';
 
 describe('classifyRdap', () => {
   it('lists what a healthy answer needed conforming', () => {
@@ -32,12 +31,9 @@ describe('classifyRdap', () => {
       errorCode: 429,
       title: 'Too Many Requests',
     });
-    expect(classifyRdap(429, body)).toEqual({
-      classification: 'throttled',
-      detail: RDAP_THROTTLED_CONFORMANT,
-    });
+    expect(classifyRdap(429, body)).toEqual({ classification: 'throttled', detail: '429' });
     expect(classifyRdap(429, '<html>Too Many Requests</html>')).toEqual({
-      classification: 'throttled',
+      classification: 'unknown',
       detail: '429 non-conformant',
     });
   });
