@@ -66,8 +66,9 @@ export type DecisionInputs = {
   // rdapListedTlds. The whois lane reads this from the COMMITTED rdap state (§10.1); it
   // never probes RDAP itself.
   rdapWorkingTlds: Set<string>;
-  // TLDs whose routed RDAP base has only ever probed `unknown` (a bare 429), so nothing is
-  // known about it either way. Held like an unhealthy route, with its own reason
+  // TLDs whose routed RDAP base has sent only bare 429s (`unknown`) since its last readable
+  // answer, with none in RDAP_UNKNOWN_CARRY_DAYS. Held like an unhealthy route, with its own
+  // reason
   rdapUnknownTlds?: Set<string>;
   // IANA sweep result, tld → whether IANA currently lists a whois server
   ianaListsServer: Record<string, boolean>;
@@ -133,31 +134,45 @@ export type Decisions = {
 // classifications the probe harness treats as ALIVE (never phase-out evidence)
 const ALIVE = new Set(['healthy', 'notfound-fp', 'throttled']);
 
-// whether a probed RDAP base is a working RDAP route: it answered with RDAP, or with an RDAP
-// error saying it is rate-limiting (`throttled`). rdap.gmoregistry.net answers one query and
-// throttles the next, so a 429 covers the TLD as well as a record does: lookups get the same
-// answer a client rate-limited by any RDAP server gets. An `unknown` probe (a bare 429 from a
-// CDN or firewall) carries forward the last state a probe could read
-export function isWorkingRdap(record: ProbeRecord | undefined): boolean {
-  const known = record && knownClassification(record);
-  return known === 'healthy' || known === 'throttled';
+// How long a working RDAP state carries forward through `unknown` probes, from the last
+// readable answer. Past it a route that has sent only bare 429s is no longer known to work
+export const RDAP_UNKNOWN_CARRY_DAYS = PHASEOUT_MIN_AGE_DAYS;
+
+// what the probes know about an RDAP base: it answered with RDAP, or with an RDAP error
+// saying it is rate-limiting (`throttled`), and works. rdap.gmoregistry.net answers one query
+// and throttles the next, so a 429 covers the TLD as well as a record does: lookups get the
+// same answer a client rate-limited by any RDAP server gets. An `unknown` probe (a bare 429
+// from a CDN or firewall) carries forward the last state a probe could read, a working one
+// for RDAP_UNKNOWN_CARRY_DAYS. Null for a base never probed
+export function rdapRouteState(
+  record: ProbeRecord | undefined,
+  now: Date = new Date()
+): 'working' | 'failing' | 'unknown' | null {
+  if (!record) return null;
+  const known = knownClassification(record);
+  const works = known === 'healthy' || known === 'throttled';
+  if (record.classification !== 'unknown') return works ? 'working' : 'failing';
+  if (known === null) return 'unknown';
+  if (!works) return 'failing';
+  return deadDaysSince(record, now) < RDAP_UNKNOWN_CARRY_DAYS ? 'working' : 'unknown';
 }
 
-// Build the two RDAP inputs decide() needs from the routed RDAP bases (tld → base URL) and
-// the rdap probe state, keyed by the same normalized base URL the routes use
+// Build the RDAP inputs decide() needs from the routed RDAP bases (tld → base URL) and the
+// rdap probe state, keyed by the same normalized base URL the routes use
 export function rdapRouteSets(
   rdapRoutes: Record<string, string>,
-  rdapState: Record<string, ProbeRecord>
+  rdapState: Record<string, ProbeRecord>,
+  now: Date = new Date()
 ): { rdapListedTlds: Set<string>; rdapWorkingTlds: Set<string>; rdapUnknownTlds: Set<string> } {
   const rdapListedTlds = new Set<string>();
   const rdapWorkingTlds = new Set<string>();
   const rdapUnknownTlds = new Set<string>();
   for (const [tld, base] of Object.entries(rdapRoutes)) {
     const key = tld.toLowerCase();
-    const record = rdapState[base];
+    const state = rdapRouteState(rdapState[base], now);
     rdapListedTlds.add(key);
-    if (isWorkingRdap(record)) rdapWorkingTlds.add(key);
-    else if (record && knownClassification(record) === null) rdapUnknownTlds.add(key);
+    if (state === 'working') rdapWorkingTlds.add(key);
+    if (state === 'unknown') rdapUnknownTlds.add(key);
   }
   return { rdapListedTlds, rdapWorkingTlds, rdapUnknownTlds };
 }
@@ -254,7 +269,7 @@ export function decide(inputs: DecisionInputs): Decisions {
         consecutiveFailures: failures,
         deadDays,
         reason: rdapUnknownTlds.has(tld)
-          ? 'RDAP state unknown (no probe could read it yet)'
+          ? `RDAP state unknown (no readable answer in ${RDAP_UNKNOWN_CARRY_DAYS}d)`
           : 'RDAP listed but unhealthy',
       });
       continue;

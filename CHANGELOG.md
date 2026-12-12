@@ -23,7 +23,7 @@ Routing data (which server answers for which TLD) changes in patch releases, lis
   so .shop, .tokyo, .canon, .nissan and the other GMO Registry zones had stayed on WHOIS
   servers that have timed out since August, after IANA dropped them. A 429 that is not RDAP
   (a CDN or firewall page) tells the check nothing: the server keeps the state it last
-  answered with, and a server that never answered is held.
+  answered with (a working one for up to 45 days), and a server never seen working is held.
 
 ## [0.2.0] - 2026-12-01
 

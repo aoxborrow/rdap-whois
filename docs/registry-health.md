@@ -96,7 +96,8 @@ A server is never dropped from the routing data on one bad week: that takes repe
 connection failures or refusals, at least 45 days without a proper answer, IANA dropping it,
 and a working RDAP server for the zone: one whose last probe got an RDAP answer, or a 429 with an
 RDAP error body, since a server that rate-limits the probe is up. A bare 429 counts as
-whatever the server last answered, and as not yet known when it never answered. Nothing is
+whatever the server last answered (a working answer for up to 45 days), and as not known
+when it never answered, which holds the phase-out. Nothing is
 adopted automatically either: discovery and the community lists propose, probes verify, and
 the weekly pull request is reviewed by a person.
 

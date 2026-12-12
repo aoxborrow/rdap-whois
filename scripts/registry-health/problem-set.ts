@@ -12,7 +12,7 @@ export type ProblemSet = {
   deadWhois: Array<{ tld: string; server: string }>;
   // top-level whois-only TLDs with NO RDAP route at all (the moat) → want any RDAP
   whoisOnlyNoRdap: string[];
-  // TLDs whose RDAP route is listed but known not to work → want a working RDAP
+  // TLDs whose RDAP route is listed but not known to work → want a working RDAP
   rdapUnhealthy: string[];
 };
 
@@ -21,11 +21,10 @@ export function computeProblemSet(): ProblemSet {
   const state = loadState();
 
   // RDAP route sets (the same ones the whois decision uses, §10.2)
-  const {
-    rdapListedTlds: rdapListed,
-    rdapWorkingTlds: rdapWorking,
-    rdapUnknownTlds: rdapUnknown,
-  } = rdapRouteSets(getRdapRoutes(), state.rdap);
+  const { rdapListedTlds: rdapListed, rdapWorkingTlds: rdapWorking } = rdapRouteSets(
+    getRdapRoutes(),
+    state.rdap
+  );
 
   const deadWhois: Array<{ tld: string; server: string }> = [];
   const whoisOnlyNoRdap: string[] = [];
@@ -40,10 +39,9 @@ export function computeProblemSet(): ProblemSet {
     }
   }
 
-  // a route nothing is known about (only bare 429s so far) is not failing either
-  const rdapUnhealthy = [...rdapListed]
-    .filter(tld => !rdapWorking.has(tld) && !rdapUnknown.has(tld))
-    .sort();
+  // a route not known to work, failing or unknown (only bare 429s), is worth a search:
+  // discovery only proposes
+  const rdapUnhealthy = [...rdapListed].filter(tld => !rdapWorking.has(tld)).sort();
 
   deadWhois.sort((a, b) => a.tld.localeCompare(b.tld));
   whoisOnlyNoRdap.sort();

@@ -5,6 +5,7 @@ import {
   MOAT_RED_AGE_DAYS,
   PHASEOUT_MIN_AGE_DAYS,
   PHASEOUT_MIN_FAILURES,
+  RDAP_UNKNOWN_CARRY_DAYS,
   rdapRouteSets,
 } from '../../../scripts/whois/decide';
 import { classifyRdap } from '../../../scripts/rdap/probe/rdap-probe';
@@ -558,6 +559,22 @@ describe('registry-health decide()', () => {
       expect(decideShop(state).phaseout.map(p => p.tld)).toEqual(['shop']);
     });
 
+    it('stops carrying a working state once the last readable answer is too old', () => {
+      const now = new Date();
+      const longAgo = new Date(now.getTime() - (RDAP_UNKNOWN_CARRY_DAYS + 1) * DAY).toISOString();
+      const stale: ProbeRecord = {
+        ...record('unknown', 0, { lastHealthyAt: longAgo, detail: '429 non-conformant' }),
+        lastKnown: 'healthy',
+      };
+      const sets = rdapRouteSets({ shop: GMO }, { [GMO]: stale }, now);
+      expect(sets.rdapWorkingTlds.size).toBe(0);
+      expect([...sets.rdapUnknownTlds]).toEqual(['shop']);
+      const recent: ProbeRecord = { ...stale, lastHealthyAt: now.toISOString() };
+      expect([...rdapRouteSets({ shop: GMO }, { [GMO]: recent }, now).rdapWorkingTlds]).toEqual([
+        'shop',
+      ]);
+    });
+
     it('carries the last known failing state through a bare 429', () => {
       const d = decideShop(probed([200, '<html>parked</html>'], [429, CDN_429]));
       expect(d.phaseout).toEqual([]);
@@ -571,7 +588,9 @@ describe('registry-health decide()', () => {
       expect([...sets.rdapUnknownTlds]).toEqual(['shop']);
       const d = decideShop(state);
       expect(d.phaseout).toEqual([]);
-      expect(d.candidates[0].reason).toBe('RDAP state unknown (no probe could read it yet)');
+      expect(d.candidates[0].reason).toBe(
+        `RDAP state unknown (no readable answer in ${RDAP_UNKNOWN_CARRY_DAYS}d)`
+      );
     });
 
     it('lists every route and leaves dead, odd and unprobed ones out of the working set', () => {
