@@ -1,6 +1,6 @@
 {
   "description": "Every ICANN-accredited registrar by IANA registrar ID: its RDAP base from the IANA registrar-ids registry, the WHOIS server it runs when one is known (matched from registry referrals and its own answers), and a domain a registry confirmed it sponsors, used as the probe query. Built by npm run registrars:update; probed into registry-health/state.json under registrars.",
-  "updated": "2026-12-03",
+  "updated": "2026-12-11",
   "registrars": {
     "2": {
       "name": "Network Solutions, LLC",
@@ -367,12 +367,6 @@
       "rdap": "https://rdap.srsplus.com/rdap/",
       "whois": "whois.srsplus.com",
       "domain": "srsplus.com"
-    },
-    "353": {
-      "name": "Bombora Technologies Pty Ltd",
-      "rdap": "https://rdap.bomboraregistrar.com/rdap/",
-      "whois": "whois.bomboraregistrar.com",
-      "domain": "bomboraregistrar.com"
     },
     "360": {
       "name": "Talal Abu Ghazaleh Intellectual Property \"AGIP\" S.A.L. (offshore)",
@@ -19934,9 +19928,21 @@
       "whois": null,
       "domain": null
     },
+    "4900": {
+      "name": "Hostmedia LLC",
+      "rdap": null,
+      "whois": null,
+      "domain": null
+    },
+    "4903": {
+      "name": "Dotto Pty Ltd",
+      "rdap": null,
+      "whois": null,
+      "domain": null
+    },
     "4904": {
       "name": "Budget Domains Ltd",
-      "rdap": null,
+      "rdap": "https://rdap.bb-online.com/",
       "whois": null,
       "domain": null
     },

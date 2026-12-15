@@ -1,7 +1,7 @@
 {
   "source": "https://data.iana.org/TLD/tlds-alpha-by-domain.txt",
-  "sweptAt": "2026-12-08T03:10:07.286Z",
-  "elapsedSeconds": 434,
+  "sweptAt": "2026-12-15T11:03:21.259Z",
+  "elapsedSeconds": 560,
   "totals": {
     "tlds": 1435,
     "withWhois": 822,

@@ -1,36 +1,55 @@
 {
-  "generatedAt": "2026-12-08T03:15:20.353Z",
+  "generatedAt": "2026-12-15T11:08:50.213Z",
   "mode": "corpus",
   "oracles": [
     "whoiser",
     "likexian",
     "weppos"
   ],
-  "compared": 2884,
+  "compared": 2886,
   "oracleStats": {
     "whoiser": {
-      "parsed": 2884,
+      "parsed": 2886,
       "errors": 0,
       "notFound": 0
     },
     "likexian": {
-      "parsed": 2871,
+      "parsed": 2873,
       "errors": 12,
       "notFound": 1
     },
     "weppos": {
-      "parsed": 2880,
+      "parsed": 2882,
       "errors": 0,
       "notFound": 4
     }
   },
   "buckets": {
     "we-missing": 241,
-    "value-mismatch": 306,
-    "we-extra": 838
+    "value-mismatch": 308,
+    "we-extra": 854
   },
-  "groups": 424,
-  "newKeys": [],
+  "groups": 442,
+  "newKeys": [
+    "whois.nic.gf|admin_email|we-extra",
+    "whois.nic.gf|admin_name|we-extra",
+    "whois.nic.gf|registrant_country|we-extra",
+    "whois.nic.gf|registrant_email|we-extra",
+    "whois.nic.gf|registrant_name|we-extra",
+    "whois.nic.gf|registrar_url|we-extra",
+    "whois.nic.gf|status|value-mismatch",
+    "whois.nic.gf|tech_email|we-extra",
+    "whois.nic.gf|tech_name|we-extra",
+    "whois.nic.mq|admin_email|we-extra",
+    "whois.nic.mq|admin_name|we-extra",
+    "whois.nic.mq|registrant_country|we-extra",
+    "whois.nic.mq|registrant_email|we-extra",
+    "whois.nic.mq|registrant_name|we-extra",
+    "whois.nic.mq|registrar_url|we-extra",
+    "whois.nic.mq|status|value-mismatch",
+    "whois.nic.mq|tech_email|we-extra",
+    "whois.nic.mq|tech_name|we-extra"
+  ],
   "redKeys": [],
   "byKey": {
     "whois.acens.net|registrar_abuse_phone|we-extra": {
@@ -5165,6 +5184,149 @@
         }
       ]
     },
+    "whois.nic.gf|admin_email|we-extra": {
+      "count": 1,
+      "maxAgree": 0,
+      "oracles": [],
+      "top100": false,
+      "top100Strong": false,
+      "samples": [
+        {
+          "query": "nic.gf",
+          "ours": "support@nic.fr",
+          "votes": {}
+        }
+      ]
+    },
+    "whois.nic.gf|admin_name|we-extra": {
+      "count": 1,
+      "maxAgree": 0,
+      "oracles": [],
+      "top100": false,
+      "top100Strong": false,
+      "samples": [
+        {
+          "query": "nic.gf",
+          "ours": "afnic backend registry operator",
+          "votes": {}
+        }
+      ]
+    },
+    "whois.nic.gf|registrant_country|we-extra": {
+      "count": 1,
+      "maxAgree": 0,
+      "oracles": [],
+      "top100": false,
+      "top100Strong": false,
+      "samples": [
+        {
+          "query": "nic.gf",
+          "ours": "fr",
+          "votes": {}
+        }
+      ]
+    },
+    "whois.nic.gf|registrant_email|we-extra": {
+      "count": 1,
+      "maxAgree": 0,
+      "oracles": [],
+      "top100": false,
+      "top100Strong": false,
+      "samples": [
+        {
+          "query": "nic.gf",
+          "ours": "support@nic.fr",
+          "votes": {}
+        }
+      ]
+    },
+    "whois.nic.gf|registrant_name|we-extra": {
+      "count": 1,
+      "maxAgree": 0,
+      "oracles": [],
+      "top100": false,
+      "top100Strong": false,
+      "samples": [
+        {
+          "query": "nic.gf",
+          "ours": "registry contact",
+          "votes": {}
+        }
+      ]
+    },
+    "whois.nic.gf|registrar_url|we-extra": {
+      "count": 1,
+      "maxAgree": 0,
+      "oracles": [],
+      "top100": false,
+      "top100Strong": false,
+      "samples": [
+        {
+          "query": "nic.gf",
+          "ours": "www.afnic.fr",
+          "votes": {}
+        }
+      ]
+    },
+    "whois.nic.gf|status|value-mismatch": {
+      "count": 1,
+      "maxAgree": 1,
+      "oracles": [
+        "whoiser",
+        "likexian"
+      ],
+      "top100": false,
+      "top100Strong": false,
+      "samples": [
+        {
+          "query": "nic.gf",
+          "ours": [
+            "active",
+            "serverdeleteprohibited",
+            "servertransferprohibited"
+          ],
+          "votes": {
+            "whoiser": [
+              "active",
+              "associated",
+              "serverdeleteprohibited",
+              "servertransferprohibited"
+            ],
+            "likexian": [
+              "active"
+            ]
+          }
+        }
+      ]
+    },
+    "whois.nic.gf|tech_email|we-extra": {
+      "count": 1,
+      "maxAgree": 0,
+      "oracles": [],
+      "top100": false,
+      "top100Strong": false,
+      "samples": [
+        {
+          "query": "nic.gf",
+          "ours": "support@nic.fr",
+          "votes": {}
+        }
+      ]
+    },
+    "whois.nic.gf|tech_name|we-extra": {
+      "count": 1,
+      "maxAgree": 0,
+      "oracles": [],
+      "top100": false,
+      "top100Strong": false,
+      "samples": [
+        {
+          "query": "nic.gf",
+          "ours": "afnic backend registry operator",
+          "votes": {}
+        }
+      ]
+    },
     "whois.nic.it|dnssec|value-mismatch": {
       "count": 1,
       "maxAgree": 1,
@@ -5892,6 +6054,149 @@
           "votes": {
             "likexian": "eliteh trade srl"
           }
+        }
+      ]
+    },
+    "whois.nic.mq|admin_email|we-extra": {
+      "count": 1,
+      "maxAgree": 0,
+      "oracles": [],
+      "top100": false,
+      "top100Strong": false,
+      "samples": [
+        {
+          "query": "nic.mq",
+          "ours": "support@nic.fr",
+          "votes": {}
+        }
+      ]
+    },
+    "whois.nic.mq|admin_name|we-extra": {
+      "count": 1,
+      "maxAgree": 0,
+      "oracles": [],
+      "top100": false,
+      "top100Strong": false,
+      "samples": [
+        {
+          "query": "nic.mq",
+          "ours": "afnic backend registry operator",
+          "votes": {}
+        }
+      ]
+    },
+    "whois.nic.mq|registrant_country|we-extra": {
+      "count": 1,
+      "maxAgree": 0,
+      "oracles": [],
+      "top100": false,
+      "top100Strong": false,
+      "samples": [
+        {
+          "query": "nic.mq",
+          "ours": "fr",
+          "votes": {}
+        }
+      ]
+    },
+    "whois.nic.mq|registrant_email|we-extra": {
+      "count": 1,
+      "maxAgree": 0,
+      "oracles": [],
+      "top100": false,
+      "top100Strong": false,
+      "samples": [
+        {
+          "query": "nic.mq",
+          "ours": "support@nic.fr",
+          "votes": {}
+        }
+      ]
+    },
+    "whois.nic.mq|registrant_name|we-extra": {
+      "count": 1,
+      "maxAgree": 0,
+      "oracles": [],
+      "top100": false,
+      "top100Strong": false,
+      "samples": [
+        {
+          "query": "nic.mq",
+          "ours": "registry ops contact",
+          "votes": {}
+        }
+      ]
+    },
+    "whois.nic.mq|registrar_url|we-extra": {
+      "count": 1,
+      "maxAgree": 0,
+      "oracles": [],
+      "top100": false,
+      "top100Strong": false,
+      "samples": [
+        {
+          "query": "nic.mq",
+          "ours": "www.afnic.fr",
+          "votes": {}
+        }
+      ]
+    },
+    "whois.nic.mq|status|value-mismatch": {
+      "count": 1,
+      "maxAgree": 1,
+      "oracles": [
+        "whoiser",
+        "likexian"
+      ],
+      "top100": false,
+      "top100Strong": false,
+      "samples": [
+        {
+          "query": "nic.mq",
+          "ours": [
+            "active",
+            "serverdeleteprohibited",
+            "servertransferprohibited"
+          ],
+          "votes": {
+            "whoiser": [
+              "active",
+              "associated",
+              "serverdeleteprohibited",
+              "servertransferprohibited"
+            ],
+            "likexian": [
+              "active"
+            ]
+          }
+        }
+      ]
+    },
+    "whois.nic.mq|tech_email|we-extra": {
+      "count": 1,
+      "maxAgree": 0,
+      "oracles": [],
+      "top100": false,
+      "top100Strong": false,
+      "samples": [
+        {
+          "query": "nic.mq",
+          "ours": "support@nic.fr",
+          "votes": {}
+        }
+      ]
+    },
+    "whois.nic.mq|tech_name|we-extra": {
+      "count": 1,
+      "maxAgree": 0,
+      "oracles": [],
+      "top100": false,
+      "top100Strong": false,
+      "samples": [
+        {
+          "query": "nic.mq",
+          "ours": "afnic backend registry operator",
+          "votes": {}
         }
       ]
     },

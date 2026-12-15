@@ -1,46 +1,58 @@
 {
-  "probedAt": "2026-12-08T03:02:52.299Z",
+  "probedAt": "2026-12-15T10:53:59.835Z",
   "coverage": {
-    "accredited": 3324,
-    "whois": 2384,
+    "accredited": 3325,
+    "whois": 2383,
     "rdap": 3320,
-    "both": 2384,
-    "neither": 4,
-    "whoisServers": 281,
-    "rdapBases": 475
+    "both": 2383,
+    "neither": 5,
+    "whoisServers": 280,
+    "rdapBases": 474
   },
   "healthy": {
     "whois": 2274,
-    "rdap": 3219,
-    "either": 3239
+    "rdap": 3202,
+    "either": 3220
   },
   "servers": {
     "whois": {
-      "healthy": 178,
       "dead-candidate": 76,
-      "notfound-fp": 17,
-      "suspect": 7,
-      "refused": 3
+      "healthy": 179,
+      "suspect": 6,
+      "refused": 3,
+      "notfound-fp": 15,
+      "throttled": 1
     },
     "rdap": {
-      "suspect": 52,
-      "healthy": 386,
-      "dead-candidate": 34,
-      "throttled": 3
+      "suspect": 47,
+      "healthy": 381,
+      "dead-candidate": 40,
+      "throttled": 5,
+      "unknown": 1
     }
   },
   "parse": {
     "minScore": 7,
-    "answered": 172,
-    "parsed": 172,
-    "registrarsAnswered": 2268,
-    "registrarsParsed": 2268,
+    "answered": 171,
+    "parsed": 171,
+    "registrarsAnswered": 2266,
+    "registrarsParsed": 2266,
     "unparsed": [],
     "noRecord": [
       {
         "host": "grs-whois.aliyun.com",
         "registrars": 1,
-        "firstLine": "Allow only queries : com,net,cc,tv"
+        "firstLine": "The query frequency too fast, please query later"
+      },
+      {
+        "host": "rdap.routing.net",
+        "registrars": 1,
+        "firstLine": "Query Limit reached"
+      },
+      {
+        "host": "whois.domainoriental.com",
+        "registrars": 1,
+        "firstLine": "Your request is too frequent,Please try again later!"
       },
       {
         "host": "whois.global-village.de",
@@ -208,15 +220,6 @@
       ]
     },
     {
-      "host": "https://rdap.storkregistry.com/",
-      "registrars": 1,
-      "fixes": [
-        "description wrapped",
-        "links wrapped",
-        "publicIds wrapped"
-      ]
-    },
-    {
       "host": "https://rdap.taku.com/",
       "registrars": 1,
       "fixes": [
@@ -266,5 +269,5 @@
       ]
     }
   ],
-  "elapsedSeconds": 195
+  "elapsedSeconds": 227
 }
