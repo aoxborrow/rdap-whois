@@ -6,7 +6,7 @@
 Which zones the library can look up, over which protocol, and how well. A zone is a TLD,
 or a second-level zone with a registry of its own (`co.uk` is not one, `br.com` is).
 
-Server status is from the registry-health run of 2026-12-08, which
+Server status is from the registry-health run of 2026-12-15, which
 probes every server weekly with a name known to be registered:
 
 - **ok**: answered with a record, or with a rate-limit notice
@@ -34,8 +34,8 @@ the parse expected of them.
 | WHOIS only | 181 | 207 |
 | WHOIS server with a tuned parser | 126 | 132 |
 | WHOIS server with recorded tests | 1082 | 1123 |
-| RDAP ok | 1198 | 1237 |
-| WHOIS ok | 869 | 912 |
+| RDAP ok | 1196 | 1235 |
+| WHOIS ok | 854 | 897 |
 
 Recorded tests: 1139 responses from 1006
 WHOIS servers that zones are routed to (they serve 1123 zones), and
@@ -54,7 +54,7 @@ mostly registrars ([below](#registrars-and-other-servers)).
 | abc | https://rdap.identitydigital.services/rdap/ | ok | whois.nic.abc | ok | generic-kv | 1 |
 | able | https://rdap.nic.able/ | ok | whois.nic.able | ok | generic-kv |  |
 | abogado | https://rdap.nic.abogado/ | ok | whois.nic.abogado | ok | generic-kv | 1 |
-| abudhabi | https://rdap.nic.abudhabi/ | ok | whois.nic.abudhabi | ok | generic-kv |  |
+| abudhabi | https://rdap.nic.abudhabi/ | failing | whois.nic.abudhabi | ok | generic-kv |  |
 | ac |  |  | whois.nic.ac | ok | generic-kv | 2 |
 | ac.ru |  |  | whois.free.net | misreads | generic-kv |  |
 | ac.uk | https://rdap.nominet.uk/uk/ | ok | whois.ja.net | ok | **labeled-blocks** | 1 |
@@ -73,7 +73,7 @@ mostly registrars ([below](#registrars-and-other-servers)).
 | aeg | https://rdap.identitydigital.services/rdap/ | ok | whois.nic.aeg | ok | generic-kv | 1 |
 | aero | https://rdap.identitydigital.services/rdap/ | ok | whois.aero | ok | generic-kv | 2 |
 | aetna | https://rdap.nic.aetna/ | ok | whois.nic.aetna | ok | generic-kv |  |
-| af |  |  | whois.nic.af | ok | **cocca** | 2 |
+| af |  |  | whois.nic.af | failing | **cocca** | 2 |
 | afl | https://rdap.nic.afl/ | ok | whois.nic.afl | ok | generic-kv | 1 |
 | africa | https://rdap.nic.africa/rdap/ | ok | whois.nic.africa | ok | generic-kv | 1 |
 | africa.com | https://rdap.verisign.com/com/v1/ | ok | whois.centralnic.com | misreads | generic-kv | 2 |
@@ -116,7 +116,7 @@ mostly registrars ([below](#registrars-and-other-servers)).
 | aquarelle | https://rdap.nic.aquarelle/ | ok | whois.nic.aquarelle | ok | generic-kv | 1 |
 | ar | https://rdap.nic.ar/ | ok | whois.nic.ar | ok | **fred** | 1 |
 | ar.com | https://rdap.verisign.com/com/v1/ | ok | whois.centralnic.com | misreads | generic-kv | 2 |
-| arab | https://rdap.nic.arab/ | ok | whois.nic.arab | ok | generic-kv |  |
+| arab | https://rdap.nic.arab/ | ok | whois.nic.arab | failing | generic-kv |  |
 | aramco | https://rdap.nic.aramco/ | ok | whois.nic.aramco | ok | generic-kv |  |
 | archi | https://rdap.identitydigital.services/rdap/ | ok | whois.nic.archi | failing | generic-kv | 1 |
 | army | https://rdap.identitydigital.services/rdap/ | ok | whois.nic.army | refuses | generic-kv | 1 |
@@ -355,9 +355,9 @@ mostly registrars ([below](#registrars-and-other-servers)).
 | cruises | https://rdap.identitydigital.services/rdap/ | ok | whois.nic.cruises | refuses | generic-kv | 1 |
 | cu |  |  |  |  |  |  |
 | cuisinella | https://rdap.nic.cuisinella/ | ok | whois.nic.cuisinella | ok | generic-kv | 1 |
-| cv | https://rdap.nic.cv/ | ok | whois.nic.cv | ok | **cocca** | 1 |
+| cv | https://rdap.nic.cv/ | ok | whois.nic.cv | failing | **cocca** | 1 |
 | cw |  |  |  |  |  |  |
-| cx | https://rdap.nic.cx/ | ok | whois.nic.cx | ok | **cocca** | 2 |
+| cx | https://rdap.nic.cx/ | ok | whois.nic.cx | failing | **cocca** | 2 |
 | cy |  |  |  |  |  |  |
 | cymru | https://rdap.nominet.uk/cymru/ | ok |  |  |  |  |
 | cyou | https://rdap.centralnic.com/cyou/ | ok | whois.nic.cyou | ok | generic-kv | 1 |
@@ -471,7 +471,7 @@ mostly registrars ([below](#registrars-and-other-servers)).
 | feedback | https://rdap.registry.click/rdap/ | ok | whois.registry.click | ok | generic-kv | 14 |
 | ferrari | https://rdap.identitydigital.services/rdap/ | ok | whois.nic.ferrari | ok | generic-kv | 1 |
 | ferrero | https://rdap.nic.ferrero/ | ok | whois.nic.ferrero | ok | generic-kv |  |
-| fi | https://rdap.fi/rdap/rdap/ | ok | whois.fi | suspect | **generic-kv** | 1 |
+| fi | https://rdap.fi/rdap/rdap/ | ok | whois.fi | ok | **generic-kv** | 1 |
 | fidelity | https://rdap.identitydigital.services/rdap/ | ok | whois.nic.fidelity | ok | generic-kv | 1 |
 | fido | https://rdap.identitydigital.services/rdap/ | ok | whois.nic.fido | ok | generic-kv | 1 |
 | film | https://rdap.nic.film/ | ok | whois.nic.film | ok | generic-kv | 1 |
@@ -584,7 +584,7 @@ mostly registrars ([below](#registrars-and-other-servers)).
 | gripe | https://rdap.identitydigital.services/rdap/ | ok | whois.nic.gripe | refuses | generic-kv |  |
 | grocery | https://rdap.nic.grocery/ | ok | whois.nic.grocery | ok | generic-kv | 1 |
 | group | https://rdap.identitydigital.services/rdap/ | ok | whois.nic.group | refuses | generic-kv | 1 |
-| gs | https://rdap.nic.gs/ | ok | whois.nic.gs | ok | **cocca** | 1 |
+| gs | https://rdap.nic.gs/ | ok | whois.nic.gs | failing | **cocca** | 1 |
 | gt |  |  |  |  |  |  |
 | gu |  |  |  |  |  |  |
 | gucci | https://rdap.nominet.uk/gucci/ | ok |  |  |  |  |
@@ -593,7 +593,7 @@ mostly registrars ([below](#registrars-and-other-servers)).
 | guitars | https://rdap.centralnic.com/guitars/ | ok | whois.nic.guitars | ok | generic-kv | 1 |
 | guru | https://rdap.identitydigital.services/rdap/ | ok | whois.nic.guru | refuses | generic-kv | 1 |
 | gw |  |  |  |  |  |  |
-| gy | https://rdap.registry.gy/ | ok | whois.registry.gy | ok | **cocca** | 1 |
+| gy | https://rdap.registry.gy/ | ok | whois.registry.gy | failing | **cocca** | 1 |
 | hair | https://rdap.centralnic.com/hair/ | ok | whois.nic.hair | ok | generic-kv | 1 |
 | hamburg | https://rdap.nic.hamburg/v1/ | ok | whois.nic.hamburg | ok | generic-kv | 1 |
 | hangout | https://pubapi.registry.google/rdap/ | ok |  |  |  |  |
@@ -614,7 +614,7 @@ mostly registrars ([below](#registrars-and-other-servers)).
 | hk |  |  | whois.hkirc.hk | ok | **block-scoped** | 4 |
 | hkt | https://rdap.identitydigital.services/rdap/ | ok | whois.nic.hkt | ok | generic-kv | 1 |
 | hm |  |  | whois.registry.hm | failing | **labeled-blocks** | 1 |
-| hn | https://rdap.nic.hn/ | ok | whois.nic.hn | ok | **cocca** | 1 |
+| hn | https://rdap.nic.hn/ | ok | whois.nic.hn | failing | **cocca** | 1 |
 | hockey | https://rdap.identitydigital.services/rdap/ | ok | whois.nic.hockey | refuses | generic-kv | 1 |
 | holdings | https://rdap.identitydigital.services/rdap/ | ok | whois.nic.holdings | refuses | generic-kv | 1 |
 | holiday | https://rdap.identitydigital.services/rdap/ | ok | whois.nic.holiday | refuses | generic-kv | 1 |
@@ -634,7 +634,7 @@ mostly registrars ([below](#registrars-and-other-servers)).
 | how | https://pubapi.registry.google/rdap/ | ok |  |  |  |  |
 | hr |  |  | whois.dns.hr | ok | generic-kv | 1 |
 | hsbc | https://rdap.nic.hsbc/ | ok | whois.nic.hsbc | ok | generic-kv |  |
-| ht | https://rdap.nic.ht/ | ok | whois.nic.ht | ok | **cocca** | 1 |
+| ht | https://rdap.nic.ht/ | ok | whois.nic.ht | failing | **cocca** | 1 |
 | hu |  |  | whois.nic.hu | ok | **generic-kv** | 1 |
 | hu.com | https://rdap.verisign.com/com/v1/ | ok | whois.centralnic.net | ok | generic-kv | 14 |
 | hughes | https://rdap.identitydigital.services/rdap/ | ok | whois.nic.hughes | ok | generic-kv | 1 |
@@ -713,7 +713,7 @@ mostly registrars ([below](#registrars-and-other-servers)).
 | kfh | https://rdap.registry.kfh/rdap/ | ok | whois.nic.kfh | ok | generic-kv | 1 |
 | kg | https://rdap.cctld.kg/ | ok | whois.kg | ok | **block-scoped** | 1 |
 | kh |  |  |  |  |  |  |
-| ki |  |  | whois.nic.ki | ok | **cocca** | 1 |
+| ki |  |  | whois.nic.ki | failing | **cocca** | 1 |
 | kia | https://rdap.gmoregistry.net/rdap/ | ok |  |  |  |  |
 | kids | https://rdap.identitydigital.services/rdap/ | ok | whois.nic.kids | misreads | generic-kv | 1 |
 | kim | https://rdap.identitydigital.services/rdap/ | ok | whois.nic.kim | failing | generic-kv | 1 |
@@ -721,7 +721,7 @@ mostly registrars ([below](#registrars-and-other-servers)).
 | kitchen | https://rdap.identitydigital.services/rdap/ | ok | whois.nic.kitchen | refuses | generic-kv | 1 |
 | kiwi | https://rdap.kiwi.fury.ca/rdap/ | ok | whois.nic.kiwi | ok | generic-kv | 1 |
 | km |  |  |  |  |  |  |
-| kn |  |  | whois.nic.kn | ok | generic-kv | 1 |
+| kn |  |  | whois.nic.kn | failing | generic-kv | 1 |
 | koeln | https://rdap.ryce-rsp.com/rdap/ | ok | whois.ryce-rsp.com | ok | generic-kv | 2 |
 | komatsu | https://rdap.gmoregistry.net/rdap/ | ok |  |  |  |  |
 | kosher | https://rdap.identitydigital.services/rdap/ | ok | whois.nic.kosher | ok | generic-kv | 1 |
@@ -877,7 +877,7 @@ mostly registrars ([below](#registrars-and-other-servers)).
 | museum | https://rdap.nic.museum/ | ok | whois.nic.museum | ok | generic-kv | 1 |
 | music | https://rdap.registryservices.music/rdap/ | ok | whois.registryservices.music | ok | generic-kv | 1 |
 | mv |  |  |  |  |  |  |
-| mw |  |  | whois.nic.mw | ok | **fred** | 1 |
+| mw |  |  | whois.nic.mw | failing | **fred** | 1 |
 | mx |  |  | whois.mx | ok | **block-scoped** | 1 |
 | my |  |  | whois.mynic.my | ok | generic-kv | 1 |
 | mz |  |  | whois.nic.mz | ok | generic-kv | 1 |
@@ -902,7 +902,7 @@ mostly registrars ([below](#registrars-and-other-servers)).
 | next | https://rdap.identitydigital.services/rdap/ | ok | whois.nic.next | ok | generic-kv | 1 |
 | nextdirect | https://rdap.identitydigital.services/rdap/ | ok | whois.nic.nextdirect | ok | generic-kv | 1 |
 | nexus | https://pubapi.registry.google/rdap/ | ok |  |  |  |  |
-| nf | https://rdap.nic.nf/ | ok | whois.nic.nf | ok | **cocca** | 1 |
+| nf | https://rdap.nic.nf/ | ok | whois.nic.nf | failing | **cocca** | 1 |
 | nfl | https://rdap.nic.nfl/ | ok | whois.nic.nfl | ok | generic-kv |  |
 | ng | https://rdap.nic.net.ng/ | failing | whois.nic.net.ng | failing | generic-kv | 2 |
 | ngo | https://rdap.publicinterestregistry.org/rdap/ | ok | whois.nic.ngo | ok | generic-kv | 1 |
@@ -1115,7 +1115,7 @@ mostly registrars ([below](#registrars-and-other-servers)).
 | schwarz | https://rdap.centralnic.com/schwarz/ | ok | whois.nic.schwarz | ok | generic-kv | 1 |
 | science | https://rdap.nic.science/ | ok | whois.nic.science | ok | generic-kv | 1 |
 | scot | https://rdap.nic.scot/ | ok | whois.nic.scot | ok | generic-kv | 1 |
-| sd | https://rdap.nic.sd/ | ok | whois.nic.sd | ok | generic-kv | 1 |
+| sd | https://rdap.nic.sd/ | ok | whois.nic.sd | failing | generic-kv | 1 |
 | se |  |  | whois.iis.se | ok | **generic-kv** | 1 |
 | se.com | https://rdap.verisign.com/com/v1/ | ok | whois.centralnic.net | ok | generic-kv | 14 |
 | se.net | https://rdap.verisign.com/net/v1/ | ok | whois.centralnic.net | ok | generic-kv | 14 |
@@ -1162,7 +1162,7 @@ mostly registrars ([below](#registrars-and-other-servers)).
 | smile | https://rdap.nominet.uk/smile/ | ok |  |  |  |  |
 | sn | https://rdap.nic.sn/whois43/ | suspect | whois.nic.sn | ok | **block-scoped** | 1 |
 | sncf | https://rdap.nic.sncf/ | ok | whois.nic.sncf | ok | generic-kv | 1 |
-| so |  |  | whois.nic.so | ok | generic-kv | 1 |
+| so |  |  | whois.nic.so | failing | generic-kv | 1 |
 | soccer | https://rdap.identitydigital.services/rdap/ | ok | whois.nic.soccer | refuses | generic-kv | 1 |
 | social | https://rdap.identitydigital.services/rdap/ | ok | whois.nic.social | refuses | generic-kv | 1 |
 | softbank | https://rdap.gmoregistry.net/rdap/ | ok |  |  |  |  |
@@ -1475,7 +1475,7 @@ mostly registrars ([below](#registrars-and-other-servers)).
 | xn--mgbbh1a |  |  | whois.nixiregistry.in | ok | generic-kv | 5 |
 | xn--mgbbh1a71e |  |  | whois.nixiregistry.in | ok | generic-kv | 5 |
 | xn--mgbc0a9azcg |  |  |  |  |  |  |
-| xn--mgbca7dzdo | https://rdap.nic.xn--mgbca7dzdo/ | ok | whois.nic.xn--mgbca7dzdo | failing | generic-kv |  |
+| xn--mgbca7dzdo | https://rdap.nic.xn--mgbca7dzdo/ | failing | whois.nic.xn--mgbca7dzdo | ok | generic-kv |  |
 | xn--mgbcpq6gpa1a | https://rdap.bhregistry.bh/rdap/ | ok | whois.bhregistry.bh | ok | generic-kv |  |
 | xn--mgberp4a5d4ar |  |  | whois.nic.net.sa | ok | **block-scoped** | 2 |
 | xn--mgbgu82a |  |  | whois.nixiregistry.in | ok | generic-kv | 5 |
@@ -1489,11 +1489,11 @@ mostly registrars ([below](#registrars-and-other-servers)).
 | xn--mxtq1m | https://rdap.twnic.tw/rdap/ | ok | whois.nic.xn--mxtq1m | ok | generic-kv | 1 |
 | xn--ngbc5azd | https://rdap.nic.xn--ngbc5azd/ | ok | whois.nic.xn--ngbc5azd | ok | generic-kv | 2 |
 | xn--ngbe9e0a | https://rdap.registry.kfh/rdap/ | ok | whois.nic.xn--ngbe9e0a | ok | generic-kv | 1 |
-| xn--ngbrx | https://rdap.nic.xn--ngbrx/ | failing | whois.nic.xn--ngbrx | ok | generic-kv |  |
+| xn--ngbrx | https://rdap.nic.xn--ngbrx/ | ok | whois.nic.xn--ngbrx | failing | generic-kv |  |
 | xn--node |  |  |  |  |  |  |
 | xn--nqv7f | https://rdap.publicinterestregistry.org/rdap/ | ok | whois.nic.xn--nqv7f | ok | generic-kv | 1 |
 | xn--nqv7fs00ema | https://rdap.publicinterestregistry.org/rdap/ | ok | whois.nic.xn--nqv7fs00ema | ok | generic-kv | 1 |
-| xn--nyqy26a | https://rdap.teleinfo.cn/xn--nyqy26a/ | ok | whois.nic.xn--nyqy26a | ok | generic-kv |  |
+| xn--nyqy26a | https://rdap.teleinfo.cn/xn--nyqy26a/ | failing | whois.nic.xn--nyqy26a | ok | generic-kv |  |
 | xn--o3cw4h | https://rdap.thains.co.th/ | ok | whois.thnic.co.th | ok | **generic-kv** | 1 |
 | xn--ogbpf8fl |  |  | whois.tld.sy | failing | generic-kv | 2 |
 | xn--otu796d | https://rdap.zdnsgtld.com/xn--otu796d/ | ok | whois.nic.xn--otu796d | ok | generic-kv |  |
@@ -1536,7 +1536,7 @@ mostly registrars ([below](#registrars-and-other-servers)).
 | yahoo | https://rdap.identitydigital.services/rdap/ | ok | whois.nic.yahoo | ok | generic-kv | 1 |
 | yamaxun | https://rdap.nominet.uk/yamaxun/ | ok |  |  |  |  |
 | yandex | https://rdap.nic.yandex/rdap/ | ok | whois.nic.yandex | ok | generic-kv | 1 |
-| ye | https://rdap.y.net.ye/ | ok | whois.y.net.ye | ok | generic-kv | 1 |
+| ye | https://rdap.y.net.ye/ | ok | whois.y.net.ye | failing | generic-kv | 1 |
 | yodobashi | https://rdap.gmoregistry.net/rdap/ | ok |  |  |  |  |
 | yoga | https://rdap.nic.yoga/ | ok | whois.nic.yoga | ok | generic-kv | 1 |
 | yokohama | https://rdap.gmoregistry.net/rdap/ | ok |  |  |  |  |
@@ -1552,7 +1552,7 @@ mostly registrars ([below](#registrars-and-other-servers)).
 | zara | https://rdap.identitydigital.services/rdap/ | ok |  |  |  |  |
 | zero | https://rdap.identitydigital.services/rdap/ | ok | whois.nic.zero | ok | generic-kv | 1 |
 | zip | https://pubapi.registry.google/rdap/ | ok |  |  |  |  |
-| zm | https://rdap.nic.zm/ | ok | whois.zicta.zm | ok | generic-kv | 1 |
+| zm | https://rdap.nic.zm/ | ok | whois.zicta.zm | failing | generic-kv | 1 |
 | zone | https://rdap.identitydigital.services/rdap/ | ok | whois.nic.zone | refuses | generic-kv | 1 |
 | zuerich | https://rdap.centralnic.com/zuerich/ | ok | whois.nic.zuerich | ok | generic-kv | 1 |
 | zw |  |  |  |  |  |  |

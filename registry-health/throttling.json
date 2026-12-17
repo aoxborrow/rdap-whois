@@ -11,6 +11,18 @@
     },
     "published": false
   },
+  "easyspace.rdap.tucows.com": {
+    "protocol": "rdap",
+    "runs": 1,
+    "firstSeen": "2026-12-15T10:53:59.887Z",
+    "lastSeen": "2026-12-15T10:53:59.887Z",
+    "detail": "429",
+    "limit": {
+      "concurrency": 2,
+      "minInterval": 250
+    },
+    "published": false
+  },
   "iregister.rdap.tucows.com": {
     "protocol": "rdap",
     "runs": 1,
@@ -73,9 +85,9 @@
   },
   "rdap.gochinadomains.com": {
     "protocol": "rdap",
-    "runs": 1,
+    "runs": 2,
     "firstSeen": "2026-12-01T03:52:37.698Z",
-    "lastSeen": "2026-12-01T03:52:37.698Z",
+    "lastSeen": "2026-12-15T10:53:59.887Z",
     "detail": "429",
     "limit": {
       "concurrency": 2,
@@ -97,9 +109,9 @@
   },
   "rdap.gomontenegrodomains.com": {
     "protocol": "rdap",
-    "runs": 2,
+    "runs": 3,
     "firstSeen": "2026-11-27T09:24:10.980Z",
-    "lastSeen": "2026-12-08T03:02:52.347Z",
+    "lastSeen": "2026-12-15T10:53:59.887Z",
     "detail": "429",
     "limit": {
       "concurrency": 2,
@@ -131,11 +143,47 @@
     },
     "published": false
   },
+  "rdap.rockenstein.de": {
+    "protocol": "rdap",
+    "runs": 1,
+    "firstSeen": "2026-12-15T10:53:59.887Z",
+    "lastSeen": "2026-12-15T10:53:59.887Z",
+    "detail": "429 non-conformant",
+    "limit": {
+      "concurrency": 2,
+      "minInterval": 250
+    },
+    "published": false
+  },
   "rdap.routing.net": {
     "protocol": "rdap",
     "runs": 2,
     "firstSeen": "2026-12-01T03:52:37.698Z",
     "lastSeen": "2026-12-08T03:02:52.347Z",
+    "detail": "429",
+    "limit": {
+      "concurrency": 2,
+      "minInterval": 250
+    },
+    "published": false
+  },
+  "rdap.uniregistrar.com": {
+    "protocol": "rdap",
+    "runs": 1,
+    "firstSeen": "2026-12-15T10:53:59.887Z",
+    "lastSeen": "2026-12-15T10:53:59.887Z",
+    "detail": "429",
+    "limit": {
+      "concurrency": 2,
+      "minInterval": 250
+    },
+    "published": false
+  },
+  "rdap.wildwestdomains.com": {
+    "protocol": "rdap",
+    "runs": 1,
+    "firstSeen": "2026-12-15T10:53:59.887Z",
+    "lastSeen": "2026-12-15T10:53:59.887Z",
     "detail": "429",
     "limit": {
       "concurrency": 2,
@@ -169,9 +217,9 @@
   },
   "whois.godaddy.com": {
     "protocol": "whois",
-    "runs": 1,
+    "runs": 2,
     "firstSeen": "2026-12-01T03:52:37.697Z",
-    "lastSeen": "2026-12-01T03:52:37.697Z",
+    "lastSeen": "2026-12-15T10:53:59.886Z",
     "detail": "whois.godaddy.com is rate limiting",
     "limit": {
       "concurrency": 2,
@@ -193,9 +241,9 @@
   },
   "whois.nic.ch": {
     "protocol": "whois",
-    "runs": 4,
+    "runs": 5,
     "firstSeen": "2026-11-25T21:45:03.943Z",
-    "lastSeen": "2026-12-08T03:15:13.193Z",
+    "lastSeen": "2026-12-15T11:08:39.649Z",
     "detail": "whois.nic.ch is rate limiting",
     "limit": {
       "concurrency": 1,
@@ -205,9 +253,9 @@
   },
   "whois.nic.li": {
     "protocol": "whois",
-    "runs": 4,
+    "runs": 5,
     "firstSeen": "2026-11-25T21:45:03.943Z",
-    "lastSeen": "2026-12-08T03:15:13.193Z",
+    "lastSeen": "2026-12-15T11:08:39.649Z",
     "detail": "whois.nic.li is rate limiting",
     "limit": {
       "concurrency": 1,

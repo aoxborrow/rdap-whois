@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T03:10:08.756Z",
+  "generatedAt": "2026-12-15T11:03:22.746Z",
   "ourTlds": 1510,
   "perSource": {
     "debian/whois": {
@@ -76,8 +76,18 @@
           "ourEntry": "null"
         },
         {
+          "tld": "bridgestone",
+          "server": "whois.nic.bridgestone",
+          "ourEntry": "null"
+        },
+        {
           "tld": "broadway",
           "server": "whois.nic.broadway",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "brother",
+          "server": "whois.nic.brother",
           "ourEntry": "null"
         },
         {
@@ -98,6 +108,11 @@
         {
           "tld": "call",
           "server": "whois.nic.call",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "canon",
+          "server": "whois.nic.canon",
           "ourEntry": "null"
         },
         {
@@ -126,6 +141,11 @@
           "ourEntry": "null"
         },
         {
+          "tld": "datsun",
+          "server": "whois.nic.datsun",
+          "ourEntry": "null"
+        },
+        {
           "tld": "day",
           "server": "whois.nic.day",
           "ourEntry": "null"
@@ -151,6 +171,11 @@
           "ourEntry": "null"
         },
         {
+          "tld": "dnp",
+          "server": "whois.nic.dnp",
+          "ourEntry": "null"
+        },
+        {
           "tld": "docs",
           "server": "whois.nic.docs",
           "ourEntry": "null"
@@ -163,6 +188,11 @@
         {
           "tld": "eat",
           "server": "whois.nic.eat",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "epson",
+          "server": "whois.nic.epson",
           "ourEntry": "null"
         },
         {
@@ -191,6 +221,11 @@
           "ourEntry": "null"
         },
         {
+          "tld": "firestone",
+          "server": "whois.nic.firestone",
+          "ourEntry": "null"
+        },
+        {
           "tld": "fj",
           "server": "www.whois.fj",
           "ourEntry": "null"
@@ -208,6 +243,11 @@
         {
           "tld": "free",
           "server": "whois.nic.free",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "fujitsu",
+          "server": "whois.nic.fujitsu",
           "ourEntry": "null"
         },
         {
@@ -233,6 +273,16 @@
         {
           "tld": "gmail",
           "server": "whois.nic.gmail",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "gmo",
+          "server": "whois.nic.gmo",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "goldpoint",
+          "server": "whois.nic.goldpoint",
           "ourEntry": "null"
         },
         {
@@ -266,6 +316,21 @@
           "ourEntry": "null"
         },
         {
+          "tld": "hisamitsu",
+          "server": "whois.nic.hisamitsu",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "hitachi",
+          "server": "whois.nic.hitachi",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "honda",
+          "server": "whois.nic.honda",
+          "ourEntry": "null"
+        },
+        {
           "tld": "hot",
           "server": "whois.nic.hot",
           "ourEntry": "null"
@@ -281,6 +346,11 @@
           "ourEntry": "null"
         },
         {
+          "tld": "hyundai",
+          "server": "whois.nic.hyundai",
+          "ourEntry": "null"
+        },
+        {
           "tld": "ieee",
           "server": "whois.nic.ieee",
           "ourEntry": "null"
@@ -291,8 +361,18 @@
           "ourEntry": "null"
         },
         {
+          "tld": "infiniti",
+          "server": "whois.nic.infiniti",
+          "ourEntry": "null"
+        },
+        {
           "tld": "ing",
           "server": "whois.nic.ing",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "jcb",
+          "server": "whois.nic.jcb",
           "ourEntry": "null"
         },
         {
@@ -301,8 +381,33 @@
           "ourEntry": "null"
         },
         {
+          "tld": "kddi",
+          "server": "whois.nic.kddi",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "kia",
+          "server": "whois.nic.kia",
+          "ourEntry": "null"
+        },
+        {
           "tld": "kindle",
           "server": "whois.nic.kindle",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "komatsu",
+          "server": "whois.nic.komatsu",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "kyoto",
+          "server": "whois.nic.kyoto",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "lexus",
+          "server": "whois.nic.lexus",
           "ourEntry": "null"
         },
         {
@@ -313,6 +418,11 @@
         {
           "tld": "locus",
           "server": "whois.nic.locus",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "lotte",
+          "server": "whois.nic.lotte",
           "ourEntry": "null"
         },
         {
@@ -341,6 +451,11 @@
           "ourEntry": "null"
         },
         {
+          "tld": "mitsubishi",
+          "server": "whois.nic.mitsubishi",
+          "ourEntry": "null"
+        },
+        {
           "tld": "moi",
           "server": "whois.nic.moi",
           "ourEntry": "null"
@@ -361,6 +476,16 @@
           "ourEntry": "null"
         },
         {
+          "tld": "nagoya",
+          "server": "whois.nic.nagoya",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "nec",
+          "server": "whois.nic.nec",
+          "ourEntry": "null"
+        },
+        {
           "tld": "new",
           "server": "whois.nic.new",
           "ourEntry": "null"
@@ -368,6 +493,21 @@
         {
           "tld": "nexus",
           "server": "whois.nic.nexus",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "nhk",
+          "server": "whois.nic.nhk",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "nico",
+          "server": "whois.nic.nico",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "nissan",
+          "server": "whois.nic.nissan",
           "ourEntry": "null"
         },
         {
@@ -386,13 +526,28 @@
           "ourEntry": "null"
         },
         {
+          "tld": "okinawa",
+          "server": "whois.nic.okinawa",
+          "ourEntry": "null"
+        },
+        {
           "tld": "omega",
           "server": "whois.nic.omega",
           "ourEntry": "null"
         },
         {
+          "tld": "otsuka",
+          "server": "whois.nic.otsuka",
+          "ourEntry": "null"
+        },
+        {
           "tld": "page",
           "server": "whois.nic.page",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "panasonic",
+          "server": "whois.nic.panasonic",
           "ourEntry": "null"
         },
         {
@@ -431,6 +586,11 @@
           "ourEntry": "null"
         },
         {
+          "tld": "playstation",
+          "server": "whois.nic.playstation",
+          "ourEntry": "null"
+        },
+        {
           "tld": "prime",
           "server": "whois.nic.prime",
           "ourEntry": "null"
@@ -461,6 +621,11 @@
           "ourEntry": "null"
         },
         {
+          "tld": "ricoh",
+          "server": "whois.nic.ricoh",
+          "ourEntry": "null"
+        },
+        {
           "tld": "rio",
           "server": "whois.nic.rio",
           "ourEntry": "null"
@@ -473,6 +638,11 @@
         {
           "tld": "rsvp",
           "server": "whois.nic.rsvp",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "ryukyu",
+          "server": "whois.nic.ryukyu",
           "ourEntry": "null"
         },
         {
@@ -496,6 +666,11 @@
           "ourEntry": "null"
         },
         {
+          "tld": "sharp",
+          "server": "whois.nic.sharp",
+          "ourEntry": "null"
+        },
+        {
           "tld": "shell",
           "server": "whois.nic.shell",
           "ourEntry": "null"
@@ -503,6 +678,11 @@
         {
           "tld": "shia",
           "server": "whois.nic.shia",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "shop",
+          "server": "whois.nic.shop",
           "ourEntry": "null"
         },
         {
@@ -526,6 +706,16 @@
           "ourEntry": "null"
         },
         {
+          "tld": "softbank",
+          "server": "whois.nic.softbank",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "sony",
+          "server": "whois.nic.sony",
+          "ourEntry": "null"
+        },
+        {
           "tld": "soy",
           "server": "whois.nic.soy",
           "ourEntry": "null"
@@ -533,6 +723,11 @@
         {
           "tld": "spot",
           "server": "whois.nic.spot",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "suzuki",
+          "server": "whois.nic.suzuki",
           "ourEntry": "null"
         },
         {
@@ -548,6 +743,26 @@
         {
           "tld": "tci",
           "server": "whois.nic.tci",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "tokyo",
+          "server": "whois.nic.tokyo",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "toray",
+          "server": "whois.nic.toray",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "toshiba",
+          "server": "whois.nic.toshiba",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "toyota",
+          "server": "whois.nic.toyota",
           "ourEntry": "null"
         },
         {
@@ -646,6 +861,16 @@
           "ourEntry": "null"
         },
         {
+          "tld": "yodobashi",
+          "server": "whois.nic.yodobashi",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "yokohama",
+          "server": "whois.nic.yokohama",
+          "ourEntry": "null"
+        },
+        {
           "tld": "you",
           "server": "whois.nic.you",
           "ourEntry": "null"
@@ -733,11 +958,6 @@
           "theirs": "whois.nic.country"
         },
         {
-          "tld": "datsun",
-          "ours": "whois.nic.gmo",
-          "theirs": "whois.nic.datsun"
-        },
-        {
           "tld": "diy",
           "ours": "whois.registry.click",
           "theirs": "whois.nic.diy"
@@ -756,11 +976,6 @@
           "tld": "forum",
           "ours": "whois.registry.click",
           "theirs": "whois.nic.forum"
-        },
-        {
-          "tld": "fujitsu",
-          "ours": "whois.nic.gmo",
-          "theirs": "whois.nic.fujitsu"
         },
         {
           "tld": "gea",
@@ -783,29 +998,9 @@
           "theirs": "whois.gov.uk"
         },
         {
-          "tld": "hisamitsu",
-          "ours": "whois.nic.gmo",
-          "theirs": "whois.nic.hisamitsu"
-        },
-        {
-          "tld": "hitachi",
-          "ours": "whois.nic.gmo",
-          "theirs": "whois.nic.hitachi"
-        },
-        {
           "tld": "hiv",
           "ours": "whois.registry.click",
           "theirs": "whois.nic.hiv"
-        },
-        {
-          "tld": "infiniti",
-          "ours": "whois.nic.gmo",
-          "theirs": "whois.nic.infiniti"
-        },
-        {
-          "tld": "jcb",
-          "ours": "whois.nic.gmo",
-          "theirs": "whois.nic.jcb"
         },
         {
           "tld": "juegos",
@@ -838,11 +1033,6 @@
           "theirs": "whois.nic.living"
         },
         {
-          "tld": "mitsubishi",
-          "ours": "whois.nic.gmo",
-          "theirs": "whois.nic.mitsubishi"
-        },
-        {
           "tld": "mq",
           "ours": "whois.nic.mq",
           "theirs": "whois.mediaserv.net"
@@ -853,19 +1043,9 @@
           "theirs": "whois.nic.music"
         },
         {
-          "tld": "nissan",
-          "ours": "whois.nic.gmo",
-          "theirs": "whois.nic.nissan"
-        },
-        {
           "tld": "org",
           "ours": "whois.publicinterestregistry.org",
           "theirs": "whois.pir.org"
-        },
-        {
-          "tld": "panasonic",
-          "ours": "whois.nic.gmo",
-          "theirs": "whois.nic.panasonic"
         },
         {
           "tld": "pid",
@@ -901,11 +1081,6 @@
           "tld": "sexy",
           "ours": "whois.registry.click",
           "theirs": "whois.nic.sexy"
-        },
-        {
-          "tld": "sharp",
-          "ours": "whois.nic.gmo",
-          "theirs": "whois.nic.sharp"
         },
         {
           "tld": "shouji",
@@ -1016,11 +1191,6 @@
           "tld": "xn--xhq521b",
           "ours": "whois.ngtld.cn",
           "theirs": "whois.nic.xn--xhq521b"
-        },
-        {
-          "tld": "yodobashi",
-          "ours": "whois.nic.gmo",
-          "theirs": "whois.nic.yodobashi"
         },
         {
           "tld": "yun",
@@ -1158,8 +1328,18 @@
           "ourEntry": "null"
         },
         {
+          "tld": "bridgestone",
+          "server": "whois.nic.bridgestone",
+          "ourEntry": "null"
+        },
+        {
           "tld": "broadway",
           "server": "whois.nic.broadway",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "brother",
+          "server": "whois.nic.brother",
           "ourEntry": "null"
         },
         {
@@ -1196,6 +1376,11 @@
           "tld": "cancerresearch",
           "server": "whois.nic.cancerresearch",
           "ourEntry": "absent"
+        },
+        {
+          "tld": "canon",
+          "server": "whois.nic.canon",
+          "ourEntry": "null"
         },
         {
           "tld": "career",
@@ -1273,6 +1458,11 @@
           "ourEntry": "null"
         },
         {
+          "tld": "datsun",
+          "server": "whois.nic.gmo",
+          "ourEntry": "null"
+        },
+        {
           "tld": "day",
           "server": "whois.nic.google",
           "ourEntry": "null"
@@ -1323,6 +1513,11 @@
           "ourEntry": "null"
         },
         {
+          "tld": "epson",
+          "server": "whois.aridnrs.net.au",
+          "ourEntry": "null"
+        },
+        {
           "tld": "esq",
           "server": "whois.nic.google",
           "ourEntry": "null"
@@ -1368,6 +1563,11 @@
           "ourEntry": "null"
         },
         {
+          "tld": "firestone",
+          "server": "whois.nic.firestone",
+          "ourEntry": "null"
+        },
+        {
           "tld": "fj",
           "server": "whois.usp.ac.fj",
           "ourEntry": "null"
@@ -1396,6 +1596,11 @@
           "tld": "frontdoor",
           "server": "whois.nic.frontdoor",
           "ourEntry": "absent"
+        },
+        {
+          "tld": "fujitsu",
+          "server": "whois.nic.gmo",
+          "ourEntry": "null"
         },
         {
           "tld": "fujixerox",
@@ -1438,6 +1643,11 @@
           "ourEntry": "null"
         },
         {
+          "tld": "goldpoint",
+          "server": "whois.nic.goldpoint",
+          "ourEntry": "null"
+        },
+        {
           "tld": "goog",
           "server": "whois.nic.google",
           "ourEntry": "null"
@@ -1468,6 +1678,16 @@
           "ourEntry": "absent"
         },
         {
+          "tld": "hisamitsu",
+          "server": "whois.nic.gmo",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "hitachi",
+          "server": "whois.nic.gmo",
+          "ourEntry": "null"
+        },
+        {
           "tld": "hk.com",
           "server": "whois.registry.hk.com",
           "ourEntry": "absent"
@@ -1476,6 +1696,11 @@
           "tld": "hk.org",
           "server": "whois.registry.hk.com",
           "ourEntry": "absent"
+        },
+        {
+          "tld": "honda",
+          "server": "whois.nic.honda",
+          "ourEntry": "null"
         },
         {
           "tld": "hot",
@@ -1493,6 +1718,11 @@
           "ourEntry": "absent"
         },
         {
+          "tld": "hyundai",
+          "server": "whois.nic.hyundai",
+          "ourEntry": "null"
+        },
+        {
           "tld": "imdb",
           "server": "whois.nic.imdb",
           "ourEntry": "null"
@@ -1508,6 +1738,11 @@
           "ourEntry": "absent"
         },
         {
+          "tld": "infiniti",
+          "server": "whois.nic.gmo",
+          "ourEntry": "null"
+        },
+        {
           "tld": "ing",
           "server": "whois.nic.google",
           "ourEntry": "null"
@@ -1516,6 +1751,11 @@
           "tld": "iveco",
           "server": "whois.nic.iveco",
           "ourEntry": "absent"
+        },
+        {
+          "tld": "jcb",
+          "server": "whois.nic.gmo",
+          "ourEntry": "null"
         },
         {
           "tld": "jcp",
@@ -1538,13 +1778,28 @@
           "ourEntry": "absent"
         },
         {
+          "tld": "kddi",
+          "server": "whois.nic.kddi",
+          "ourEntry": "null"
+        },
+        {
           "tld": "kerrylogistics",
           "server": "whois.nic.kerrylogistics",
           "ourEntry": "absent"
         },
         {
+          "tld": "kia",
+          "server": "whois.nic.kia",
+          "ourEntry": "null"
+        },
+        {
           "tld": "kindle",
           "server": "whois.nic.kindle",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "komatsu",
+          "server": "whois.nic.komatsu",
           "ourEntry": "null"
         },
         {
@@ -1553,9 +1808,19 @@
           "ourEntry": "absent"
         },
         {
+          "tld": "kyoto",
+          "server": "whois.nic.kyoto",
+          "ourEntry": "null"
+        },
+        {
           "tld": "lancia",
           "server": "whois.afilias-srs.net",
           "ourEntry": "absent"
+        },
+        {
+          "tld": "lexus",
+          "server": "whois.nic.lexus",
+          "ourEntry": "null"
         },
         {
           "tld": "like",
@@ -1580,6 +1845,11 @@
         {
           "tld": "locus",
           "server": "whois.nic.locus",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "lotte",
+          "server": "whois.nic.lotte",
           "ourEntry": "null"
         },
         {
@@ -1628,6 +1898,11 @@
           "ourEntry": "absent"
         },
         {
+          "tld": "mitsubishi",
+          "server": "whois.nic.gmo",
+          "ourEntry": "null"
+        },
+        {
           "tld": "moi",
           "server": "whois.nic.moi",
           "ourEntry": "null"
@@ -1653,6 +1928,11 @@
           "ourEntry": "absent"
         },
         {
+          "tld": "nagoya",
+          "server": "whois.nic.nagoya",
+          "ourEntry": "null"
+        },
+        {
           "tld": "nationwide",
           "server": "whois.nic.nationwide",
           "ourEntry": "absent"
@@ -1661,6 +1941,11 @@
           "tld": "natura",
           "server": "whois.afilias-srs.net",
           "ourEntry": "absent"
+        },
+        {
+          "tld": "nec",
+          "server": "whois.nic.nec",
+          "ourEntry": "null"
         },
         {
           "tld": "new",
@@ -1675,6 +1960,16 @@
         {
           "tld": "nexus",
           "server": "whois.nic.google",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "nico",
+          "server": "whois.nic.nico",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "nissan",
+          "server": "whois.nic.gmo",
           "ourEntry": "null"
         },
         {
@@ -1696,6 +1991,11 @@
           "tld": "off",
           "server": "whois.nic.off",
           "ourEntry": "absent"
+        },
+        {
+          "tld": "okinawa",
+          "server": "whois.nic.okinawa",
+          "ourEntry": "null"
         },
         {
           "tld": "omega",
@@ -1720,6 +2020,11 @@
         {
           "tld": "page",
           "server": "whois.nic.google",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "panasonic",
+          "server": "whois.nic.gmo",
           "ourEntry": "null"
         },
         {
@@ -1758,6 +2063,11 @@
           "ourEntry": "null"
         },
         {
+          "tld": "playstation",
+          "server": "whois.nic.playstation",
+          "ourEntry": "null"
+        },
+        {
           "tld": "port.fr",
           "server": "whois.smallregistry.net",
           "ourEntry": "absent"
@@ -1793,6 +2103,11 @@
           "ourEntry": "null"
         },
         {
+          "tld": "ricoh",
+          "server": "whois.nic.ricoh",
+          "ourEntry": "null"
+        },
+        {
           "tld": "rightathome",
           "server": "whois.nic.rightathome",
           "ourEntry": "absent"
@@ -1815,6 +2130,11 @@
         {
           "tld": "rsvp",
           "server": "whois.nic.google",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "ryukyu",
+          "server": "whois.nic.ryukyu",
           "ourEntry": "null"
         },
         {
@@ -1858,6 +2178,11 @@
           "ourEntry": "absent"
         },
         {
+          "tld": "sharp",
+          "server": "whois.nic.gmo",
+          "ourEntry": "null"
+        },
+        {
           "tld": "shaw",
           "server": "whois.afilias-srs.net",
           "ourEntry": "absent"
@@ -1870,6 +2195,11 @@
         {
           "tld": "shia",
           "server": "whois.nic.shia",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "shop",
+          "server": "whois.nic.shop",
           "ourEntry": "null"
         },
         {
@@ -1895,6 +2225,16 @@
         {
           "tld": "smile",
           "server": "whois.nic.smile",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "softbank",
+          "server": "whois.nic.softbank",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "sony",
+          "server": "whois.nic.sony",
           "ourEntry": "null"
         },
         {
@@ -1941,6 +2281,26 @@
           "tld": "tiia",
           "server": "whois.nic.tiia",
           "ourEntry": "absent"
+        },
+        {
+          "tld": "tokyo",
+          "server": "whois.nic.tokyo",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "toray",
+          "server": "whois.nic.toray",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "toshiba",
+          "server": "whois.nic.toshiba",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "toyota",
+          "server": "whois.nic.toyota",
+          "ourEntry": "null"
         },
         {
           "tld": "travelchannel",
@@ -2060,6 +2420,16 @@
         {
           "tld": "yamaxun",
           "server": "whois.nic.yamaxun",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "yodobashi",
+          "server": "whois.nic.gmo",
+          "ourEntry": "null"
+        },
+        {
+          "tld": "yokohama",
+          "server": "whois.nic.yokohama",
           "ourEntry": "null"
         },
         {
@@ -2348,11 +2718,6 @@
           "tld": "emerck",
           "ours": "whois.nic.emerck",
           "theirs": "whois.afilias-srs.net"
-        },
-        {
-          "tld": "epson",
-          "ours": "whois.nic.epson",
-          "theirs": "whois.aridnrs.net.au"
         },
         {
           "tld": "eu.com",
@@ -3237,7 +3602,6 @@
         "dell",
         "dhl",
         "discover",
-        "dnp",
         "do",
         "dupont",
         "earth",
@@ -3254,7 +3618,6 @@
         "gap",
         "gay",
         "gh",
-        "gmo",
         "gn",
         "gov.scot",
         "gov.uk",
@@ -3312,14 +3675,12 @@
         "netflix",
         "neustar",
         "nfl",
-        "nhk",
         "nike",
         "nov.ru",
         "nov.su",
         "ntt",
         "open",
         "org.ru",
-        "otsuka",
         "pfizer",
         "pg",
         "pictet",
@@ -3344,7 +3705,6 @@
         "sr",
         "staples",
         "statefarm",
-        "suzuki",
         "taobao",
         "target",
         "td",
@@ -3427,8 +3787,18 @@
       "ourEntry": "null"
     },
     {
+      "tld": "bridgestone",
+      "server": "whois.nic.bridgestone",
+      "ourEntry": "null"
+    },
+    {
       "tld": "broadway",
       "server": "whois.nic.broadway",
+      "ourEntry": "null"
+    },
+    {
+      "tld": "brother",
+      "server": "whois.nic.brother",
       "ourEntry": "null"
     },
     {
@@ -3444,6 +3814,11 @@
     {
       "tld": "call",
       "server": "whois.nic.call",
+      "ourEntry": "null"
+    },
+    {
+      "tld": "canon",
+      "server": "whois.nic.canon",
       "ourEntry": "null"
     },
     {
@@ -3482,6 +3857,11 @@
       "ourEntry": "null"
     },
     {
+      "tld": "firestone",
+      "server": "whois.nic.firestone",
+      "ourEntry": "null"
+    },
+    {
       "tld": "free",
       "server": "whois.nic.free",
       "ourEntry": "null"
@@ -3492,13 +3872,28 @@
       "ourEntry": "null"
     },
     {
+      "tld": "goldpoint",
+      "server": "whois.nic.goldpoint",
+      "ourEntry": "null"
+    },
+    {
       "tld": "google",
       "server": "whois.nic.google",
       "ourEntry": "null"
     },
     {
+      "tld": "honda",
+      "server": "whois.nic.honda",
+      "ourEntry": "null"
+    },
+    {
       "tld": "hot",
       "server": "whois.nic.hot",
+      "ourEntry": "null"
+    },
+    {
+      "tld": "hyundai",
+      "server": "whois.nic.hyundai",
       "ourEntry": "null"
     },
     {
@@ -3512,8 +3907,33 @@
       "ourEntry": "null"
     },
     {
+      "tld": "kddi",
+      "server": "whois.nic.kddi",
+      "ourEntry": "null"
+    },
+    {
+      "tld": "kia",
+      "server": "whois.nic.kia",
+      "ourEntry": "null"
+    },
+    {
       "tld": "kindle",
       "server": "whois.nic.kindle",
+      "ourEntry": "null"
+    },
+    {
+      "tld": "komatsu",
+      "server": "whois.nic.komatsu",
+      "ourEntry": "null"
+    },
+    {
+      "tld": "kyoto",
+      "server": "whois.nic.kyoto",
+      "ourEntry": "null"
+    },
+    {
+      "tld": "lexus",
+      "server": "whois.nic.lexus",
       "ourEntry": "null"
     },
     {
@@ -3524,6 +3944,11 @@
     {
       "tld": "locus",
       "server": "whois.nic.locus",
+      "ourEntry": "null"
+    },
+    {
+      "tld": "lotte",
+      "server": "whois.nic.lotte",
       "ourEntry": "null"
     },
     {
@@ -3547,6 +3972,21 @@
       "ourEntry": "null"
     },
     {
+      "tld": "nagoya",
+      "server": "whois.nic.nagoya",
+      "ourEntry": "null"
+    },
+    {
+      "tld": "nec",
+      "server": "whois.nic.nec",
+      "ourEntry": "null"
+    },
+    {
+      "tld": "nico",
+      "server": "whois.nic.nico",
+      "ourEntry": "null"
+    },
+    {
       "tld": "now",
       "server": "whois.nic.now",
       "ourEntry": "null"
@@ -3554,6 +3994,11 @@
     {
       "tld": "nowruz",
       "server": "whois.nic.nowruz",
+      "ourEntry": "null"
+    },
+    {
+      "tld": "okinawa",
+      "server": "whois.nic.okinawa",
       "ourEntry": "null"
     },
     {
@@ -3577,6 +4022,11 @@
       "ourEntry": "null"
     },
     {
+      "tld": "playstation",
+      "server": "whois.nic.playstation",
+      "ourEntry": "null"
+    },
+    {
       "tld": "prime",
       "server": "whois.nic.prime",
       "ourEntry": "null"
@@ -3592,8 +4042,18 @@
       "ourEntry": "null"
     },
     {
+      "tld": "ricoh",
+      "server": "whois.nic.ricoh",
+      "ourEntry": "null"
+    },
+    {
       "tld": "room",
       "server": "whois.nic.room",
+      "ourEntry": "null"
+    },
+    {
+      "tld": "ryukyu",
+      "server": "whois.nic.ryukyu",
       "ourEntry": "null"
     },
     {
@@ -3622,6 +4082,11 @@
       "ourEntry": "null"
     },
     {
+      "tld": "shop",
+      "server": "whois.nic.shop",
+      "ourEntry": "null"
+    },
+    {
       "tld": "silk",
       "server": "whois.nic.silk",
       "ourEntry": "null"
@@ -3634,6 +4099,16 @@
     {
       "tld": "smile",
       "server": "whois.nic.smile",
+      "ourEntry": "null"
+    },
+    {
+      "tld": "softbank",
+      "server": "whois.nic.softbank",
+      "ourEntry": "null"
+    },
+    {
+      "tld": "sony",
+      "server": "whois.nic.sony",
       "ourEntry": "null"
     },
     {
@@ -3654,6 +4129,26 @@
     {
       "tld": "tci",
       "server": "whois.nic.tci",
+      "ourEntry": "null"
+    },
+    {
+      "tld": "tokyo",
+      "server": "whois.nic.tokyo",
+      "ourEntry": "null"
+    },
+    {
+      "tld": "toray",
+      "server": "whois.nic.toray",
+      "ourEntry": "null"
+    },
+    {
+      "tld": "toshiba",
+      "server": "whois.nic.toshiba",
+      "ourEntry": "null"
+    },
+    {
+      "tld": "toyota",
+      "server": "whois.nic.toyota",
       "ourEntry": "null"
     },
     {
@@ -3712,6 +4207,11 @@
       "ourEntry": "null"
     },
     {
+      "tld": "yokohama",
+      "server": "whois.nic.yokohama",
+      "ourEntry": "null"
+    },
+    {
       "tld": "you",
       "server": "whois.nic.you",
       "ourEntry": "null"
@@ -3723,12 +4223,91 @@
     }
   ],
   "newDivergences": [
-    "debian/whois|missing-tld|fj",
-    "debian/whois|server-disagrees|gf",
-    "debian/whois|server-disagrees|mq",
-    "weppos/whois|missing-tld|fj",
-    "weppos/whois|server-disagrees|gf",
-    "weppos/whois|server-disagrees|mq"
+    "debian/whois|missing-tld|bridgestone",
+    "debian/whois|missing-tld|brother",
+    "debian/whois|missing-tld|canon",
+    "debian/whois|missing-tld|datsun",
+    "debian/whois|missing-tld|dnp",
+    "debian/whois|missing-tld|epson",
+    "debian/whois|missing-tld|firestone",
+    "debian/whois|missing-tld|fujitsu",
+    "debian/whois|missing-tld|gmo",
+    "debian/whois|missing-tld|goldpoint",
+    "debian/whois|missing-tld|hisamitsu",
+    "debian/whois|missing-tld|hitachi",
+    "debian/whois|missing-tld|honda",
+    "debian/whois|missing-tld|hyundai",
+    "debian/whois|missing-tld|infiniti",
+    "debian/whois|missing-tld|jcb",
+    "debian/whois|missing-tld|kddi",
+    "debian/whois|missing-tld|kia",
+    "debian/whois|missing-tld|komatsu",
+    "debian/whois|missing-tld|kyoto",
+    "debian/whois|missing-tld|lexus",
+    "debian/whois|missing-tld|lotte",
+    "debian/whois|missing-tld|mitsubishi",
+    "debian/whois|missing-tld|nagoya",
+    "debian/whois|missing-tld|nec",
+    "debian/whois|missing-tld|nhk",
+    "debian/whois|missing-tld|nico",
+    "debian/whois|missing-tld|nissan",
+    "debian/whois|missing-tld|okinawa",
+    "debian/whois|missing-tld|otsuka",
+    "debian/whois|missing-tld|panasonic",
+    "debian/whois|missing-tld|playstation",
+    "debian/whois|missing-tld|ricoh",
+    "debian/whois|missing-tld|ryukyu",
+    "debian/whois|missing-tld|sharp",
+    "debian/whois|missing-tld|shop",
+    "debian/whois|missing-tld|softbank",
+    "debian/whois|missing-tld|sony",
+    "debian/whois|missing-tld|suzuki",
+    "debian/whois|missing-tld|tokyo",
+    "debian/whois|missing-tld|toray",
+    "debian/whois|missing-tld|toshiba",
+    "debian/whois|missing-tld|toyota",
+    "debian/whois|missing-tld|yodobashi",
+    "debian/whois|missing-tld|yokohama",
+    "weppos/whois|missing-tld|bridgestone",
+    "weppos/whois|missing-tld|brother",
+    "weppos/whois|missing-tld|canon",
+    "weppos/whois|missing-tld|datsun",
+    "weppos/whois|missing-tld|epson",
+    "weppos/whois|missing-tld|firestone",
+    "weppos/whois|missing-tld|fujitsu",
+    "weppos/whois|missing-tld|goldpoint",
+    "weppos/whois|missing-tld|hisamitsu",
+    "weppos/whois|missing-tld|hitachi",
+    "weppos/whois|missing-tld|honda",
+    "weppos/whois|missing-tld|hyundai",
+    "weppos/whois|missing-tld|infiniti",
+    "weppos/whois|missing-tld|jcb",
+    "weppos/whois|missing-tld|kddi",
+    "weppos/whois|missing-tld|kia",
+    "weppos/whois|missing-tld|komatsu",
+    "weppos/whois|missing-tld|kyoto",
+    "weppos/whois|missing-tld|lexus",
+    "weppos/whois|missing-tld|lotte",
+    "weppos/whois|missing-tld|mitsubishi",
+    "weppos/whois|missing-tld|nagoya",
+    "weppos/whois|missing-tld|nec",
+    "weppos/whois|missing-tld|nico",
+    "weppos/whois|missing-tld|nissan",
+    "weppos/whois|missing-tld|okinawa",
+    "weppos/whois|missing-tld|panasonic",
+    "weppos/whois|missing-tld|playstation",
+    "weppos/whois|missing-tld|ricoh",
+    "weppos/whois|missing-tld|ryukyu",
+    "weppos/whois|missing-tld|sharp",
+    "weppos/whois|missing-tld|shop",
+    "weppos/whois|missing-tld|softbank",
+    "weppos/whois|missing-tld|sony",
+    "weppos/whois|missing-tld|tokyo",
+    "weppos/whois|missing-tld|toray",
+    "weppos/whois|missing-tld|toshiba",
+    "weppos/whois|missing-tld|toyota",
+    "weppos/whois|missing-tld|yodobashi",
+    "weppos/whois|missing-tld|yokohama"
   ],
   "probes": [
     {
