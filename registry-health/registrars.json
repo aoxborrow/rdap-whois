@@ -1,6 +1,6 @@
 {
   "description": "Every ICANN-accredited registrar by IANA registrar ID: its RDAP base from the IANA registrar-ids registry, the WHOIS server it runs when one is known (matched from registry referrals and its own answers), and a domain a registry confirmed it sponsors, used as the probe query. Built by npm run registrars:update; probed into registry-health/state.json under registrars.",
-  "updated": "2026-12-11",
+  "updated": "2026-12-17",
   "registrars": {
     "2": {
       "name": "Network Solutions, LLC",
@@ -3364,7 +3364,7 @@
     },
     "1378": {
       "name": "Hosteur SARL",
-      "rdap": "https://rdapsvc.rag-cloud.hosteur.com/",
+      "rdap": "https://rdap.hosteur.com/",
       "whois": "whois.hosteur.com",
       "domain": "hosteur.com"
     },
@@ -3491,8 +3491,8 @@
     "1436": {
       "name": "Center of Ukrainian Internet Names (UKRNAMES)",
       "rdap": "https://rdap.ukrnames.com/",
-      "whois": null,
-      "domain": null
+      "whois": "whois.ukrnames.com",
+      "domain": "whitessl.com"
     },
     "1441": {
       "name": "TurnCommerce, Inc. DBA NameBright.com",
@@ -4353,7 +4353,7 @@
       "domain": null
     },
     "1673": {
-      "name": "inherent SAS",
+      "name": "Adista SAS",
       "rdap": "https://rdap.adista.fr/",
       "whois": "whois.systonic.fr",
       "domain": "e.leclerc"
@@ -19930,19 +19930,37 @@
     },
     "4900": {
       "name": "Hostmedia LLC",
+      "rdap": "https://rdap.whitessl.com/",
+      "whois": null,
+      "domain": null
+    },
+    "4901": {
+      "name": "Osr Digital Solutions Private Limited",
+      "rdap": null,
+      "whois": null,
+      "domain": null
+    },
+    "4902": {
+      "name": "SPACELAMA Korlátolt Felelősségű Társaság",
       "rdap": null,
       "whois": null,
       "domain": null
     },
     "4903": {
       "name": "Dotto Pty Ltd",
-      "rdap": null,
+      "rdap": "https://rdap.dotto.com/",
       "whois": null,
       "domain": null
     },
     "4904": {
       "name": "Budget Domains Ltd",
       "rdap": "https://rdap.bb-online.com/",
+      "whois": null,
+      "domain": null
+    },
+    "4905": {
+      "name": "Xiamen Nawang Information Co., Ltd.",
+      "rdap": null,
       "whois": null,
       "domain": null
     },

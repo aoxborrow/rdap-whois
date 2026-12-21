@@ -1,53 +1,47 @@
 {
-  "probedAt": "2026-12-15T10:53:59.835Z",
+  "probedAt": "2026-12-21T21:45:56.365Z",
   "coverage": {
-    "accredited": 3325,
-    "whois": 2383,
-    "rdap": 3320,
-    "both": 2383,
-    "neither": 5,
-    "whoisServers": 280,
-    "rdapBases": 474
+    "accredited": 3328,
+    "whois": 2384,
+    "rdap": 3322,
+    "both": 2384,
+    "neither": 6,
+    "whoisServers": 281,
+    "rdapBases": 476
   },
   "healthy": {
-    "whois": 2274,
-    "rdap": 3202,
-    "either": 3220
+    "whois": 2275,
+    "rdap": 3216,
+    "either": 3227
   },
   "servers": {
     "whois": {
-      "dead-candidate": 76,
-      "healthy": 179,
+      "dead-candidate": 73,
+      "healthy": 180,
+      "notfound-fp": 17,
       "suspect": 6,
       "refused": 3,
-      "notfound-fp": 15,
-      "throttled": 1
+      "throttled": 2
     },
     "rdap": {
-      "suspect": 47,
-      "healthy": 381,
-      "dead-candidate": 40,
-      "throttled": 5,
-      "unknown": 1
+      "healthy": 394,
+      "suspect": 49,
+      "dead-candidate": 28,
+      "throttled": 5
     }
   },
   "parse": {
     "minScore": 7,
-    "answered": 171,
-    "parsed": 171,
-    "registrarsAnswered": 2266,
-    "registrarsParsed": 2266,
+    "answered": 173,
+    "parsed": 173,
+    "registrarsAnswered": 2268,
+    "registrarsParsed": 2268,
     "unparsed": [],
     "noRecord": [
       {
         "host": "grs-whois.aliyun.com",
         "registrars": 1,
-        "firstLine": "The query frequency too fast, please query later"
-      },
-      {
-        "host": "rdap.routing.net",
-        "registrars": 1,
-        "firstLine": "Query Limit reached"
+        "firstLine": "Allow only queries : com,net,cc,tv"
       },
       {
         "host": "whois.domainoriental.com",
@@ -227,7 +221,21 @@
       ]
     },
     {
+      "host": "https://rdap.ukrnames.com/",
+      "registrars": 1,
+      "fixes": [
+        "nameservers renamed"
+      ]
+    },
+    {
       "host": "https://rdap.webnic.cc/",
+      "registrars": 1,
+      "fixes": [
+        "nameservers renamed"
+      ]
+    },
+    {
+      "host": "https://rdap.whitessl.com/",
       "registrars": 1,
       "fixes": [
         "nameservers renamed"
@@ -269,5 +277,5 @@
       ]
     }
   ],
-  "elapsedSeconds": 227
+  "elapsedSeconds": 165
 }
