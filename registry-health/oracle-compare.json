@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T11:08:50.213Z",
+  "generatedAt": "2026-12-21T21:58:29.991Z",
   "mode": "corpus",
   "oracles": [
     "whoiser",
@@ -30,26 +30,7 @@
     "we-extra": 854
   },
   "groups": 442,
-  "newKeys": [
-    "whois.nic.gf|admin_email|we-extra",
-    "whois.nic.gf|admin_name|we-extra",
-    "whois.nic.gf|registrant_country|we-extra",
-    "whois.nic.gf|registrant_email|we-extra",
-    "whois.nic.gf|registrant_name|we-extra",
-    "whois.nic.gf|registrar_url|we-extra",
-    "whois.nic.gf|status|value-mismatch",
-    "whois.nic.gf|tech_email|we-extra",
-    "whois.nic.gf|tech_name|we-extra",
-    "whois.nic.mq|admin_email|we-extra",
-    "whois.nic.mq|admin_name|we-extra",
-    "whois.nic.mq|registrant_country|we-extra",
-    "whois.nic.mq|registrant_email|we-extra",
-    "whois.nic.mq|registrant_name|we-extra",
-    "whois.nic.mq|registrar_url|we-extra",
-    "whois.nic.mq|status|value-mismatch",
-    "whois.nic.mq|tech_email|we-extra",
-    "whois.nic.mq|tech_name|we-extra"
-  ],
+  "newKeys": [],
   "redKeys": [],
   "byKey": {
     "whois.acens.net|registrar_abuse_phone|we-extra": {

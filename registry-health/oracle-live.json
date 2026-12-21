@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T11:09:51.651Z",
+  "generatedAt": "2026-12-21T21:59:48.920Z",
   "mode": "live",
   "oracles": [
     "whoiser",
@@ -7,20 +7,20 @@
     "weppos",
     "rdap"
   ],
-  "compared": 14,
+  "compared": 16,
   "oracleStats": {
     "whoiser": {
-      "parsed": 14,
+      "parsed": 16,
       "errors": 0,
       "notFound": 0
     },
     "likexian": {
-      "parsed": 14,
+      "parsed": 16,
       "errors": 0,
       "notFound": 0
     },
     "weppos": {
-      "parsed": 14,
+      "parsed": 16,
       "errors": 0,
       "notFound": 0
     },
@@ -31,361 +31,31 @@
     }
   },
   "buckets": {
-    "we-missing": 4,
-    "value-mismatch": 5,
-    "we-extra": 15
+    "we-missing": 11,
+    "value-mismatch": 1,
+    "we-extra": 4
   },
-  "groups": 24,
+  "groups": 16,
   "byKey": {
-    "whois.cctld.by|registrant_email|we-extra": {
-      "count": 1,
-      "maxAgree": 0,
-      "oracles": [],
-      "top100": false,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "xn----7sbb3acajbee5aggvnq.xn--90ais",
-          "ours": "hidden! details are available at https://whois.cctld.by",
-          "votes": {}
-        }
-      ]
-    },
-    "whois.cctld.by|registrant_name|we-extra": {
-      "count": 1,
-      "maxAgree": 0,
-      "oracles": [],
-      "top100": false,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "xn----7sbb3acajbee5aggvnq.xn--90ais",
-          "ours": "hidden!",
-          "votes": {}
-        }
-      ]
-    },
-    "whois.domreg.lt|registrant_email|we-extra": {
-      "count": 1,
-      "maxAgree": 0,
-      "oracles": [],
-      "top100": false,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "lastmile.lt",
-          "ours": "hostmaster@balt.net",
-          "votes": {}
-        }
-      ]
-    },
-    "whois.domreg.lt|registrant_org|we-extra": {
-      "count": 1,
-      "maxAgree": 0,
-      "oracles": [],
-      "top100": false,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "lastmile.lt",
-          "ours": "uab \"baltnetos komunikacijos\"",
-          "votes": {}
-        }
-      ]
-    },
-    "whois.nic.club|registrant_name|we-missing": {
+    "whois.iis.se|registrant_org|we-missing": {
       "count": 1,
       "maxAgree": 1,
       "oracles": [
-        "rdap"
+        "likexian"
       ],
       "top100": true,
       "top100Strong": false,
       "samples": [
         {
-          "query": "metlica.club",
+          "query": "betmgm.se",
           "ours": null,
           "votes": {
-            "rdap": "privacy user #cdd7d914"
+            "likexian": "cl2103-055986"
           }
         }
       ]
     },
-    "whois.nic.homes|registrant_name|we-missing": {
-      "count": 1,
-      "maxAgree": 1,
-      "oracles": [
-        "rdap"
-      ],
-      "top100": false,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "nagasaon4d.homes",
-          "ours": null,
-          "votes": {
-            "rdap": "super privacy service ltd c/o global domain group"
-          }
-        }
-      ]
-    },
-    "whois.nic.homes|registrant_org|we-missing": {
-      "count": 1,
-      "maxAgree": 1,
-      "oracles": [
-        "rdap"
-      ],
-      "top100": false,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "nagasaon4d.homes",
-          "ours": null,
-          "votes": {
-            "rdap": "global domain group privacy service"
-          }
-        }
-      ]
-    },
-    "whois.nic.mq|admin_email|we-extra": {
-      "count": 1,
-      "maxAgree": 0,
-      "oracles": [],
-      "top100": false,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "collectivitedemartinique.mq",
-          "ours": "eddy.mainge@collectivitedemartinique.mq",
-          "votes": {}
-        }
-      ]
-    },
-    "whois.nic.mq|admin_name|we-extra": {
-      "count": 1,
-      "maxAgree": 0,
-      "oracles": [],
-      "top100": false,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "collectivitedemartinique.mq",
-          "ours": "collectivité territoriale de martinique",
-          "votes": {}
-        }
-      ]
-    },
-    "whois.nic.mq|registrant_country|we-extra": {
-      "count": 1,
-      "maxAgree": 0,
-      "oracles": [],
-      "top100": false,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "collectivitedemartinique.mq",
-          "ours": "mq",
-          "votes": {}
-        }
-      ]
-    },
-    "whois.nic.mq|tech_email|we-extra": {
-      "count": 1,
-      "maxAgree": 0,
-      "oracles": [],
-      "top100": false,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "collectivitedemartinique.mq",
-          "ours": "domenic.dsi@collectivitedemartinique.mq",
-          "votes": {}
-        }
-      ]
-    },
-    "whois.nic.mq|tech_name|we-extra": {
-      "count": 1,
-      "maxAgree": 0,
-      "oracles": [],
-      "top100": false,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "collectivitedemartinique.mq",
-          "ours": "collectivité territoriale de martinique",
-          "votes": {}
-        }
-      ]
-    },
-    "whois.nic.one|registrant_name|we-missing": {
-      "count": 1,
-      "maxAgree": 1,
-      "oracles": [
-        "rdap"
-      ],
-      "top100": true,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "one.one",
-          "ours": null,
-          "votes": {
-            "rdap": "one.com a/s"
-          }
-        }
-      ]
-    },
-    "whois.nic.st|creation_date|value-mismatch": {
-      "count": 1,
-      "maxAgree": 2,
-      "oracles": [
-        "whoiser",
-        "likexian",
-        "weppos"
-      ],
-      "top100": false,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "balbums.st",
-          "ours": "2026-05-15T14:34:04Z",
-          "votes": {
-            "whoiser": "2026-05-15",
-            "likexian": "2026-05-15T00:00:00Z",
-            "weppos": "2026-05-15T00:00:00Z"
-          }
-        }
-      ]
-    },
-    "whois.nic.st|expiration_date|value-mismatch": {
-      "count": 1,
-      "maxAgree": 2,
-      "oracles": [
-        "whoiser",
-        "likexian",
-        "weppos"
-      ],
-      "top100": false,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "balbums.st",
-          "ours": "2027-05-15T14:34:04Z",
-          "votes": {
-            "whoiser": "2027-05-15",
-            "likexian": "2027-05-15T00:00:00Z",
-            "weppos": "2027-05-15T00:00:00Z"
-          }
-        }
-      ]
-    },
-    "whois.nic.st|updated_date|value-mismatch": {
-      "count": 1,
-      "maxAgree": 2,
-      "oracles": [
-        "whoiser",
-        "likexian",
-        "weppos"
-      ],
-      "top100": false,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "balbums.st",
-          "ours": "2026-11-10T02:55:01Z",
-          "votes": {
-            "whoiser": "2026-11-10",
-            "likexian": "2026-11-10T00:00:00Z",
-            "weppos": "2026-11-10T00:00:00Z"
-          }
-        }
-      ]
-    },
-    "whois.sk-nic.sk|expiration_date|we-extra": {
-      "count": 1,
-      "maxAgree": 0,
-      "oracles": [],
-      "top100": true,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "websupport.sk",
-          "ours": "2032-01-14T00:00:00Z",
-          "votes": {}
-        }
-      ]
-    },
-    "whois.sk-nic.sk|registrant_country|we-extra": {
-      "count": 1,
-      "maxAgree": 0,
-      "oracles": [],
-      "top100": true,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "websupport.sk",
-          "ours": "sk",
-          "votes": {}
-        }
-      ]
-    },
-    "whois.sk-nic.sk|registrant_email|we-extra": {
-      "count": 1,
-      "maxAgree": 0,
-      "oracles": [],
-      "top100": true,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "websupport.sk",
-          "ours": "helpdesk@websupport.sk",
-          "votes": {}
-        }
-      ]
-    },
-    "whois.sk-nic.sk|registrant_name|we-extra": {
-      "count": 1,
-      "maxAgree": 0,
-      "oracles": [],
-      "top100": true,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "websupport.sk",
-          "ours": "websupport s.r.o.",
-          "votes": {}
-        }
-      ]
-    },
-    "whois.sk-nic.sk|registrant_org|we-extra": {
-      "count": 1,
-      "maxAgree": 0,
-      "oracles": [],
-      "top100": true,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "websupport.sk",
-          "ours": "websupport s.r.o.",
-          "votes": {}
-        }
-      ]
-    },
-    "whois.sk-nic.sk|registrar_id|we-extra": {
-      "count": 1,
-      "maxAgree": 0,
-      "oracles": [],
-      "top100": true,
-      "top100Strong": false,
-      "samples": [
-        {
-          "query": "websupport.sk",
-          "ours": "WEBS-0001",
-          "votes": {}
-        }
-      ]
-    },
-    "whois.sk-nic.sk|registrar_name|value-mismatch": {
+    "whois.jprs.jp|status|we-missing": {
       "count": 1,
       "maxAgree": 2,
       "oracles": [
@@ -396,29 +66,253 @@
       "top100Strong": true,
       "samples": [
         {
-          "query": "websupport.sk",
-          "ours": "websupport s.r.o.",
+          "query": "yamanashi.ac.jp",
+          "ours": null,
           "votes": {
-            "whoiser": "webs-0001",
-            "likexian": "webs-0001"
+            "whoiser": [
+              "connected"
+            ],
+            "likexian": [
+              "connected"
+            ]
           }
         }
       ]
     },
-    "whois.sk-nic.sk|updated_date|value-mismatch": {
+    "whois.jprs.jp|updated_date|value-mismatch": {
+      "count": 1,
+      "maxAgree": 2,
+      "oracles": [
+        "whoiser",
+        "likexian"
+      ],
+      "top100": true,
+      "top100Strong": true,
+      "samples": [
+        {
+          "query": "yamanashi.ac.jp",
+          "ours": "2026-04-01T01:02:19Z",
+          "votes": {
+            "whoiser": "2026/04/01 01:02:19 (JST)",
+            "likexian": "2026/04/01 01:02:19 (JST)"
+          }
+        }
+      ]
+    },
+    "whois.nic.akdn|registrant_email|we-missing": {
       "count": 1,
       "maxAgree": 1,
       "oracles": [
-        "whoiser"
+        "rdap"
       ],
-      "top100": true,
+      "top100": false,
       "top100Strong": false,
       "samples": [
         {
-          "query": "websupport.sk",
-          "ours": "2024-12-10T00:00:00Z",
+          "query": "the.akdn",
+          "ours": null,
           "votes": {
-            "whoiser": "2024-12-10 2026-12-15 2026-12-15"
+            "rdap": "shahed.karim@akdn.org"
+          }
+        }
+      ]
+    },
+    "whois.nic.akdn|registrant_name|we-missing": {
+      "count": 1,
+      "maxAgree": 1,
+      "oracles": [
+        "rdap"
+      ],
+      "top100": false,
+      "top100Strong": false,
+      "samples": [
+        {
+          "query": "the.akdn",
+          "ours": null,
+          "votes": {
+            "rdap": "shahed karim"
+          }
+        }
+      ]
+    },
+    "whois.nic.boats|registrant_email|we-missing": {
+      "count": 1,
+      "maxAgree": 1,
+      "oracles": [
+        "rdap"
+      ],
+      "top100": false,
+      "top100Strong": false,
+      "samples": [
+        {
+          "query": "bandarbokep.boats",
+          "ours": null,
+          "votes": {
+            "rdap": "3ae67b351ada4b12b9982b2ebc3df08b.protect@withheldforprivacy.com"
+          }
+        }
+      ]
+    },
+    "whois.nic.boats|registrant_name|we-missing": {
+      "count": 1,
+      "maxAgree": 1,
+      "oracles": [
+        "rdap"
+      ],
+      "top100": false,
+      "top100Strong": false,
+      "samples": [
+        {
+          "query": "bandarbokep.boats",
+          "ours": null,
+          "votes": {
+            "rdap": "privacy service provided by withheld for privacy llc"
+          }
+        }
+      ]
+    },
+    "whois.nic.ge|registrant_org|we-missing": {
+      "count": 1,
+      "maxAgree": 1,
+      "oracles": [
+        "likexian"
+      ],
+      "top100": false,
+      "top100Strong": false,
+      "samples": [
+        {
+          "query": "jysk.ge",
+          "ours": null,
+          "votes": {
+            "likexian": "jysk a/s"
+          }
+        }
+      ]
+    },
+    "whois.registry.click|registrant_email|we-missing": {
+      "count": 1,
+      "maxAgree": 1,
+      "oracles": [
+        "rdap"
+      ],
+      "top100": false,
+      "top100Strong": false,
+      "samples": [
+        {
+          "query": "our.property",
+          "ours": null,
+          "votes": {
+            "rdap": "info@domain-contact.org"
+          }
+        }
+      ]
+    },
+    "whois.rnids.rs|dnssec|we-extra": {
+      "count": 1,
+      "maxAgree": 0,
+      "oracles": [],
+      "top100": false,
+      "top100Strong": false,
+      "samples": [
+        {
+          "query": "postexpress.rs",
+          "ours": "no",
+          "votes": {}
+        }
+      ]
+    },
+    "whois.rnids.rs|registrant_org|we-missing": {
+      "count": 1,
+      "maxAgree": 1,
+      "oracles": [
+        "likexian"
+      ],
+      "top100": false,
+      "top100Strong": false,
+      "samples": [
+        {
+          "query": "postexpress.rs",
+          "ours": null,
+          "votes": {
+            "likexian": "jp ptt saobraćaja \"srbija\""
+          }
+        }
+      ]
+    },
+    "whois.sr|registrar_abuse_email|we-extra": {
+      "count": 1,
+      "maxAgree": 0,
+      "oracles": [],
+      "top100": false,
+      "top100Strong": false,
+      "samples": [
+        {
+          "query": "hakrinbank.sr",
+          "ours": "abuse@datasur.sr",
+          "votes": {}
+        }
+      ]
+    },
+    "whois.sr|updated_date|we-missing": {
+      "count": 1,
+      "maxAgree": 1,
+      "oracles": [
+        "rdap"
+      ],
+      "top100": false,
+      "top100Strong": false,
+      "samples": [
+        {
+          "query": "hakrinbank.sr",
+          "ours": null,
+          "votes": {
+            "rdap": "2025-05-04T09:00:38Z"
+          }
+        }
+      ]
+    },
+    "whois.thnic.co.th|registrant_country|we-extra": {
+      "count": 1,
+      "maxAgree": 0,
+      "oracles": [],
+      "top100": false,
+      "top100Strong": false,
+      "samples": [
+        {
+          "query": "voicetv.co.th",
+          "ours": "th",
+          "votes": {}
+        }
+      ]
+    },
+    "whois.thnic.co.th|registrant_org|we-extra": {
+      "count": 1,
+      "maxAgree": 0,
+      "oracles": [],
+      "top100": false,
+      "top100Strong": false,
+      "samples": [
+        {
+          "query": "voicetv.co.th",
+          "ours": "voicetv co., ltd. ( บริษัท วอยซ์ ทีวี จำกัด )",
+          "votes": {}
+        }
+      ]
+    },
+    "whois.thnic.co.th|registrar_id|we-missing": {
+      "count": 1,
+      "maxAgree": 1,
+      "oracles": [
+        "rdap"
+      ],
+      "top100": false,
+      "top100Strong": false,
+      "samples": [
+        {
+          "query": "voicetv.co.th",
+          "ours": null,
+          "votes": {
+            "rdap": "10001"
           }
         }
       ]
